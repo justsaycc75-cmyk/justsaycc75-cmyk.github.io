@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-28T07:07:09.150Z",
+    "checkedAt": "2026-11-28T19:04:43.235Z",
     "entries": [
+      {
+        "id": "trsw-seventh-anniversary-2026-11-28",
+        "date": "2026-11-28",
+        "headline": "PIRATE RADIO HISTORY • Texas Radio Shortwave marks seven years",
+        "summary": "Texas Radio Shortwave began on pirate station Radio GaGa in November 2019. For its seventh anniversary, the programme maker listed four broadcasts on 28 November UTC via Germany’s Channel 292 and Shortwave Radio Gold, using 3975, 6160 and 9670 kHz. The broadcasts were aimed at Europe or North America. These are scheduled slots, not confirmed reception in Australia.",
+        "sourceLabel": "Texas Radio Shortwave · anniversary schedule and station history",
+        "sourceUrl": "https://trswradio.com/"
+      },
       {
         "id": "stooges-6940-20261128",
         "date": "2026-11-28",
