@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-28T19:04:43.235Z",
+    "checkedAt": "2026-11-28T21:04:35.904Z",
     "entries": [
+      {
+        "id": "ballsmacker-6960-20261128",
+        "date": "2026-11-28",
+        "headline": "PIRATE LOG • Ballsmacker Radio logged on 6960 kHz AM",
+        "summary": "HF Underground listeners recorded Ballsmacker Radio on 28 November UTC, with its opening announcement at 0200 UTC and a station identification at 0249 UTC. Reports included a Washington-area online receiver and weak reception in New Mexico. These are past North American reception reports, not a broadcast schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173468.0.html"
+      },
       {
         "id": "trsw-seventh-anniversary-2026-11-28",
         "date": "2026-11-28",
@@ -66,14 +74,6 @@
         "summary": "HF Underground listeners reported music and a Bandaid Radio identification in USB on 26 November UTC. Reception varied considerably across North America; no Australian reception is established.",
         "sourceLabel": "HF Underground",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173379.0.html"
-      },
-      {
-        "id": "liquid-20261125",
-        "date": "2026-11-25",
-        "headline": "PIRATE • Liquid Radio heard on 6945 kHz AM",
-        "summary": "A North American pirate listening thread records Liquid Radio at 0147 UTC on 25 November. This is a past reception report, not a regular broadcast schedule.",
-        "sourceLabel": "HF Underground pirate logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173341.0.html"
       },
       {
         "id": "pirate-study-20261116",
