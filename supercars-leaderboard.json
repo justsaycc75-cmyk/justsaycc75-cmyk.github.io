@@ -1,46 +1,14 @@
 {
   "version": 1,
   "eventId": "adelaide-2026",
-  "session": "Race 36 · Sat 28 Nov · Final results",
+  "session": "Boost Mobile Qualifying (Race 37) · Sun 29 Nov · Leaders · Position summary",
   "status": "complete",
-  "updatedAt": "2026-11-28T08:39:52.274Z",
-  "source": "https://www.supercars.com/results/2026/2026-adelaide/R10",
-  "columnLabel": "Gap",
+  "updatedAt": "2026-11-29T02:09:19.590Z",
+  "source": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-qualifying-results-brodie-kostecki-misses-shootout-comments-reaction/",
+  "columnLabel": "Best",
   "positions": [
     {
       "position": 1,
-      "driver": "Broc Feeney",
-      "car": "88",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 2,
-      "driver": "Brodie Kostecki",
-      "car": "17",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 3,
-      "driver": "Cam Waters",
-      "car": "6",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 4,
-      "driver": "Matt Payne",
-      "car": "19",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 5,
       "driver": "Kai Allen",
       "car": "26",
       "team": "",
@@ -48,7 +16,63 @@
       "laps": "—"
     },
     {
+      "position": 2,
+      "driver": "Broc Feeney",
+      "car": "88",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 3,
+      "driver": "Matt Payne",
+      "car": "19",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 4,
+      "driver": "Cooper Murray",
+      "car": "36",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 5,
+      "driver": "Zach Bates",
+      "car": "10",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
       "position": 6,
+      "driver": "Cameron Waters",
+      "car": "6",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 7,
+      "driver": "Cameron Hill",
+      "car": "14",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 8,
+      "driver": "Jack Le Brocq",
+      "car": "4",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 9,
       "driver": "Ryan Wood",
       "car": "2",
       "team": "",
@@ -56,33 +80,9 @@
       "laps": "—"
     },
     {
-      "position": 7,
-      "driver": "Jarrod Hughes",
-      "car": "99",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 8,
-      "driver": "Jayden Ojeda",
-      "car": "31",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 9,
-      "driver": "Anton De Pasquale",
-      "car": "18",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
       "position": 10,
-      "driver": "David Reynolds",
-      "car": "20",
+      "driver": "Andre Heimgartner",
+      "car": "8",
       "team": "",
       "gapOrTime": "—",
       "laps": "—"
