@@ -1,11 +1,11 @@
 {
   "version": 1,
   "eventId": "adelaide-2026",
-  "session": "Top Ten Shootout (Race 37) · Sun 29 Nov · Leaders · Position summary",
+  "session": "Race 37 · Sun 29 Nov · Final results · Feeney wins the race and title",
   "status": "complete",
-  "updatedAt": "2026-11-29T03:41:45.000Z",
-  "source": "https://www.supercars.com/results/2026/2026-adelaide/Q12",
-  "columnLabel": "Best",
+  "updatedAt": "2026-11-29T07:44:54.368Z",
+  "source": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-race-result-broc-feeney-wins-championship-comments-reaction/",
+  "columnLabel": "Gap",
   "positions": [
     {
       "position": 1,
@@ -13,7 +13,7 @@
       "car": "88",
       "team": "",
       "gapOrTime": "—",
-      "laps": "—"
+      "laps": "78"
     },
     {
       "position": 2,
@@ -25,30 +25,6 @@
     },
     {
       "position": 3,
-      "driver": "Jack Le Brocq",
-      "car": "4",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 4,
-      "driver": "Cameron Hill",
-      "car": "14",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 5,
-      "driver": "Ryan Wood",
-      "car": "2",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 6,
       "driver": "Cooper Murray",
       "car": "36",
       "team": "",
@@ -56,7 +32,7 @@
       "laps": "—"
     },
     {
-      "position": 7,
+      "position": 4,
       "driver": "Cam Waters",
       "car": "6",
       "team": "",
@@ -64,25 +40,49 @@
       "laps": "—"
     },
     {
+      "position": 5,
+      "driver": "Andre Heimgartner",
+      "car": "8",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 6,
+      "driver": "Cameron Hill",
+      "car": "14",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 7,
+      "driver": "Thomas Randle",
+      "car": "55",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
       "position": 8,
-      "driver": "Matt Payne",
-      "car": "19",
+      "driver": "Ryan Wood",
+      "car": "2",
       "team": "",
       "gapOrTime": "—",
       "laps": "—"
     },
     {
       "position": 9,
-      "driver": "Zach Bates",
-      "car": "10",
+      "driver": "Jayden Ojeda",
+      "car": "31",
       "team": "",
       "gapOrTime": "—",
       "laps": "—"
     },
     {
       "position": 10,
-      "driver": "Andre Heimgartner",
-      "car": "8",
+      "driver": "Matt Payne",
+      "car": "19",
       "team": "",
       "gapOrTime": "—",
       "laps": "—"
