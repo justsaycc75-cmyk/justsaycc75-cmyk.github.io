@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-29T07:06:11.953Z",
+    "checkedAt": "2026-11-29T10:03:45.069Z",
     "entries": [
       {
         "id": "wolverine-6965-20261129",
@@ -76,6 +76,14 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173457.0.html"
       },
       {
+        "id": "channel292-pacific-music-december-2026",
+        "date": "2026-11-27",
+        "headline": "SHORTWAVE MUSIC • Pacific island music scheduled on Channel 292",
+        "summary": "Programme maker Bill Tilford says Uncle Bill’s Melting Pot will play Pacific island music on 18 December, 1600–1700 UTC (3–4 am Sydney on 19 December). Channel 292 in Germany is scheduled to carry it on 3955 and 6070 kHz. The programme accepts reception reports from online receivers; reception in Australia is not confirmed.",
+        "sourceLabel": "The SWLing Post · schedule from Bill Tilford",
+        "sourceUrl": "https://swling.com/blog/2026/11/december-2026-schedule-updates-from-the-isle-of-music-uncle-bills-melting-pot/"
+      },
+      {
         "id": "pirate-study-20261116",
         "date": "2026-11-16",
         "headline": "PIRATE • Five-week survey reveals popular pirate frequencies",
@@ -90,14 +98,6 @@
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
-      },
-      {
-        "id": "noble-skywave-20261029",
-        "date": "2026-10-29",
-        "headline": "MILITARY HF • Noble Skywave international radio exercise",
-        "summary": "The US Army reported on the completed October international HF competition, hosted by the Canadian Armed Forces. Participants tested long-distance voice and data communications as alternatives to satellite-dependent systems.",
-        "sourceLabel": "US Army",
-        "sourceUrl": "https://www.army.mil/article-amp/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
