@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-29T10:03:45.069Z",
+    "checkedAt": "2026-11-29T21:03:43.515Z",
     "entries": [
       {
         "id": "wolverine-6965-20261129",
@@ -22,16 +22,24 @@
       {
         "id": "sstv-6930-20261129",
         "date": "2026-11-29",
-        "headline": "UNUSUAL SIGNAL • Music and picture bursts logged on 6930 kHz USB",
-        "summary": "Listeners logged music and slow-scan television pictures from 0259 UTC on 29 November, including reception through online receivers in New York and Pennsylvania. One listener associated a 0333 UTC picture with KDOG, while the thread remained labelled unidentified. The station identification is tentative. This is a past overseas report, not a live transmission or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · unidentified-signal thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173561.0.html"
+        "headline": "UNUSUAL SIGNAL • KDOG identified in music-and-picture thread",
+        "summary": "HF Underground’s 29 November thread is now labelled KDOG. Listeners reported USB music on 6935 kHz, a move to 6930 kHz at 0243 UTC, and slow-scan television pictures from 0259 UTC; one report identifies KDOG in the 0333 UTC picture. Reports include North American direct reception and online receivers in New York and Pennsylvania. This is a past overseas log, not live reception or evidence of a signal reaching Australia.",
+        "sourceLabel": "HF Underground · updated reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173560.0.html"
+      },
+      {
+        "id": "bandaid-6955-20261129",
+        "date": "2026-11-29",
+        "headline": "PIRATE LOG • Bandaid Radio identified on 6955 kHz USB",
+        "summary": "A listener in Hamilton, Ontario logged music from 0230 UTC on 29 November and Bandaid Radio identifications at 0244 and 0258 UTC. California listeners also reported reception, with strength and fading varying by location. These are past North American listening reports, not a scheduled broadcast or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173559.0.html"
       },
       {
         "id": "e11-49-reference-20261128",
         "date": "2026-11-28",
         "headline": "NUMBERS STATION • E11 activity page adds a November message",
-        "summary": "Priyom’s E11 schedule 49 page, updated on 28 November, lists a 37-group message against 28–29 November. Its November reference schedule gives 5371 kHz at 0700 UTC, which is 6 pm Sydney; Priyom identifies E11’s mode as USB. This is a published activity record and schedule reference, not confirmation of today’s transmission or reception in Australia.",
+        "summary": "Priyom’s E11 schedule 49 page, updated on 28 November, lists a 37-group message against 28–29 November. Its November reference schedule gives 5371 kHz at 0700 UTC, which is 6 pm Sydney; Priyom identifies E11’s mode as USB. This is a published activity record and schedule reference, not confirmation of a transmission at viewing time or reception in Australia.",
         "sourceLabel": "Priyom · E11 activity reference",
         "sourceUrl": "https://priyom.org/number-stations/english/e11/49"
       },
@@ -50,14 +58,6 @@
         "summary": "Texas Radio Shortwave began on pirate station Radio GaGa in November 2019. For its seventh anniversary, the programme maker listed four broadcasts on 28 November UTC via Germany’s Channel 292 and Shortwave Radio Gold, using 3975, 6160 and 9670 kHz. The broadcasts were aimed at Europe or North America. These are scheduled slots, not confirmed reception in Australia.",
         "sourceLabel": "Texas Radio Shortwave · anniversary schedule and station history",
         "sourceUrl": "https://trswradio.com/"
-      },
-      {
-        "id": "stooges-6940-20261128",
-        "date": "2026-11-28",
-        "headline": "PIRATE LOG • Stooges Radio identified on 6940 kHz USB",
-        "summary": "A 28 November HF Underground thread records music from 0101 UTC and a station identification at 0111 UTC. The main logger used a northern Utah online receiver and heard nothing locally in Ohio, illustrating how reception varied. This is a past overseas reception report, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173463.0.html"
       },
       {
         "id": "azadi-shortwave-return-20261127",
@@ -84,20 +84,20 @@
         "sourceUrl": "https://swling.com/blog/2026/11/december-2026-schedule-updates-from-the-isle-of-music-uncle-bills-melting-pot/"
       },
       {
-        "id": "pirate-study-20261116",
-        "date": "2026-11-16",
-        "headline": "PIRATE • Five-week survey reveals popular pirate frequencies",
-        "summary": "A study of 282 North American pirate reception logs found that 233 clustered on ten frequencies in the 43-metre band. USB accounted for 68.1% of the logs; AM accounted for 31.2%.",
-        "sourceLabel": "The SWLing Post",
-        "sourceUrl": "https://swling.com/blog/2026/11/five-weeks-on-the-pirate-broadcast-band-using-ai-to-monitor-north-american-pirate-radio-broadcast-activity-on-shortwave/"
-      },
-      {
         "id": "iran-dx-20261110",
         "date": "2026-11-10",
         "headline": "CLANDESTINE • Uncertain signal near Iran International channel",
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
+      },
+      {
+        "id": "noble-skywave-20261029",
+        "date": "2026-10-29",
+        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
+        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
+        "sourceLabel": "US Army · public exercise report",
+        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
