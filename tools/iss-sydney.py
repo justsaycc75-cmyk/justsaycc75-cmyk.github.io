@@ -1,10 +1,21 @@
 import json, datetime as dt, pathlib, tempfile
 from skyfield.api import load, wgs84, EarthSatellite
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from skyfield import almanac
 UTC=dt.timezone.utc
 now=dt.datetime.now(UTC)
-response=requests.get("https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE",timeout=30)
+session=requests.Session()
+# Retry temporary network/service failures before abandoning this update.
+# Validation below still rejects invalid or stale elements; failed updates
+# never replace the last good predictions or advance their timestamp.
+session.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=2, connect=2, read=2, status=2, backoff_factor=2,
+    status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"],
+    respect_retry_after_header=False,
+)))
+response=session.get("https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE",timeout=(15,30))
 response.raise_for_status()
 lines=response.text.strip().splitlines()
 if len(lines)!=3 or not lines[1].startswith("1 25544") or not lines[2].startswith("2 25544"):raise ValueError("Invalid ISS elements")

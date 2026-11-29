@@ -93,6 +93,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
+      - name: Test audit classifications
+        run: node tools/site-health.test.mjs
       - name: Audit public site
         env:
           SITE_URL: https://justsaycc75-cmyk.github.io/

@@ -12,7 +12,16 @@ const page=await context.newPage();
 let current=base.href;
 page.on('pageerror',e=>add('error',current,'JavaScript: '+e.message));
 page.on('requestfailed',r=>{if(!r.failure()?.errorText?.includes('ERR_ABORTED'))add(r.url().startsWith(base.origin)?'error':'warning',current,'Request failed: '+r.url()+' '+r.failure()?.errorText)});
-page.on('response',r=>{imageStatuses.set(r.url(),r.status());if(r.status()>=400)add(r.url().startsWith(base.origin)?'error':'warning',current,'HTTP '+r.status()+': '+r.url())});
+// A destination without a published story is a normal empty state. Only the
+// exact optional story requested by a journal page may return 404 harmlessly.
+const emptyStory=(url,status)=>{
+ if(status!==404)return false;
+ const viewer=new URL(current),resource=new URL(url),day=Number(viewer.searchParams.get('day'));
+ return /\/(world-cruise-journal|journal-story-editor)\.html$/.test(viewer.pathname)&&
+  Number.isInteger(day)&&day>=1&&day<=130&&resource.origin===base.origin&&
+  resource.pathname===new URL('journal-stories/day-'+String(day).padStart(3,'0')+'.json',base).pathname;
+};
+page.on('response',r=>{imageStatuses.set(r.url(),r.status());if(r.status()>=400&&!emptyStory(r.url(),r.status()))add(r.url().startsWith(base.origin)?'error':'warning',current,'HTTP '+r.status()+': '+r.url())});
 const clean=u=>{const x=new URL(u);x.hash='';return x.href};
 const eligible=u=>{const x=new URL(u);return x.origin===base.origin&&(/\/$|\.html?$/i.test(x.pathname)||!x.pathname.split('/').pop().includes('.'))};
 try{
@@ -33,6 +42,19 @@ while(queue.length&&seen.size<(mode==='full'?150:1)){
    // these visible in the report without treating an access failure as a 404.
    const local=!i.url||new URL(i.url).origin===base.origin;
    const missing=[404,410].includes(imageStatuses.get(i.url));
+   // Galleries can swap lazy sources while the snapshot is being collected.
+   // Recheck the exact image in the browser before calling it broken; a real
+   // missing file, decode failure or timeout must still fail the audit.
+   if(local&&!missing&&i.url){
+    const decoded=await page.evaluate(async url=>{
+     let timer;
+     try{const image=new Image();image.src=url;return await Promise.race([
+      image.decode().then(()=>image.naturalWidth>0),
+      new Promise(resolve=>{timer=setTimeout(()=>resolve(false),10000)})
+     ]);}catch{return false;}finally{clearTimeout(timer);}
+    },i.url);
+    if(decoded)continue;
+   }
    add(local||missing?'error':'warning',url,(local||missing?'Missing image: ':'External image could not be verified: ')+i.url);
   }
   if(!i.alt)add('warning',url,'Missing image alt: '+i.url);
