@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-11-28T21:59:58.262Z",
+    "checkedAt": "2026-11-29T04:02:30.847Z",
     "entries": [
       {
         "id": "sydney-airport-summer-routes-2026-11-27",
@@ -145,6 +145,14 @@
         "sourceUrl": "https://www.bitre.gov.au/sites/default/files/documents/International_airline_activity_0826.pdf"
       },
       {
+        "id": "qantaslink-albury-gold-coast-2026-11",
+        "date": "2026-11-26",
+        "headline": "QantasLink adds seasonal Albury–Gold Coast flights",
+        "summary": "The airline plans nonstop flights from March 2027 on Mondays, Fridays and Sundays during selected Easter, winter and spring holiday periods. QantasLink says it will offer more than 5,300 seats across those periods. The service is seasonal, not year-round.",
+        "sourceLabel": "Qantas Newsroom · 26 November announcement",
+        "sourceUrl": "https://news.qantas.com/media-releases/2026/qantaslink-to-connect-albury-wodonga-and-gold-coast-with-new-seasonal-flights"
+      },
+      {
         "id": "atsb-sydney-aircraft-separation-ao-2026-105",
         "date": "2026-11-26",
         "headline": "ATSB investigating Sydney Airport go-around",
@@ -185,20 +193,12 @@
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h55.pdf"
       },
       {
-        "id": "wsi-singapore-airlines-launch-2026-11",
+        "id": "melbourne-third-runway-footprint-proposal-2026-11",
         "date": "2026-11-23",
-        "headline": "Western Sydney gets daily nonstop flights to Singapore",
-        "summary": "Singapore Airlines began flying daily between Changi and Western Sydney International on 23 November. The new service joins Air New Zealand’s existing Auckland route at the airport.",
-        "sourceLabel": "NSW Government",
-        "sourceUrl": "https://www.nsw.gov.au/departments-and-agencies/dciths/ministerial-media-releases/first-singapore-airlines-flights-connect-western-sydney-to-world"
-      },
-      {
-        "id": "atsb-ao-2026-061",
-        "date": "2026-11-20",
-        "headline": "Melbourne runway incident prompts a review of works guidance",
-        "summary": "A Boeing 737 freighter abandoned take-off in February after a safety vehicle entered an active runway. The final ATSB report found that temporary cues did not clearly distinguish the active crossing during works. CASA plans to amend its guidance.",
-        "sourceLabel": "ATSB",
-        "sourceUrl": "https://www.atsb.gov.au/news/2026/airport-safety-vehicle-runway-incursion-results-737-rejected-take"
+        "headline": "Melbourne Airport seeks feedback on a smaller third-runway construction footprint",
+        "summary": "The airport proposes cutting the area affected by construction from 836.4 to 806 hectares. It says the proposal would not change the approved runway layout, flight paths or noise assessment assumptions. Public submissions close 17 December, and the change still needs federal consideration.",
+        "sourceLabel": "Melbourne Airport · 23 November proposal",
+        "sourceUrl": "https://www.melbourneairport.com.au/corporate/smaller-disturbance-footprint-proposed-for-melbourne-airport-s-third-runway"
       }
     ]
   }
