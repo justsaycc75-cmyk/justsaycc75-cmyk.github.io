@@ -1,22 +1,14 @@
 {
   "version": 1,
   "eventId": "adelaide-2026",
-  "session": "Boost Mobile Qualifying (Race 37) · Sun 29 Nov · Leaders · Position summary",
+  "session": "Top Ten Shootout (Race 37) · Sun 29 Nov · Leaders · Position summary",
   "status": "complete",
-  "updatedAt": "2026-11-29T02:09:19.590Z",
-  "source": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-qualifying-results-brodie-kostecki-misses-shootout-comments-reaction/",
+  "updatedAt": "2026-11-29T03:41:45.000Z",
+  "source": "https://www.supercars.com/results/2026/2026-adelaide/Q12",
   "columnLabel": "Best",
   "positions": [
     {
       "position": 1,
-      "driver": "Kai Allen",
-      "car": "26",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 2,
       "driver": "Broc Feeney",
       "car": "88",
       "team": "",
@@ -24,47 +16,15 @@
       "laps": "—"
     },
     {
+      "position": 2,
+      "driver": "Kai Allen",
+      "car": "26",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
       "position": 3,
-      "driver": "Matt Payne",
-      "car": "19",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 4,
-      "driver": "Cooper Murray",
-      "car": "36",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 5,
-      "driver": "Zach Bates",
-      "car": "10",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 6,
-      "driver": "Cameron Waters",
-      "car": "6",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 7,
-      "driver": "Cameron Hill",
-      "car": "14",
-      "team": "",
-      "gapOrTime": "—",
-      "laps": "—"
-    },
-    {
-      "position": 8,
       "driver": "Jack Le Brocq",
       "car": "4",
       "team": "",
@@ -72,9 +32,49 @@
       "laps": "—"
     },
     {
-      "position": 9,
+      "position": 4,
+      "driver": "Cameron Hill",
+      "car": "14",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 5,
       "driver": "Ryan Wood",
       "car": "2",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 6,
+      "driver": "Cooper Murray",
+      "car": "36",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 7,
+      "driver": "Cam Waters",
+      "car": "6",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 8,
+      "driver": "Matt Payne",
+      "car": "19",
+      "team": "",
+      "gapOrTime": "—",
+      "laps": "—"
+    },
+    {
+      "position": 9,
+      "driver": "Zach Bates",
+      "car": "10",
       "team": "",
       "gapOrTime": "—",
       "laps": "—"
