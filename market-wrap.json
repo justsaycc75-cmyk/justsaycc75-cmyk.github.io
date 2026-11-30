@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-11-30T07:03:23.462Z",
-  "headline": "Miners lift the ASX as Wall Street futures and Brent turn higher",
+  "updatedAt": "2026-11-30T19:03:01.303Z",
+  "headline": "US chip stocks extend the rebound as gold gives back its gains",
   "paragraphs": [
-    "Australian shares started the week higher. The ASX 200 closed Monday up 1.1% at about 8,929. Mining led the gains: BHP rose 1.1%, Rio Tinto gained 2.6% and the gold-mining index rose 4.5%. That followed Friday’s rebound in metals and US shares, though Australian property trusts lagged.",
-    "Wall Street’s cash market was still closed at the Sydney evening check. In Friday’s shortened session, the S&P 500 gained 1.6% and the Nasdaq Composite rose 2.3% as chip and AI stocks rebounded. At 5:15 pm Sydney on Monday, S&P 500 futures were up 0.8% and Nasdaq futures were up 1.3%. That points to a firmer start, not a Monday closing result.",
-    "The Australian dollar did not follow shares higher. The RBA’s Monday reference rate was 66.43 US cents, down from 66.61 on Friday, while the ABC’s 4:15 pm Sydney snapshot put it at 66.34 US cents. Spot gold was up 0.3% at US$3,662 a troy ounce in that same snapshot, holding part of its earlier gain after Friday’s rebound.",
-    "Oil reversed an early fall. Reuters reported Brent futures at US$94.94 a barrel at 12:29 pm Sydney as Middle Eastern producers kept exporting despite attacks and shipping risks. The ABC put Brent at US$96.41 by 4:15 pm Sydney, 1% above Friday’s US$95.44 settlement on the expiring January contract. Sunday’s OPEC+ meeting produced no new 2027 quotas; with January Brent expiring Monday, February prices need to be compared with their own prior settlement."
+    "Wall Street’s tech rebound carried into Monday’s cash session. At 5:09 am Sydney on Tuesday (1:09 pm Monday in New York), the S&P 500 was up 0.9%, the Dow 0.4% and the Nasdaq Composite 1.5%. Micron and Broadcom helped lead the move. The rally was cutting November’s losses, not erasing them, and the US session was still open.",
+    "In Australia, the ASX 200 had already closed Monday up 1.1% at 8,929. BHP rose 1.1%, Rio Tinto 2.6% and the gold-mining index 4.5% as buyers returned to miners. The Australian dollar went the other way: the RBA’s Monday reference rate was 66.43 US cents, down from 66.61 on Friday.",
+    "Spot gold’s early gains faded as trading moved to New York. Reuters put it at US$3,673 a troy ounce at 4:08 pm Sydney on Monday; Kitco’s spot bid was around US$3,633 by 4:29 am Tuesday. Reuters reported the US dollar was near a 20-month high earlier in the session as traders priced in tighter Fed policy. Higher rates can make gold, which pays no interest, less attractive.",
+    "Oil rose on the day even as it headed for a monthly loss. At 3:02 am Sydney, Reuters put February Brent at US$91.89 a barrel, up US$1.05 from its own Friday settlement, and WTI at US$84.06, up 1.2%. Gulf exports had continued despite shipping disruptions. January Brent was expiring, so its higher price wasn’t the right comparison for February."
   ],
   "sources": [
     {
-      "label": "ABC: Monday ASX close, commodities and US futures",
+      "label": "AP: Monday Wall Street intraday",
+      "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    },
+    {
+      "label": "ABC: Monday Australian market close",
       "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
     },
     {
@@ -17,20 +21,20 @@
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Brent falls in early Monday trading",
-      "url": "https://whbl.com/2026/11/29/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/"
+      "label": "Reuters: Monday gold in Asian trade",
+      "url": "https://www.marketscreener.com/news/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus-ce7851dedb8ff722"
     },
     {
-      "label": "ICE: Brent contract and expiry rules",
-      "url": "https://www.ice.com/products/219/Brent-Crude-Futures"
+      "label": "Kitco: Spot gold chart",
+      "url": "https://www.kitco.com/charts/gold?lv=true"
     },
     {
-      "label": "OPEC: Sunday ministerial statement",
-      "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+      "label": "Reuters: US dollar and Fed pricing",
+      "url": "https://piqmarkets.com/reuters/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets-2026-11-30-01-44-26"
     },
     {
-      "label": "OPEC: Separate statement from seven producers",
-      "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+      "label": "Reuters via Euronext: February Brent and WTI",
+      "url": "https://live.euronext.com/en/financial-news/oil-gains-heads-first-monthly-loss-june-middle-east-exports"
     }
   ]
 }
