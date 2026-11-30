@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-11-30T04:03:20.645Z",
+    "checkedAt": "2026-11-30T06:58:56.872Z",
     "entries": [
+      {
+        "id": "sydney-air-india-20261130",
+        "date": "2026-11-30",
+        "headline": "Air India to add four weekly Delhi–Sydney flights",
+        "summary": "Sydney Airport says Air India will increase its Delhi–Sydney service from seven to 11 flights a week from 15 December. The airline plans to use a mix of Boeing 777-300ERs and 787-8 Dreamliners. The airport expects the expansion to add more than 12,000 seats a month on the route.",
+        "sourceLabel": "Sydney Airport · Air India announcement",
+        "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/sydney-airport-welcomes-air-india-expansion"
+      },
       {
         "id": "sydney-airport-summer-routes-2026-11-27",
         "date": "2026-11-27",
@@ -191,14 +199,6 @@
         "summary": "Airservices’ November chart update includes changes to Sydney’s controlled airspace and adds Western Sydney International’s tower frequency to several route charts. The changes took effect on 26 November local time.",
         "sourceLabel": "Airservices Australia",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h55.pdf"
-      },
-      {
-        "id": "melbourne-third-runway-footprint-proposal-2026-11",
-        "date": "2026-11-23",
-        "headline": "Melbourne Airport seeks feedback on a smaller third-runway construction footprint",
-        "summary": "The airport proposes cutting the area affected by construction from 836.4 to 806 hectares. It says the proposal would not change the approved runway layout, flight paths or noise assessment assumptions. Public submissions close 17 December, and the change still needs federal consideration.",
-        "sourceLabel": "Melbourne Airport · 23 November proposal",
-        "sourceUrl": "https://www.melbourneairport.com.au/corporate/smaller-disturbance-footprint-proposed-for-melbourne-airport-s-third-runway"
       }
     ]
   }
