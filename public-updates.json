@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-30T13:00:44.358Z",
+    "checkedAt": "2026-11-30T16:03:43.645Z",
     "entries": [
+      {
+        "id": "azadi-kuwait-recording-20261130",
+        "date": "2026-11-30",
+        "headline": "CROSS-BORDER RADIO • Listener records Radio Free Europe / Radio Liberty on 9350 kHz",
+        "summary": "Dan Greenall heard a broadcast linked to Radio Azadi’s return to shortwave for Afghanistan. On 29 November he used a receiver in Kuwait to record a station identification just before the 1330 UTC broadcast (12:30 am Sydney on 30 November). He also reported hearing the broadcast on 7510 kHz. This is an overseas reception report, not a confirmed schedule or an Australian log.",
+        "sourceLabel": "The SWLing Post · Dan Greenall’s recording",
+        "sourceUrl": "https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/"
+      },
       {
         "id": "vfo-6950-20261130",
         "date": "2026-11-30",
@@ -90,14 +98,6 @@
         "summary": "European listeners logged Radio Intruder at 1737 UTC on 27 November, with station identifications noted later in the evening. Reception varied between a UK online receiver and France. This is an overseas listening report, not confirmed Australian reception or a regular schedule.",
         "sourceLabel": "HF Underground · dated reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173457.0.html"
-      },
-      {
-        "id": "iran-dx-20261110",
-        "date": "2026-11-10",
-        "headline": "CLANDESTINE • Uncertain signal near Iran International channel",
-        "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
-        "sourceLabel": "Hard-Core-DX",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
       }
     ]
   },
