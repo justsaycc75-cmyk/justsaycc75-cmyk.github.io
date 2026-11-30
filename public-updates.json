@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-29T21:03:43.515Z",
+    "checkedAt": "2026-11-30T06:58:02.882Z",
     "entries": [
+      {
+        "id": "vfo-6950-20261130",
+        "date": "2026-11-30",
+        "headline": "PIRATE LOG • VFO Radio’s Thanksgiving show heard on 6950 kHz USB",
+        "summary": "HF Underground listeners logged big-band music and vintage advertisements from 0035 UTC on 30 November (11:35 am Sydney), with VFO Radio identifications from 0047 UTC. Reports include direct reception in North America and online receivers in New York and Vermont. Sign-off was reported around 0130 UTC. This is a completed overseas listening report, not a live broadcast or confirmation of Australian reception.",
+        "sourceLabel": "HF Underground · dated VFO reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173633.0.html"
+      },
+      {
+        "id": "liquid-6870-20261130",
+        "date": "2026-11-30",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6870 kHz AM",
+        "summary": "A listener in Hamilton, Ontario reported electronic music from 0220 UTC on 30 November, with Liquid Radio identifications at 0225, 0235 and 0249 UTC. Noise increased toward the end of the log. This is a past Canadian reception report, not a regular transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Liquid Radio thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173635.0.html"
+      },
+      {
+        "id": "digital-pirate-6975-20261129",
+        "date": "2026-11-29",
+        "headline": "DIGITAL PIRATE • 6975 Digital Pirate Radio logged in DRM",
+        "summary": "HF Underground listeners reported a DRM digital broadcast on 6975 kHz from 2030 UTC on 29 November. A decoded station label and voice identifications named 6975 Digital Pirate Radio; one report says the announcer called it an inaugural broadcast. Audio decoding was intermittent, and another listener received only text. These are past overseas reports, not a broadcast schedule or confirmation of Australian reception.",
+        "sourceLabel": "HF Underground · dated DRM reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173624.0.html"
+      },
       {
         "id": "wolverine-6965-20261129",
         "date": "2026-11-29",
@@ -10,14 +34,6 @@
         "summary": "HF Underground listeners logged a music-themed programme from 0111 UTC on 29 November, with Wolverine Radio identifications and a slow-scan television image at 0156 UTC. Reports included direct reception in North America and online receivers in Michigan, Texas and Vermont. This is a past overseas log, not a schedule or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground · dated reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173555.0.html"
-      },
-      {
-        "id": "liquid-6945-20261129",
-        "date": "2026-11-29",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6945 kHz AM",
-        "summary": "A 29 November HF Underground thread records music at 0126 UTC and a Liquid Radio identification at 0128 UTC. Later reports describe weak signals through a Michigan online receiver and in New Mexico, with further identifications heard. These are past North American reception reports, not a regular broadcast schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173557.0.html"
       },
       {
         "id": "sstv-6930-20261129",
@@ -52,14 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173468.0.html"
       },
       {
-        "id": "trsw-seventh-anniversary-2026-11-28",
-        "date": "2026-11-28",
-        "headline": "PIRATE RADIO HISTORY • Texas Radio Shortwave marks seven years",
-        "summary": "Texas Radio Shortwave began on pirate station Radio GaGa in November 2019. For its seventh anniversary, the programme maker listed four broadcasts on 28 November UTC via Germany’s Channel 292 and Shortwave Radio Gold, using 3975, 6160 and 9670 kHz. The broadcasts were aimed at Europe or North America. These are scheduled slots, not confirmed reception in Australia.",
-        "sourceLabel": "Texas Radio Shortwave · anniversary schedule and station history",
-        "sourceUrl": "https://trswradio.com/"
-      },
-      {
         "id": "azadi-shortwave-return-20261127",
         "date": "2026-11-27",
         "headline": "CROSS-BORDER RADIO • Radio Azadi returns to Afghan shortwave",
@@ -74,14 +82,6 @@
         "summary": "European listeners logged Radio Intruder at 1737 UTC on 27 November, with station identifications noted later in the evening. Reception varied between a UK online receiver and France. This is an overseas listening report, not confirmed Australian reception or a regular schedule.",
         "sourceLabel": "HF Underground · dated reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173457.0.html"
-      },
-      {
-        "id": "channel292-pacific-music-december-2026",
-        "date": "2026-11-27",
-        "headline": "SHORTWAVE MUSIC • Pacific island music scheduled on Channel 292",
-        "summary": "Programme maker Bill Tilford says Uncle Bill’s Melting Pot will play Pacific island music on 18 December, 1600–1700 UTC (3–4 am Sydney on 19 December). Channel 292 in Germany is scheduled to carry it on 3955 and 6070 kHz. The programme accepts reception reports from online receivers; reception in Australia is not confirmed.",
-        "sourceLabel": "The SWLing Post · schedule from Bill Tilford",
-        "sourceUrl": "https://swling.com/blog/2026/11/december-2026-schedule-updates-from-the-isle-of-music-uncle-bills-melting-pot/"
       },
       {
         "id": "iran-dx-20261110",
