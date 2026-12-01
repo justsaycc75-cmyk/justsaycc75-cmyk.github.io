@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-01T21:05:23.836Z",
+    "checkedAt": "2026-12-01T21:59:07.094Z",
     "entries": [
+      {
+        "id": "shortwave-central-pacific-qsl-dec2026",
+        "date": "2026-12-01",
+        "headline": "RECEPTION CONFIRMATIONS • Australian relay and RNZ Pacific",
+        "summary": "Shortwave Central’s December report lists two listener confirmations, known as QSLs: an HCJB Japan relay via Reach Beyond Australia on 15460 kHz and RNZ Pacific on 7440 kHz. The report does not give reception dates or times. These are confirmations of past reception, not current frequencies or evidence of reception in Sydney.",
+        "sourceLabel": "Shortwave Central · December QSL Report",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/qsl-report-20-december-2026.html"
+      },
       {
         "id": "radio-europe-4880-20261201",
         "date": "2026-12-01",
@@ -76,14 +84,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173555.0.html"
       },
       {
-        "id": "sstv-6930-20261129",
-        "date": "2026-11-29",
-        "headline": "UNUSUAL SIGNAL • KDOG identified in music-and-picture thread",
-        "summary": "HF Underground’s 29 November thread is now labelled KDOG. Listeners reported USB music on 6935 kHz, a move to 6930 kHz at 0243 UTC, and slow-scan television pictures from 0259 UTC; one report identifies KDOG in the 0333 UTC picture. Reports include North American direct reception and online receivers in New York and Pennsylvania. This is a past overseas log, not live reception or evidence of a signal reaching Australia.",
-        "sourceLabel": "HF Underground · updated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173560.0.html"
-      },
-      {
         "id": "iran-dx-20261110",
         "date": "2026-11-10",
         "headline": "CLANDESTINE • Uncertain signal near Iran International channel",
@@ -102,8 +102,24 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-01T16:05:32.562Z",
+    "checkedAt": "2026-12-01T21:59:07.094Z",
     "entries": [
+      {
+        "id": "atsb-wedderburn-bankstown-repcon-20261201",
+        "date": "2026-12-01",
+        "headline": "ATSB publishes pilot concern about Bankstown routes near Wedderburn",
+        "summary": "The ATSB published a confidential safety report on 1 December about traffic near Wedderburn Aerodrome after changes to Bankstown arrival and departure routes. The pilot raised the concern on 27 September. Airservices said the airspace directly above Wedderburn did not change, while CASA said it had submitted a change to improve pilot awareness. This is a reported concern and agency responses, not an accident finding.",
+        "sourceLabel": "ATSB · safety report and agency responses",
+        "sourceUrl": "https://www.atsb.gov.au/repcon-reports/ra2026-00155"
+      },
+      {
+        "id": "airport-environment-approval-reform-20261201",
+        "date": "2026-12-01",
+        "headline": "New environmental approval rules take effect for major airport projects",
+        "summary": "From 1 December, work in a major airport development plan may need separate approval under federal environment law if it could significantly affect protected matters. The government says projects referred before 1 December continue under their previous assessment arrangements. This is a change to the approvals process, not a decision on any particular runway or terminal.",
+        "sourceLabel": "Australian Government · environment law changes",
+        "sourceUrl": "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform/greater-accountability-transparency-decision-making"
+      },
       {
         "id": "casa-piloted-advanced-air-mobility-consultation-dec2026",
         "date": "2026-12-01",
@@ -183,22 +199,6 @@
         "summary": "Airservices Australia says it will split the Southern Flightwatch region into South Western and South Eastern areas on 1 March 2027 so it can manage them separately. Both areas will keep the same published shortwave channels: 3461, 6565 and 8822 kHz on upper sideband. The notice’s February effective date is separate from the March switchover.",
         "sourceLabel": "Airservices Australia · SUP H02/27",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s27-h02.pdf"
-      },
-      {
-        "id": "bitre-international-aviation-aug2026",
-        "date": "2026-11-27",
-        "headline": "International passenger traffic was flat in August as fewer seats flew",
-        "summary": "The federal transport bureau’s 27 November release counted 3.65 million scheduled international passenger journeys to and from Australia in August 2026, down 0.1% from August 2025. Airlines offered 1% fewer seats, but filled 82.2% of available seats, up from 81.0%. Over the 12 months to August, international passenger traffic was up 4.5%.",
-        "sourceLabel": "BITRE · August 2026 statistical report",
-        "sourceUrl": "https://www.bitre.gov.au/sites/default/files/documents/International_airline_activity_0826.pdf"
-      },
-      {
-        "id": "qantaslink-albury-gold-coast-2026-11",
-        "date": "2026-11-26",
-        "headline": "QantasLink adds seasonal Albury–Gold Coast flights",
-        "summary": "The airline plans nonstop flights from March 2027 on Mondays, Fridays and Sundays during selected Easter, winter and spring holiday periods. QantasLink says it will offer more than 5,300 seats across those periods. The service is seasonal, not year-round.",
-        "sourceLabel": "Qantas Newsroom · 26 November announcement",
-        "sourceUrl": "https://news.qantas.com/media-releases/2026/qantaslink-to-connect-albury-wodonga-and-gold-coast-with-new-seasonal-flights"
       }
     ]
   }
