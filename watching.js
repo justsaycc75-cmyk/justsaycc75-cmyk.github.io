@@ -1,5 +1,12 @@
 (()=>{
   const shows={
+    'Crime 101':{
+      video:'f5y-cziwmMw',
+      link:'https://www.youtube.com/watch?v=f5y-cziwmMw',
+      linkLabel:'Official trailer · Amazon MGM Studios',
+      summary:'A meticulous jewel thief working along Los Angeles’ 101 freeway plans one final heist, while a determined detective closes in and an insurance broker becomes entangled in the crime.',
+      source:'Amazon MGM Studios'
+    },
     'The Dark':{
       link:'https://www.digitalspy.com/tv/a71570844/the-dark-itv-crime-drama-trailer/',
       linkLabel:'Trailer and story · Digital Spy',
