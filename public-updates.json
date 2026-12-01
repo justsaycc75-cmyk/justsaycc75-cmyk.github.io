@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-11-30T13:00:44.358Z",
+    "checkedAt": "2026-12-01T00:59:31.633Z",
     "entries": [
+      {
+        "id": "airnz-trans-tasman-capacity-mar-oct-2027",
+        "date": "2026-12-01",
+        "headline": "Air New Zealand plans 170,000 more trans-Tasman seats in 2027",
+        "summary": "Air New Zealand plans to offer about 9% more seats between Australia and New Zealand from March to October 2027 than in the same period this year, Karryon reports. The plan includes bigger aircraft on three early Auckland–Sydney Kingsford Smith services, extra flights between Sydney and Queenstown at peak times, and a longer Auckland–Hobart season.",
+        "sourceLabel": "Karryon aviation report",
+        "sourceUrl": "https://karryon.com.au/industry-news/airline/air-new-zealand-ups-capacity/"
+      },
       {
         "id": "perth-christchurch-air-nz-20261130",
         "date": "2026-11-30",
@@ -191,14 +199,6 @@
         "summary": "Three people were seriously injured when a sightseeing helicopter landed hard in shallow water in May 2025. The final report found that rotor speed likely fell below the target range during the descent and did not recover. The operator has updated its passenger safety briefing.",
         "sourceLabel": "ATSB",
         "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-hard-water-landing-after-rotor-rpm-reduced"
-      },
-      {
-        "id": "atsb-darwin-fuel-2026-11",
-        "date": "2026-11-25",
-        "headline": "ATSB explains Darwin beach forced landing",
-        "summary": "A Cessna 207 lost engine power in June and landed on a beach near Darwin. The final report found that an improperly sealed fuel cap almost certainly let fuel escape. No one was injured.",
-        "sourceLabel": "ATSB",
-        "sourceUrl": "https://www.atsb.gov.au/news/2026/darwin-beach-forced-landing-due-unsecured-fuel-cap"
       }
     ]
   }
