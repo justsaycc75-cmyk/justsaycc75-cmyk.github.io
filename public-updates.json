@@ -1,15 +1,15 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-01T19:02:56.292Z",
+    "checkedAt": "2026-12-01T21:05:23.836Z",
     "entries": [
       {
-        "id": "imaginary-stations-kmrt-prog-maine-2026-12-01",
+        "id": "radio-europe-4880-20261201",
         "date": "2026-12-01",
-        "headline": "BROADCAST SCHEDULE • Imaginary Stations lines up KMRT and Radio Prog",
-        "summary": "The producers list KMRT for Wednesday 2 December at 03:00 UTC (2 pm AEDT) on 9395 kHz via WRMI. Radio Prog Part Two follows at 19:00 UTC (6 am AEDT Thursday) on 3975 kHz via Shortwave Gold. The same announcement lists weekend broadcasts featuring music from Maine. These are scheduled transmissions, not confirmed Australian reception.",
-        "sourceLabel": "Imaginary Stations via The SWLing Post",
-        "sourceUrl": "https://swling.com/blog/2026/12/supermarkets-prog-rock-and-a-trip-to-maine/"
+        "headline": "PIRATE LOG • Radio Europe identified on 4880 kHz AM",
+        "summary": "HF Underground’s 1 December thread records music from 0746 UTC and a Radio Europe jingle at 0748 UTC in a report from Nottingham, UK. A listener in western France also noted an identification at 0816 UTC; later music was reported through a UK online receiver. These are past overseas reception logs, not a transmission schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Radio Europe thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173667.msg526549.html"
       },
       {
         "id": "liquid-6955-20261130",
@@ -84,20 +84,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173560.0.html"
       },
       {
-        "id": "bandaid-6955-20261129",
-        "date": "2026-11-29",
-        "headline": "PIRATE LOG • Bandaid Radio identified on 6955 kHz USB",
-        "summary": "A listener in Hamilton, Ontario logged music from 0230 UTC on 29 November and Bandaid Radio identifications at 0244 and 0258 UTC. California listeners also reported reception, with strength and fading varying by location. These are past North American listening reports, not a scheduled broadcast or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173559.0.html"
-      },
-      {
         "id": "iran-dx-20261110",
         "date": "2026-11-10",
         "headline": "CLANDESTINE • Uncertain signal near Iran International channel",
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
+      },
+      {
+        "id": "noble-skywave-20261029",
+        "date": "2026-10-29",
+        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
+        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
+        "sourceLabel": "US Army · public exercise report",
+        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
