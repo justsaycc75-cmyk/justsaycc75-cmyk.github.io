@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-01T00:59:31.633Z",
+    "checkedAt": "2026-12-01T04:02:55.735Z",
     "entries": [
+      {
+        "id": "casa-piloted-advanced-air-mobility-consultation-dec2026",
+        "date": "2026-12-01",
+        "headline": "CASA seeks feedback on rules for piloted air taxis",
+        "summary": "Australia’s aviation safety regulator is asking how new aircraft such as electric vertical-take-off air taxis could fit into existing safety rules. Its proposal covers areas including pilot licensing, airspace and maintenance; it is not a rule change and does not cover remotely piloted or automated aircraft. Feedback closes on 4 January 2027.",
+        "sourceLabel": "CASA consultation announcement",
+        "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/have-your-say-our-proposed-regulatory-approach-piloted-advanced-air-mobility"
+      },
       {
         "id": "airnz-trans-tasman-capacity-mar-oct-2027",
         "date": "2026-12-01",
@@ -111,6 +119,14 @@
         "summary": "Air New Zealand plans to offer about 9% more seats between Australia and New Zealand from March to October 2027 than in the same period this year, Karryon reports. The plan includes bigger aircraft on three early Auckland–Sydney Kingsford Smith services, extra flights between Sydney and Queenstown at peak times, and a longer Auckland–Hobart season.",
         "sourceLabel": "Karryon aviation report",
         "sourceUrl": "https://karryon.com.au/industry-news/airline/air-new-zealand-ups-capacity/"
+      },
+      {
+        "id": "casa-commercial-drone-guide-nov2026",
+        "date": "2026-11-30",
+        "headline": "CASA publishes plain-English guide for commercial drone pilots",
+        "summary": "The free guide brings existing Australian commercial drone rules and guidance together, from licensing and approvals to training, records and maintenance. It also covers specialised operations such as flying beyond visual line of sight. The guide explains existing requirements rather than announcing new rules.",
+        "sourceLabel": "CASA commercial drone guide announcement",
+        "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/new-plain-english-guide-commercial-drone-operators"
       },
       {
         "id": "perth-christchurch-air-nz-20261130",
@@ -183,22 +199,6 @@
         "summary": "The airline plans nonstop flights from March 2027 on Mondays, Fridays and Sundays during selected Easter, winter and spring holiday periods. QantasLink says it will offer more than 5,300 seats across those periods. The service is seasonal, not year-round.",
         "sourceLabel": "Qantas Newsroom · 26 November announcement",
         "sourceUrl": "https://news.qantas.com/media-releases/2026/qantaslink-to-connect-albury-wodonga-and-gold-coast-with-new-seasonal-flights"
-      },
-      {
-        "id": "atsb-sydney-aircraft-separation-ao-2026-105",
-        "date": "2026-11-26",
-        "headline": "ATSB investigating Sydney Airport go-around",
-        "summary": "A Qantas 737 went around at Sydney Airport on 25 November before it was cleared to land, after its crew reported seeing an Air New Zealand A321 crossing the runway. No one was injured. The ATSB is collecting evidence and has not released findings.",
-        "sourceLabel": "ATSB investigation",
-        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2026-105"
-      },
-      {
-        "id": "atsb-ocean-grove-r44-final-2026-11",
-        "date": "2026-11-26",
-        "headline": "ATSB reports on Ocean Grove helicopter water landing",
-        "summary": "Three people were seriously injured when a sightseeing helicopter landed hard in shallow water in May 2025. The final report found that rotor speed likely fell below the target range during the descent and did not recover. The operator has updated its passenger safety briefing.",
-        "sourceLabel": "ATSB",
-        "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-hard-water-landing-after-rotor-rpm-reduced"
       }
     ]
   }
