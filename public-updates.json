@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-01T06:57:18.841Z",
+    "checkedAt": "2026-12-01T06:59:59.923Z",
     "entries": [
+      {
+        "id": "imaginary-stations-kmrt-prog-maine-2026-12-01",
+        "date": "2026-12-01",
+        "headline": "BROADCAST SCHEDULE • Imaginary Stations lines up KMRT and Radio Prog",
+        "summary": "The producers list KMRT for Wednesday 2 December at 03:00 UTC (2 pm AEDT) on 9395 kHz via WRMI. Radio Prog Part Two follows at 19:00 UTC (6 am AEDT Thursday) on 3975 kHz via Shortwave Gold. The same announcement lists weekend broadcasts featuring music from Maine. These are scheduled transmissions, not confirmed Australian reception.",
+        "sourceLabel": "Imaginary Stations via The SWLing Post",
+        "sourceUrl": "https://swling.com/blog/2026/12/supermarkets-prog-rock-and-a-trip-to-maine/"
+      },
       {
         "id": "liquid-6955-20261130",
         "date": "2026-11-30",
@@ -90,14 +98,6 @@
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
-      },
-      {
-        "id": "noble-skywave-20261029",
-        "date": "2026-10-29",
-        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
-        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
-        "sourceLabel": "US Army · public exercise report",
-        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
