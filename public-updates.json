@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-11-30T20:58:31.780Z",
+    "checkedAt": "2026-12-01T06:57:18.841Z",
     "entries": [
+      {
+        "id": "liquid-6955-20261130",
+        "date": "2026-11-30",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
+        "summary": "Listeners in Ontario and Ohio reported Liquid Radio on 30 November UTC. The Ontario log began at 2318 UTC (10:18 am Sydney on 1 December), with identifications at 2332 and 2340 UTC; the Ohio listener also noted the 2340 identification. These are past North American reception reports, not a broadcast schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Liquid Radio thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173664.msg526513.html"
+      },
+      {
+        "id": "e11-logs-20261130",
+        "date": "2026-11-30",
+        "headline": "NUMBERS STATION • E11 logged through the Netherlands receiver",
+        "summary": "A listener’s 30 November report lists E11 on upper sideband through the University of Twente receiver, including 5855 kHz at 0645 UTC and 6849 kHz at 1900 UTC. The report was posted on 1 December. These are records of overseas reception, not confirmed future transmissions or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated E11 listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg526519.html"
+      },
+      {
+        "id": "s11a-logs-20261130",
+        "date": "2026-11-30",
+        "headline": "NUMBERS STATION • S11a reported on 9050 and 6252 kHz USB",
+        "summary": "An HF Underground listener reported S11a via the University of Twente receiver on 30 November: 9050 kHz USB at 0700 UTC and 6252 kHz USB at 0915 UTC. The report was posted on 1 December. This is a past overseas listening report, not a schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated S11a listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172084.msg526518.html"
+      },
       {
         "id": "unid-bell-6960-20261130",
         "date": "2026-11-30",
@@ -26,14 +50,6 @@
         "summary": "HF Underground listeners logged big-band music and vintage advertisements from 0035 UTC on 30 November (11:35 am Sydney), with VFO Radio identifications from 0047 UTC. Reports include direct reception in North America and online receivers in New York and Vermont. Sign-off was reported around 0130 UTC. This is a completed overseas listening report, not a live broadcast or confirmation of Australian reception.",
         "sourceLabel": "HF Underground · dated VFO reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173633.0.html"
-      },
-      {
-        "id": "liquid-6870-20261130",
-        "date": "2026-11-30",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6870 kHz AM",
-        "summary": "A listener in Hamilton, Ontario reported electronic music from 0220 UTC on 30 November, with Liquid Radio identifications at 0225, 0235 and 0249 UTC. Noise increased toward the end of the log. This is a past Canadian reception report, not a regular transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Liquid Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173635.0.html"
       },
       {
         "id": "digital-pirate-6975-20261129",
@@ -66,22 +82,6 @@
         "summary": "A listener in Hamilton, Ontario logged music from 0230 UTC on 29 November and Bandaid Radio identifications at 0244 and 0258 UTC. California listeners also reported reception, with strength and fading varying by location. These are past North American listening reports, not a scheduled broadcast or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground · dated reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173559.0.html"
-      },
-      {
-        "id": "e11-49-reference-20261128",
-        "date": "2026-11-28",
-        "headline": "NUMBERS STATION • E11 activity page adds a November message",
-        "summary": "Priyom’s E11 schedule 49 page, updated on 28 November, lists a 37-group message against 28–29 November. Its November reference schedule gives 5371 kHz at 0700 UTC, which is 6 pm Sydney; Priyom identifies E11’s mode as USB. This is a published activity record and schedule reference, not confirmation of a transmission at viewing time or reception in Australia.",
-        "sourceLabel": "Priyom · E11 activity reference",
-        "sourceUrl": "https://priyom.org/number-stations/english/e11/49"
-      },
-      {
-        "id": "intruder-6290-20261127",
-        "date": "2026-11-27",
-        "headline": "PIRATE LOG • Radio Intruder heard on 6290 kHz AM",
-        "summary": "European listeners logged Radio Intruder at 1737 UTC on 27 November, with station identifications noted later in the evening. Reception varied between a UK online receiver and France. This is an overseas listening report, not confirmed Australian reception or a regular schedule.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173457.0.html"
       },
       {
         "id": "iran-dx-20261110",
