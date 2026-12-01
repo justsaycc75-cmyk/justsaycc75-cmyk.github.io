@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-01T06:59:59.879Z",
-  "headline": "Australian shares build on Wall Street’s tech rebound as gold slips",
+  "updatedAt": "2026-12-01T19:05:35.458Z",
+  "headline": "Chipmakers lift Wall Street as higher oil pushes US yields up",
   "paragraphs": [
-    "Australian shares opened December higher after another US tech rebound. In AP’s Tuesday afternoon snapshot, the ASX 200 was up about 0.8% at 8,995.70. Property and several big banks supported the earlier advance. That’s an afternoon reading, not a confirmed closing level.",
-    "At Monday’s New York close, the S&P 500 gained 0.6% to 7,344.73 and the Dow edged up 0.1% to 50,823.73. Broadcom and Micron helped lift the Nasdaq Composite 1.4% to 24,479.21. The bigger move in the Nasdaq than the Dow shows how much of the rebound came from tech. It trimmed, but didn’t erase, November’s losses.",
-    "The Australian dollar barely moved on the RBA’s Tuesday reference rate, slipping to 66.40 US cents from 66.43 on Monday. Spot gold fell 0.7% to US$3,602 a troy ounce at 1:28 pm Sydney, after losing 6.4% in November. Reuters pointed to a firm US dollar and expectations of a Fed rate rise next week. A stronger dollar makes bullion more expensive for overseas buyers, while higher yields make it less attractive to hold an asset that pays no interest.",
-    "Oil futures edged up in early Tuesday trade after falling over November. At noon Sydney, Reuters put Brent at US$90.66 a barrel, up 22 US cents, and West Texas Intermediate at US$82.52, up 12 US cents. Shipping disruption in the Strait of Hormuz supported prices, but signs of improving supply limited the gains."
+    "Chipmakers led Tuesday’s US session. At 4:36 am Wednesday in Sydney (12:36 pm Tuesday in New York), the S&P 500 was up 0.7%, the Nasdaq Composite 1.0% and the Dow 0.3%, according to AP. Nvidia, Broadcom and AMD helped drive the gains, while higher yields weighed on homebuilders. These are intraday figures, not the US close.",
+    "Australia’s rally was broader: the ASX 200 closed 0.8% higher on Tuesday, with all 11 sectors finishing up. The Australian dollar was little changed at the RBA’s Tuesday reference rate of 66.40 US cents, versus 66.43 on Monday. The next local test is the September-quarter GDP release at 11:30 am Sydney on Wednesday.",
+    "Spot gold recovered from an early dip to US$3,637.19 a troy ounce at 1:17 am Sydney, up 0.3% on Reuters’ reading. The bounce came after a 6.4% November fall. US jobs reports are still ahead, and expectations of a Fed rate rise next week remain a headwind for gold, which pays no interest.",
+    "Brent crude rose 4.3% to US$94.29 a barrel in AP’s US-session report. Reuters had already reported a rise in oil futures in London as disruption in the Strait of Hormuz outweighed signs of improving supply. AP said higher oil and stronger-than-expected US economic data helped lift the US 10-year Treasury yield to 5.05%, from 4.93% late Monday."
   ],
   "sources": [
     {
-      "label": "AP: Tuesday Australian shares snapshot",
+      "label": "AP: Tuesday US stocks, Brent and bond yields",
       "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
     },
     {
-      "label": "AFR: Tuesday local sector moves",
-      "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-lower-ai-stocks-help-wall-street-trim-losses-20261201-p61ild"
-    },
-    {
-      "label": "AP: Monday Wall Street close",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b"
+      "label": "ABC: Tuesday Australian sharemarket close",
+      "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
     },
     {
       "label": "RBA: AUD reference rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Tuesday spot gold",
-      "url": "https://theedgemalaysia.com/node/828006"
+      "label": "ABS: September-quarter GDP release time",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product"
     },
     {
-      "label": "Reuters: Tuesday Brent and WTI futures",
-      "url": "https://www.brecorder.com/news/40447365/kiwi-in-brief-skid-after-weak-jobs-data-aussie-pressured-by-dovish-rba-turn"
+      "label": "Reuters: US morning spot gold",
+      "url": "https://ca.marketscreener.com/news/gold-recoups-losses-as-dollar-rally-pauses-ahead-of-us-jobs-data-ce7851dfda8dff25"
+    },
+    {
+      "label": "Reuters: London oil futures",
+      "url": "https://in.marketscreener.com/news/oil-gains-more-than-1-as-mideast-disruptions-counter-supply-glut-concern-ce7851dfd88ff625"
     }
   ]
 }
