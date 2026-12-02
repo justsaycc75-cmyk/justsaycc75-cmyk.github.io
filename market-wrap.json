@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-12-02T07:06:11.465Z",
-  "headline": "Energy stocks lift the ASX despite weaker growth as Brent tops US$95",
+  "updatedAt": "2026-12-02T19:00:52.827Z",
+  "headline": "Wall Street splits as Nvidia slips, while gold and oil both rise",
   "paragraphs": [
-    "Australian shares recovered from a dip after the GDP release on Wednesday 2 December. The ASX 200 closed up 0.8% at about 9,066, with energy shares leading as crude prices rose. The ABS reported that the economy grew 0.3% in the September quarter and 1.9% over the year, softer than expected. The Australian dollar also recovered from its initial dip and was trading at 66.31 US cents around 4:15 pm Sydney time.",
-    "Wall Street’s Tuesday cash session ended higher, led by the rebound in chip and AI shares. The S&P 500 gained 0.8% to 7,404.20, the Nasdaq Composite rose 1.3%, and the Dow added 0.2%. Stronger US economic data and the oil jump lifted Treasury yields, with the 10-year yield still above 5% in Wednesday’s Sydney afternoon snapshot.",
-    "Brent crude futures were up 0.3% at US$95.10 a barrel around 4:15 pm Sydney time, and US WTI futures were up 0.4% at US$86.74. Those were trading prices, not settlements. The gains followed a sharp overnight rally as reports of attacks on shipping in the Strait of Hormuz raised concerns about supply.",
-    "Spot gold was little changed at about US$3,604 a troy ounce in the same afternoon snapshot, down 0.1%. Reuters reported that a firmer US dollar and expectations of a Federal Reserve rate rise were weighing on gold. That helps explain why it did not rise alongside oil despite the renewed shipping concerns."
+    "US shares were mixed in Wednesday’s cash session. At 4:42 am Thursday in Sydney (12:42 pm Wednesday in New York), the S&P 500 was up 0.2% and the Dow rose 0.8%, but the Nasdaq Composite was down 0.3%, according to AP. Nvidia was the biggest drag on the S&P 500 even as most US stocks rose. These are intraday readings, not closing figures.",
+    "The ASX 200 last closed at about 9,066 on Wednesday, up 0.8%. Energy shares helped the market recover after Australia’s September-quarter growth came in at 0.3%, or 1.9% over the year. Wednesday’s RBA reference rate put the Australian dollar at 66.33 US cents, down from 66.40 on Tuesday. That is a local reference rate, not an overnight quote.",
+    "Spot gold reversed its earlier weakness and rose 1.1% to US$3,645.29 a troy ounce at 3:20 am Thursday Sydney time, Reuters reported. ADP counted 76,000 new US private-sector jobs in November, slightly below the 80,000 expected in Reuters’ poll. The softer reading eased some concern about rates staying higher for longer, but the official US jobs report is still ahead.",
+    "Brent crude futures were up 0.7% at US$95.43 a barrel at 2:58 am Thursday Sydney time, with US WTI futures up 0.9% at US$87.20. Reuters said new reports of shipping attacks in the Gulf kept supply concerns in focus, despite a larger-than-expected rise in US crude inventories. Both oil prices were intraday, not settlements."
   ],
   "sources": [
     {
-      "label": "ABC: Wednesday ASX close and afternoon market prices",
+      "label": "AP: Wednesday US cash-session update",
+      "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+    },
+    {
+      "label": "ABC: Wednesday ASX close",
       "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
     },
     {
@@ -17,16 +21,20 @@
       "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
     },
     {
-      "label": "AP: Tuesday Wall Street closing figures",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+      "label": "RBA: Wednesday AUD reference rate",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html?v=2025-05-13-11-51-20"
     },
     {
-      "label": "Reuters: Brent and WTI futures",
-      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+      "label": "ADP: November private-sector employment",
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November"
     },
     {
-      "label": "Reuters: Spot gold, the US dollar and rate expectations",
+      "label": "Reuters: Wednesday US-session spot gold",
       "url": "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/"
+    },
+    {
+      "label": "Reuters: Wednesday Brent and WTI futures",
+      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
     }
   ]
 }
