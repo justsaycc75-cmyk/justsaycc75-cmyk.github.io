@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-01T21:59:07.094Z",
+    "checkedAt": "2026-12-02T00:57:15.633Z",
     "entries": [
+      {
+        "id": "airservices-sunshine-coast-taxiway-works-dec2026",
+        "date": "2026-12-01",
+        "headline": "SUNSHINE COAST • Overnight taxiway works from 6 December",
+        "summary": "Airservices published a notice on 1 December for four overnight shifts at Sunshine Coast Airport. Work is scheduled from 9 pm to 5 am Queensland time (1100–1900 UTC), starting Sunday 6 December and finishing Thursday morning. Some taxiways will close during the work, but runway 13/31 is scheduled to remain available.",
+        "sourceLabel": "Airservices Australia · H57/26 (PDF)",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h57.pdf"
+      },
       {
         "id": "atsb-wedderburn-bankstown-repcon-20261201",
         "date": "2026-12-01",
@@ -191,14 +199,6 @@
         "summary": "Airservices says both runways and the taxiways are scheduled to close for pavement and lighting works on the nights of 14, 15 and 16 December. Each closure is planned from 10:30 pm to 5:30 am the following morning, Queensland time.",
         "sourceLabel": "Airservices Australia circular",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h56.pdf"
-      },
-      {
-        "id": "airservices-southern-hf-split-2027",
-        "date": "2026-11-27",
-        "headline": "Southern aviation HF area to split in March",
-        "summary": "Airservices Australia says it will split the Southern Flightwatch region into South Western and South Eastern areas on 1 March 2027 so it can manage them separately. Both areas will keep the same published shortwave channels: 3461, 6565 and 8822 kHz on upper sideband. The notice’s February effective date is separate from the March switchover.",
-        "sourceLabel": "Airservices Australia · SUP H02/27",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s27-h02.pdf"
       }
     ]
   }
