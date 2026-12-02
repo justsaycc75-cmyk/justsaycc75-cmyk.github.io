@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-01T21:59:07.094Z",
+    "checkedAt": "2026-12-02T07:05:12.846Z",
     "entries": [
+      {
+        "id": "wdog-4070-20261202",
+        "date": "2026-12-02",
+        "headline": "PIRATE LOG • WDOG identified on 4070 kHz USB",
+        "summary": "HF Underground listeners logged WDOG from 0025 UTC on 2 December (11:25 am Sydney). Reports from Ontario and Ohio noted voice identifications, with a Morse-code identification also reported at 0034 UTC. Music and dog howls continued until sign-off around 0201–0202 UTC. These are past North American reception reports, including online receivers there, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated WDOG reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173699.msg526609.html"
+      },
+      {
+        "id": "wtf-6955-20261201",
+        "date": "2026-12-01",
+        "headline": "PIRATE LOG • WTF Radio Worldwide recorded on 6955 kHz USB",
+        "summary": "A listener in Wyomissing, Pennsylvania reported a recording of WTF Radio Worldwide beginning at 2229 UTC on 1 December (9:29 am Sydney on 2 December), with a male announcer’s identification at 2231 UTC. The report was posted on 2 December. This is a past overseas listening log, not a live transmission, a regular schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated WTF Radio report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173700.msg526611.html"
+      },
       {
         "id": "shortwave-central-pacific-qsl-dec2026",
         "date": "2026-12-01",
@@ -60,28 +76,12 @@
         "sourceUrl": "https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/"
       },
       {
-        "id": "vfo-6950-20261130",
-        "date": "2026-11-30",
-        "headline": "PIRATE LOG • VFO Radio’s Thanksgiving show heard on 6950 kHz USB",
-        "summary": "HF Underground listeners logged big-band music and vintage advertisements from 0035 UTC on 30 November (11:35 am Sydney), with VFO Radio identifications from 0047 UTC. Reports include direct reception in North America and online receivers in New York and Vermont. Sign-off was reported around 0130 UTC. This is a completed overseas listening report, not a live broadcast or confirmation of Australian reception.",
-        "sourceLabel": "HF Underground · dated VFO reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173633.0.html"
-      },
-      {
         "id": "digital-pirate-6975-20261129",
         "date": "2026-11-29",
         "headline": "DIGITAL PIRATE • 6975 Digital Pirate Radio logged in DRM",
         "summary": "HF Underground listeners reported a DRM digital broadcast on 6975 kHz from 2030 UTC on 29 November. A decoded station label and voice identifications named 6975 Digital Pirate Radio; one report says the announcer called it an inaugural broadcast. Audio decoding was intermittent, and another listener received only text. These are past overseas reports, not a broadcast schedule or confirmation of Australian reception.",
         "sourceLabel": "HF Underground · dated DRM reception thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173624.0.html"
-      },
-      {
-        "id": "wolverine-6965-20261129",
-        "date": "2026-11-29",
-        "headline": "PIRATE LOG • Wolverine Radio heard on 6965 kHz USB",
-        "summary": "HF Underground listeners logged a music-themed programme from 0111 UTC on 29 November, with Wolverine Radio identifications and a slow-scan television image at 0156 UTC. Reports included direct reception in North America and online receivers in Michigan, Texas and Vermont. This is a past overseas log, not a schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173555.0.html"
       },
       {
         "id": "iran-dx-20261110",
