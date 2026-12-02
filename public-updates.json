@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-02T00:57:15.633Z",
+    "checkedAt": "2026-12-02T12:57:20.182Z",
     "entries": [
+      {
+        "id": "virgin-faaa-stoppages-20261202",
+        "date": "2026-12-02",
+        "headline": "VIRGIN AUSTRALIA • Cabin crew union plans 7 December stoppages",
+        "summary": "The Flight Attendants’ Association of Australia told ABC News that members plan to stop work from 6–7 am and 5–6 pm on Monday 7 December, following other work bans due to start on Saturday. Virgin’s in-principle agreement with the Transport Workers’ Union is separate. The planned action could affect flights, but no specific cancellations are confirmed in the report. Check Virgin’s flight status before heading to the airport.",
+        "sourceLabel": "ABC News · Virgin cabin crew industrial action",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694"
+      },
       {
         "id": "airservices-sunshine-coast-taxiway-works-dec2026",
         "date": "2026-12-01",
@@ -191,14 +199,6 @@
         "summary": "A brief released on 27 November describes a light aircraft striking a runway inspection vehicle while landing at Proserpine on 8 August. No injuries were reported. The ATSB did not investigate the occurrence or independently verify the information it received.",
         "sourceLabel": "ATSB occurrence brief",
         "sourceUrl": "https://www.atsb.gov.au/occurrence-briefs/ab-2026-044"
-      },
-      {
-        "id": "airservices-gold-coast-overnight-works-2026-12",
-        "date": "2026-11-27",
-        "headline": "Gold Coast Airport schedules three overnight closures",
-        "summary": "Airservices says both runways and the taxiways are scheduled to close for pavement and lighting works on the nights of 14, 15 and 16 December. Each closure is planned from 10:30 pm to 5:30 am the following morning, Queensland time.",
-        "sourceLabel": "Airservices Australia circular",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h56.pdf"
       }
     ]
   }
