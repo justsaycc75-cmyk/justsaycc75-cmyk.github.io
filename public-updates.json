@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-03T10:05:13.778Z",
+    "checkedAt": "2026-12-03T21:03:14.066Z",
     "entries": [
       {
         "id": "bandaid-6945-20261203",
@@ -84,20 +84,20 @@
         "sourceUrl": "https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/"
       },
       {
-        "id": "digital-pirate-6975-20261129",
-        "date": "2026-11-29",
-        "headline": "DIGITAL PIRATE • 6975 Digital Pirate Radio logged in DRM",
-        "summary": "HF Underground listeners reported a DRM digital broadcast on 6975 kHz from 2030 UTC on 29 November. A decoded station label and voice identifications named 6975 Digital Pirate Radio; one report says the announcer called it an inaugural broadcast. Audio decoding was intermittent, and another listener received only text. These are past overseas reports, not a broadcast schedule or confirmation of Australian reception.",
-        "sourceLabel": "HF Underground · dated DRM reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173624.0.html"
-      },
-      {
         "id": "iran-dx-20261110",
         "date": "2026-11-10",
         "headline": "CLANDESTINE • Uncertain signal near Iran International channel",
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
+      },
+      {
+        "id": "noble-skywave-20261029",
+        "date": "2026-10-29",
+        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
+        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
+        "sourceLabel": "US Army · public exercise report",
+        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
