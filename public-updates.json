@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-02T21:10:43.571Z",
+    "checkedAt": "2026-12-03T06:56:59.856Z",
     "entries": [
+      {
+        "id": "liquid-6955-20261203",
+        "date": "2026-12-03",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6955 kHz AM",
+        "summary": "A thread initially marked unidentified records music from 0057 UTC on 3 December (11:57 am Sydney). Listeners using receivers in Tennessee and Michigan reported Liquid Radio identifications at 0106 and 0113 UTC; a New Mexico listener also heard an identification at 0147 UTC. These are past North American reception reports, not a schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Liquid Radio thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173746.0.html"
+      },
+      {
+        "id": "radio-6935-20261203",
+        "date": "2026-12-03",
+        "headline": "PIRATE LOG • Radio 6935 heard with music and spoof commercials",
+        "summary": "HF Underground listeners reported Radio 6935 on 6935 kHz AM from 0007 UTC on 3 December (11:07 am Sydney). An Ontario listener noted an identification at 0022 UTC and sign-off at 0056 UTC; a Cape Cod listener also reported a station identification at 0048 UTC. These are past overseas reception logs, not a live transmission, a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated Radio 6935 thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173745.0.html"
+      },
+      {
+        "id": "ion-6955-20261202",
+        "date": "2026-12-02",
+        "headline": "PIRATE LOG • Ion Radio carries vintage drama on 6955 kHz AM",
+        "summary": "Listeners in Connecticut and Ontario reported Ion Radio on 2 December UTC, with both noting its identification at 2010 UTC (7:10 am Sydney on 3 December). The broadcast included The Shadow and The Lone Ranger; the Ontario log records sign-off at 2106 UTC. These are past North American reception reports, not a regular schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Ion Radio thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173729.0.html"
+      },
       {
         "id": "wdog-4070-20261202",
         "date": "2026-12-02",
@@ -12,36 +36,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173699.msg526609.html"
       },
       {
-        "id": "wtf-6955-20261201",
-        "date": "2026-12-01",
-        "headline": "PIRATE LOG • WTF Radio Worldwide recorded on 6955 kHz USB",
-        "summary": "A listener in Wyomissing, Pennsylvania reported a recording of WTF Radio Worldwide beginning at 2229 UTC on 1 December (9:29 am Sydney on 2 December), with a male announcer’s identification at 2231 UTC. The report was posted on 2 December. This is a past overseas listening log, not a live transmission, a regular schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated WTF Radio report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173700.msg526611.html"
-      },
-      {
         "id": "shortwave-central-pacific-qsl-dec2026",
         "date": "2026-12-01",
         "headline": "RECEPTION CONFIRMATIONS • Australian relay and RNZ Pacific",
         "summary": "Shortwave Central’s December report lists two listener confirmations, known as QSLs: an HCJB Japan relay via Reach Beyond Australia on 15460 kHz and RNZ Pacific on 7440 kHz. The report does not give reception dates or times. These are confirmations of past reception, not a current schedule or evidence of reception in Sydney.",
         "sourceLabel": "Shortwave Central · December QSL Report",
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/qsl-report-20-december-2026.html"
-      },
-      {
-        "id": "radio-europe-4880-20261201",
-        "date": "2026-12-01",
-        "headline": "PIRATE LOG • Radio Europe identified on 4880 kHz AM",
-        "summary": "HF Underground’s 1 December thread records music from 0746 UTC and a Radio Europe jingle at 0748 UTC in a report from Nottingham, UK. A listener in western France also noted an identification at 0816 UTC; later music was reported through a UK online receiver. These are past overseas reception logs, not a transmission schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Radio Europe thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173667.msg526549.html"
-      },
-      {
-        "id": "liquid-6955-20261130",
-        "date": "2026-11-30",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
-        "summary": "Listeners in Ontario and Ohio reported Liquid Radio on 30 November UTC. The Ontario log began at 2318 UTC (10:18 am Sydney on 1 December), with identifications at 2332 and 2340 UTC; the Ohio listener also noted the 2340 identification. These are past North American reception reports, not a broadcast schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Liquid Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173664.msg526513.html"
       },
       {
         "id": "e11-logs-20261130",
