@@ -1,40 +1,28 @@
 {
-  "updatedAt": "2026-12-02T19:00:52.827Z",
-  "headline": "Wall Street splits as Nvidia slips, while gold and oil both rise",
+  "updatedAt": "2026-12-03T06:57:04.391Z",
+  "headline": "Miners lift the ASX as Nvidia weighs on Wall Street",
   "paragraphs": [
-    "US shares were mixed in Wednesday’s cash session. At 4:42 am Thursday in Sydney (12:42 pm Wednesday in New York), the S&P 500 was up 0.2% and the Dow rose 0.8%, but the Nasdaq Composite was down 0.3%, according to AP. Nvidia was the biggest drag on the S&P 500 even as most US stocks rose. These are intraday readings, not closing figures.",
-    "The ASX 200 last closed at about 9,066 on Wednesday, up 0.8%. Energy shares helped the market recover after Australia’s September-quarter growth came in at 0.3%, or 1.9% over the year. Wednesday’s RBA reference rate put the Australian dollar at 66.33 US cents, down from 66.40 on Tuesday. That is a local reference rate, not an overnight quote.",
-    "Spot gold reversed its earlier weakness and rose 1.1% to US$3,645.29 a troy ounce at 3:20 am Thursday Sydney time, Reuters reported. ADP counted 76,000 new US private-sector jobs in November, slightly below the 80,000 expected in Reuters’ poll. The softer reading eased some concern about rates staying higher for longer, but the official US jobs report is still ahead.",
-    "Brent crude futures were up 0.7% at US$95.43 a barrel at 2:58 am Thursday Sydney time, with US WTI futures up 0.9% at US$87.20. Reuters said new reports of shipping attacks in the Gulf kept supply concerns in focus, despite a larger-than-expected rise in US crude inventories. Both oil prices were intraday, not settlements."
+    "Australian shares rose on Thursday, with the ASX 200 closing 55 points higher at 9,121.60, up 0.6%. Miners and banks helped lift the index even as the Australian dollar weakened. The ABC’s late-afternoon snapshot put the dollar at 66.19 US cents, down 0.3%, at about 4:40 pm Sydney time.",
+    "New York finished Wednesday mixed. The Dow gained 0.6% to 51,257.32 and about two-thirds of S&P 500 stocks rose, but the S&P 500 itself slipped 0.04% to 7,401.26. Nvidia’s fall weighed on the benchmarks, and the tech-heavy Nasdaq Composite ended 0.45% lower at 24,689.01. Those are US cash closes, not Thursday futures.",
+    "Spot gold was little changed at US$3,651.91 a troy ounce at 5:15 pm Sydney time on Thursday, Reuters reported, after trading as high as US$3,679.59 on Wednesday. Attention has shifted from the softer private payrolls reading to Friday’s official US jobs report, which comes before next week’s Federal Reserve decision.",
+    "Oil gave back its modest early gains in the later Australian snapshot. Brent crude was quoted at US$94.83 a barrel around 4:40 pm Sydney time, down 0.5% in the ABC snapshot. US WTI futures were US$87.06 at the earlier Reuters check around 2:57 pm. Both were intraday readings. Gulf shipping risks supported prices earlier, while a larger-than-expected rise in US crude stocks limited the rally."
   ],
   "sources": [
     {
-      "label": "AP: Wednesday US cash-session update",
-      "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+      "label": "ABC: Australian close and late market snapshot",
+      "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
     },
     {
-      "label": "ABC: Wednesday ASX close",
-      "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+      "label": "AP: Wednesday US closing levels",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
     },
     {
-      "label": "ABS: September-quarter Australian GDP",
-      "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+      "label": "Reuters: Thursday spot gold and US payrolls",
+      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/"
     },
     {
-      "label": "RBA: Wednesday AUD reference rate",
-      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html?v=2025-05-13-11-51-20"
-    },
-    {
-      "label": "ADP: November private-sector employment",
-      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November"
-    },
-    {
-      "label": "Reuters: Wednesday US-session spot gold",
-      "url": "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/"
-    },
-    {
-      "label": "Reuters: Wednesday Brent and WTI futures",
-      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+      "label": "Reuters: Thursday Brent and WTI trading",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
     }
   ]
 }
