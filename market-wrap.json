@@ -1,28 +1,32 @@
 {
-  "updatedAt": "2026-12-03T06:57:04.391Z",
-  "headline": "Miners lift the ASX as Nvidia weighs on Wall Street",
+  "updatedAt": "2026-12-03T19:01:19.254Z",
+  "headline": "Wall Street claws back early losses as gold rallies",
   "paragraphs": [
-    "Australian shares rose on Thursday, with the ASX 200 closing 55 points higher at 9,121.60, up 0.6%. Miners and banks helped lift the index even as the Australian dollar weakened. The ABC’s late-afternoon snapshot put the dollar at 66.19 US cents, down 0.3%, at about 4:40 pm Sydney time.",
-    "New York finished Wednesday mixed. The Dow gained 0.6% to 51,257.32 and about two-thirds of S&P 500 stocks rose, but the S&P 500 itself slipped 0.04% to 7,401.26. Nvidia’s fall weighed on the benchmarks, and the tech-heavy Nasdaq Composite ended 0.45% lower at 24,689.01. Those are US cash closes, not Thursday futures.",
-    "Spot gold was little changed at US$3,651.91 a troy ounce at 5:15 pm Sydney time on Thursday, Reuters reported, after trading as high as US$3,679.59 on Wednesday. Attention has shifted from the softer private payrolls reading to Friday’s official US jobs report, which comes before next week’s Federal Reserve decision.",
-    "Oil gave back its modest early gains in the later Australian snapshot. Brent crude was quoted at US$94.83 a barrel around 4:40 pm Sydney time, down 0.5% in the ABC snapshot. US WTI futures were US$87.06 at the earlier Reuters check around 2:57 pm. Both were intraday readings. Gulf shipping risks supported prices earlier, while a larger-than-expected rise in US crude stocks limited the rally."
+    "Australian shares ended Thursday higher for a sixth straight session. Banks and miners helped the ASX 200 close up 0.61% at 9,121.60. The Australian dollar went the other way: the RBA’s 4 pm Sydney reference rate was 66.20 US cents, down from 66.33 US cents on Wednesday.",
+    "US trading was still open at this update. At 12:30 pm Thursday in New York (4:30 am Friday in Sydney), the S&P 500 was up 0.1% and the Nasdaq Composite was up 0.5%, both recovering from early losses. The Dow was down 0.3%. AP reported that the early swings tracked Nvidia as CEO Jensen Huang testified to a Senate committee on chip exports.",
+    "Gold picked up later in the session. The December Comex futures contract settled 2.52% higher at US$3,743.80 a troy ounce on Thursday in New York. That is a futures settlement, not a spot quote. The next test for US rate expectations is the official November jobs report, due at 12:30 am Saturday Sydney time.",
+    "Oil went the other way. AP quoted Brent crude down 1.5% at US$93.87 a barrel during Thursday’s US session, giving back some of its earlier gains this week. That was an intraday quote, not a settlement."
   ],
   "sources": [
     {
-      "label": "ABC: Australian close and late market snapshot",
+      "label": "ABC: Thursday Australian market close",
       "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
     },
     {
-      "label": "AP: Wednesday US closing levels",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+      "label": "RBA: Australian dollar reference rates",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Thursday spot gold and US payrolls",
-      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/"
+      "label": "AP: US shares and Brent intraday",
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
     },
     {
-      "label": "Reuters: Thursday Brent and WTI trading",
-      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+      "label": "WSJ: Thursday Comex gold settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c"
+    },
+    {
+      "label": "US labour statistics: December release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
     }
   ]
 }
