@@ -37,7 +37,19 @@ function selectRound(events,now,league){
  const upcoming=next?pre.filter(e=>group(e)===group(next)):[];
  return [...live,...finals,...upcoming];
 }
-const api={selectRound,windowStart,state,localKey,recentFinal,finishTime,finalTime,eligibleFinal};
+// Only a publisher's match-end record can supply a play-by-play finish time.
+function summaryFinish(d,e,league,now){
+ const comp=d.header?.competitions?.[0],type=comp?.status?.type;
+ if(String(comp?.id??d.header?.id??'')!==String(e.id)||type?.state!=='post'||!type.completed)return NaN;
+ const start=stamp(e),st=comp.status;
+ const explicit=finishTime([st.completedAt,st.endDate,st.endTime,comp.actualEndDate,comp.endDate],start,now);
+ if(Number.isFinite(explicit))return explicit;
+ const plays=league==='EPL'?(d.keyEvents||[]):(d.drives?.previous||[]).flatMap(g=>g.plays||[]);
+ const marker=p=>league==='EPL'?(String(p.type?.id)==='83'&&/^end regular time$/i.test(p.type?.text||'')):(String(p.type?.id)==='66'&&/^end of game$/i.test(p.type?.text||''));
+ const times=plays.filter(marker).map(p=>finishTime([p.wallclock],start,now)).filter(Number.isFinite);
+ return times.length?Math.max(...times):NaN;
+}
+const api={selectRound,windowStart,state,localKey,recentFinal,finishTime,finalTime,eligibleFinal,summaryFinish};
 if(typeof module==='object'&&module.exports)module.exports=api;
 if(!root.document)return;
 root.sportsRollover=Object.freeze({recentFinal,finishTime,finalTime});
@@ -66,6 +78,17 @@ const format=t=>new Intl.DateTimeFormat('en-AU',{timeZone:TZ,weekday:'short',day
 const clock=t=>new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(new Date(t));
 const dateParam=n=>new Date(n).toISOString().slice(0,10).replace(/-/g,'');
 const caches=new Map();
+const recoveredEnds=new Map(),waitingEnds=new Map();
+const finishedKey=(c,e)=>'sports-official-finish:'+c.league+':'+e.id;
+function storedFinish(c,e,now){
+ const key=finishedKey(c,e);
+ if(recoveredEnds.has(key))return recoveredEnds.get(key);
+ try{
+  const t=Number(root.localStorage?.getItem(key));
+  if(Number.isFinite(t)&&t>=stamp(e)&&t<=now){recoveredEnds.set(key,t);return t;}
+ }catch{}
+ return NaN;
+}
 function observe(c,games,now){
  c.seenLive??=new Set();
  const prior=new Map((c.games||[]).filter(e=>Number.isFinite(e.finishObservedAt)).map(e=>[e.id,e.finishObservedAt]));
@@ -74,11 +97,34 @@ function observe(c,games,now){
   if(!eligibleFinal(e))return e;
   const st=status(e),comp=e.competitions[0],start=stamp(e);
   const times=[st.completedAt,st.endDate,st.endTime,comp.actualEndDate,comp.endDate,e.actualEndDate,e.endDate];
-  const official=finishTime(times,start,now);
-  return {...e,finishObservedAt:Number.isFinite(official)?official:(prior.get(e.id)??finalTime(c.league,e.id,times,start,now,c.seenLive.has(e.id)))};
+  const exact=finishTime(times,start,now),record=storedFinish(c,e,now);
+  const official=Number.isFinite(exact)?exact:record;
+  return {...e,finishFromSource:Number.isFinite(official),finishObservedAt:Number.isFinite(official)?official:(prior.get(e.id)??finalTime(c.league,e.id,times,start,now,c.seenLive.has(e.id)))};
  });
 }
-
+function recoverFinalTimes(c){
+ const now=Date.now();
+ // One bounded, nonblocking lookup per recent final; never delay the scoreboard.
+ const candidates=[...new Map((c.games||[]).filter(e=>{
+  const key=finishedKey(c,e),retry=waitingEnds.get(key)||0;
+  return eligibleFinal(e)&&!e.finishFromSource&&now-stamp(e)<FINAL_WINDOW+6*3600000&&retry<=now;
+ }).map(e=>[e.id,e])).values()].sort((a,b)=>stamp(b)-stamp(a)).slice(0,4);
+ for(const e of candidates){
+  const key=finishedKey(c,e);
+  waitingEnds.set(key,now+600000);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),7000);
+  fetch('https://site.api.espn.com/apis/site/v2/sports/'+c.path+'/summary?event='+encodeURIComponent(e.id),{signal:controller.signal}).then(r=>{
+    if(!r.ok)throw Error('Summary unavailable');return r.json();
+  }).then(d=>{
+    const at=summaryFinish(d,e,c.league,Date.now());
+    if(!Number.isFinite(at))return;
+    recoveredEnds.set(key,at);
+    try{root.localStorage?.setItem(key,String(at));}catch{}
+    c.games=observe(c,c.games||[],Date.now());
+    if(!document.hidden)render(c);
+  }).catch(()=>{}).finally(()=>clearTimeout(timer));
+ }
+}
 async function read(c,query=''){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
  try{const r=await fetch('https://site.api.espn.com/apis/site/v2/sports/'+c.path+'/scoreboard'+query,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.events))throw Error('No events');return d;}finally{clearTimeout(timer);}
@@ -156,7 +202,7 @@ function render(c){
   const photo=visualCards?venuePhotos[comp.venue?.fullName]:null;
   const picture=photo?'<img class="round-venue-photo" src="'+esc(photo.url)+'" alt="'+esc(photo.name)+' venue photograph" loading="lazy" decoding="async"><span class="round-venue-label">'+esc(comp.venue.fullName)+' · venue photo, not live</span>':'';
   const credit=photo?'<small class="round-photo-credit"><a href="'+esc(photo.source)+'" target="_blank" rel="noopener noreferrer">'+esc(photo.credit)+' · photo source</a> · <a href="'+esc(photo.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(photo.license)+'</a> · cropped to fit</small>':'';
-  return '<li class="round-game '+(s==='in'?'round-live':'')+'" data-game-id="'+esc(e.id)+'"><a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+picture+'<span class="round-status">'+(s==='in'?(c.stale?'LAST LIVE SNAPSHOT':'LIVE'):s==='post'?'FINAL':'UPCOMING')+' · '+esc(detail)+'</span><span class="round-teams">'+teamMarkup(first)+'<strong>'+score+'</strong>'+teamMarkup(last)+'</span></a>'+credit+'</li>';
+  return '<li class="round-game '+(s==='in'?'round-live':'')+'" data-game-id="'+esc(e.id)+'"'+(s==='post'&&e.finishFromSource?' data-finished-at="'+new Date(e.finishObservedAt).toISOString()+'"':'')+'><a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+picture+'<span class="round-status">'+(s==='in'?(c.stale?'LAST LIVE SNAPSHOT':'LIVE'):s==='post'?'FINAL':'UPCOMING')+' · '+esc(detail)+'</span><span class="round-teams">'+teamMarkup(first)+'<strong>'+score+'</strong>'+teamMarkup(last)+'</span></a>'+credit+'</li>';
  };
  const focus=live.length?'<p class="round-focus">Now: '+esc(featured.shortName||featured.name)+' · '+esc(status(featured).type?.shortDetail||'In play')+(live.length>1?' · live focus rotates every 12 seconds':'')+'</p>':'';
  const coverage=c.partial&&!c.stale?'<p class="round-policy" role="status">Incomplete coverage: some fixture feeds could not be checked. '+(eplPartial?'Showing verified fixtures only; some games may be missing.':'Showing successful feeds; games may be missing.')+' Retrying automatically.</p>':'';
@@ -165,7 +211,7 @@ function render(c){
 }
 let busy=false;
 async function update(){if(busy)return;busy=true;if(refresh)refresh.disabled=true;
- try{await Promise.all(configs.filter(c=>c.target).map(async c=>{try{const result=await events(c,Date.now());c.games=observe(c,result.games,Date.now());c.partial=result.partial;c.failedDates=result.failedDates;c.at=Date.now();c.stale=false;}catch(e){c.stale=true;}render(c);}));if(updated)updated.textContent='Round boards checked '+clock(Date.now())+' Sydney';}finally{busy=false;if(refresh)refresh.disabled=false;}}
+ try{await Promise.all(configs.filter(c=>c.target).map(async c=>{try{const result=await events(c,Date.now());c.games=observe(c,result.games,Date.now());c.partial=result.partial;c.failedDates=result.failedDates;c.at=Date.now();c.stale=false;}catch(e){c.stale=true;}render(c);if(!c.stale)recoverFinalTimes(c);}));if(updated)updated.textContent='Round boards checked '+clock(Date.now())+' Sydney';}finally{busy=false;if(refresh)refresh.disabled=false;}}
 const style=document.createElement('style');style.textContent='.round-title{margin:.4rem 0;font-size:1.15rem}.round-policy,.round-focus{font-size:.85rem;line-height:1.4;margin:.5rem 0}.round-games{list-style:none;padding:0;margin:.6rem 0}.round-game{border-top:1px solid #b8cbd1;padding:.55rem 0}.round-game a{display:block;text-decoration:none;color:inherit}.round-status{display:block;font-size:.85rem;line-height:1.4;margin-bottom:.3rem}.round-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:.45rem;font-size:.95rem;line-height:1.35}.round-teams span:last-child{text-align:right}.round-teams strong{white-space:nowrap;font-size:.95rem}.round-live{border-left:3px solid #057d52;padding-left:.4rem}.round-live .round-status{font-weight:800;color:#b9ffd6}.round-game a:hover{text-decoration:underline}.round-game a:focus-visible{outline:2px solid #006541;outline-offset:3px}';document.head.appendChild(style);
 if(!visualCards){
  const homeStyle=document.createElement('style');
