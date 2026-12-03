@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-03T07:04:25.740Z",
+    "checkedAt": "2026-12-03T12:59:57.006Z",
     "entries": [
+      {
+        "id": "sydney-t2-plaza-premium-20261203",
+        "date": "2026-12-03",
+        "headline": "SYDNEY AIRPORT • Independent lounge opens in domestic Terminal 2",
+        "summary": "Plaza Premium’s pay-per-use lounge opened on 1 December. The operator lists daily hours of 5:30 am to 8 pm and puts the lounge opposite Gate 49 at Pier B, after security in T2. No airline status or premium ticket is required, but this is a T2 domestic departures lounge, not a lounge in T1 or T3.",
+        "sourceLabel": "Plaza Premium · Sydney T2 lounge details",
+        "sourceUrl": "https://www.plazapremiumlounge.com/en-uk/find/Asia/Australia/Sydney/Sydney-Airport/Plaza-Premium-Lounge-Dom-Dep-T2"
+      },
       {
         "id": "virgin-faaa-stoppages-20261202",
         "date": "2026-12-02",
@@ -191,14 +199,6 @@
         "summary": "Sydney Airport says Air India will increase its Delhi–Sydney service from seven to 11 flights a week from 15 December. The airline plans to use a mix of Boeing 777-300ERs and 787-8 Dreamliners. The airport expects the expansion to add more than 12,000 seats a month on the route.",
         "sourceLabel": "Sydney Airport · Air India announcement",
         "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/sydney-airport-welcomes-air-india-expansion"
-      },
-      {
-        "id": "sydney-airport-summer-routes-2026-11-27",
-        "date": "2026-11-27",
-        "headline": "Sydney Airport adds summer links to Tahiti, Shenzhen and Las Vegas",
-        "summary": "Sydney Airport says Air Tahiti Nui plans two weekly nonstop flights to Papeete from mid-December, Shenzhen Airlines will start four weekly flights to Shenzhen, and Qantas will add three weekly flights to Las Vegas. The airport also says 98.3% of international arrivals cleared border processing in under 10 minutes in the July–September quarter.",
-        "sourceLabel": "Sydney Airport · 27 November update",
-        "sourceUrl": "https://www.sydneyairport.com/corporate/media/corporate-newsroom/more-airlines-more-choice-and-faster-arrivals-at-sydney-airport"
       }
     ]
   }
