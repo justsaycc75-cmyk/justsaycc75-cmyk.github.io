@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-03T06:56:59.856Z",
+    "checkedAt": "2026-12-03T10:05:13.778Z",
     "entries": [
+      {
+        "id": "bandaid-6945-20261203",
+        "date": "2026-12-03",
+        "headline": "PIRATE LOG • Bandaid Radio identified on 6945 kHz USB",
+        "summary": "Listeners in Ontario and California reported a Bandaid Radio station identification at 0218 UTC on 3 December (1:18 pm Sydney). The broadcast mixed music with a spoken segment, and logs from Ontario and New Mexico put it off air at 0327 UTC. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated Bandaid Radio thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173747.0.html"
+      },
       {
         "id": "liquid-6955-20261203",
         "date": "2026-12-03",
@@ -90,14 +98,6 @@
         "summary": "Glenn Hauser reported a very weak carrier near 15730 kHz, a listed Iran International shortwave channel. He could not establish whether the signal was the broadcaster or interference from a jammer.",
         "sourceLabel": "Hard-Core-DX",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx%40hard-core-dx.com/msg68240.html"
-      },
-      {
-        "id": "noble-skywave-20261029",
-        "date": "2026-10-29",
-        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
-        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
-        "sourceLabel": "US Army · public exercise report",
-        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
