@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-03T01:00:24.212Z",
+    "checkedAt": "2026-12-03T07:04:25.740Z",
     "entries": [
       {
         "id": "virgin-faaa-stoppages-20261202",
@@ -153,6 +153,14 @@
         "sourceUrl": "https://karryon.com.au/industry-news/airline/air-new-zealand-ups-capacity/"
       },
       {
+        "id": "garmin-yssy-flitecharts-20261201",
+        "date": "2026-12-01",
+        "headline": "SYDNEY AIRPORT • Garmin flags outdated noise-abatement charts",
+        "summary": "Garmin’s 1 December alert says two editions of its Australia and South Pacific FliteCharts omitted revised Sydney Airport noise-abatement procedures. The underlying Airservices revision took effect on 6 November. Garmin says it will correct the charts in its 24 December cycle. The alert concerns the affected Garmin charts, not a newly announced change to Sydney flight paths.",
+        "sourceLabel": "Garmin · FliteCharts data alert",
+        "sourceUrl": "https://www.garmin.com/en-US/aviationalerts/sydney-kingsford-smith-aerodrome-yssy-dap-east-noise-abatement-procedures-nap/"
+      },
+      {
         "id": "casa-commercial-drone-guide-nov2026",
         "date": "2026-11-30",
         "headline": "CASA publishes plain-English guide for commercial drone pilots",
@@ -191,14 +199,6 @@
         "summary": "Sydney Airport says Air Tahiti Nui plans two weekly nonstop flights to Papeete from mid-December, Shenzhen Airlines will start four weekly flights to Shenzhen, and Qantas will add three weekly flights to Las Vegas. The airport also says 98.3% of international arrivals cleared border processing in under 10 minutes in the July–September quarter.",
         "sourceLabel": "Sydney Airport · 27 November update",
         "sourceUrl": "https://www.sydneyairport.com/corporate/media/corporate-newsroom/more-airlines-more-choice-and-faster-arrivals-at-sydney-airport"
-      },
-      {
-        "id": "atsb-proserpine-ab-2026-044",
-        "date": "2026-11-27",
-        "headline": "ATSB brief describes runway collision at Whitsunday Coast Airport",
-        "summary": "A brief released on 27 November describes a light aircraft striking a runway inspection vehicle while landing at Proserpine on 8 August. No injuries were reported. The ATSB did not investigate the occurrence or independently verify the information it received.",
-        "sourceLabel": "ATSB occurrence brief",
-        "sourceUrl": "https://www.atsb.gov.au/occurrence-briefs/ab-2026-044"
       }
     ]
   }
