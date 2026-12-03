@@ -73,9 +73,23 @@
       else {eplTarget.hidden=false;eplTarget.innerHTML='<div class="live-game-badge">EPL · UPDATE DELAYED</div><p class="live-game-empty">Scores are temporarily unavailable.</p>'+link('https://www.premierleague.com/en/matches','Premier League fixtures');}
     }finally{eplBusy=false;}
   }
-  let cricketBusy=false,cricketLast=null;
+  let cricketBusy=false,cricketLast=null,completedCache=null;
+  const cricketFinished=new Map(),cricketSeenLive=new Set();
+  const rules=window.sportsRollover;
   const australianMen=f=>f&&!f.isWomensMatch&&!f.competition?.isWomensCompetition&&[f.homeTeamId,f.awayTeamId,f.homeTeam?.id,f.awayTeam?.id].some(id=>Number(id)===23);
-  const cricketEligible=(f,now)=>australianMen(f)&&!f.isCompleted&&(f.isLive||f.isInProgress||dayKey(new Date(f.startDateTime))===dayKey(new Date(now)));
+  const cricketStart=f=>Date.parse(f.startDateTime);
+  const validCricket=f=>australianMen(f)&&Number.isFinite(cricketStart(f));
+  const inPlay=f=>!f.isCompleted&&(f.isLive||f.isInProgress);
+  const finalAt=(f,now)=>{
+    if(!f.isCompleted||!rules)return NaN;
+    const id=String(f.id),times=[f.actualEndDateTime,f.completedAt,f.completedDateTime,f.resultDateTime];
+    const official=rules.finishTime(times,cricketStart(f),now);
+    const at=Number.isFinite(official)?official:(cricketFinished.get(id)??rules.finalTime('cricket',id,times,cricketStart(f),now,cricketSeenLive.has(id)));
+    if(Number.isFinite(at))cricketFinished.set(id,at);
+    return at;
+  };
+  const recentCricket=(f,now)=>f.isCompleted&&rules?.recentFinal(finalAt(f,now),now);
+  const cricketEligible=(f,now)=>validCricket(f)&&(inPlay(f)||recentCricket(f,now)||(!f.isCompleted&&(cricketStart(f)>now||dayKey(new Date(cricketStart(f)))===dayKey(new Date(now)))));
   async function cricketJson(path){
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
     try{
@@ -95,22 +109,35 @@
     if(!cricketTarget||cricketBusy)return;cricketBusy=true;
     try{
       const now=Date.now(),year=new Date(now).getUTCFullYear();
-      const data=await cricketJson('fixtures/yearfilter?teamId=23&isWomenMatch=false&year='+year+'&isCompleted=false&limit=25&isInningInclude=true&jsconfig=eccn%3Atrue&format=json');
+      const list='fixtures/yearfilter?teamId=23&isWomenMatch=false&year='+year+'&limit=25&isInningInclude=true&jsconfig=eccn%3Atrue&format=json';
+      const scorecard=id=>cricketJson('views/scorecard?fixtureId='+encodeURIComponent(id)+'&jsconfig=eccn%3Atrue&format=json');
+      const currentRequest=cricketJson(list+'&isCompleted=false');
+      const finishedRequest=completedCache&&now-completedCache.at<60000?Promise.resolve(completedCache.data):cricketJson(list+'&isCompleted=true').then(data=>{if(Array.isArray(data.fixtures))completedCache={at:now,data};return data;}).catch(()=>completedCache?.data);
+      const [data,results]=await Promise.all([currentRequest,finishedRequest]);
       if(!Array.isArray(data.fixtures))throw Error('Invalid cricket fixtures');
-      const fixtures=data.fixtures.filter(f=>cricketEligible(f,now)).sort((a,b)=>Number(!!(b.isLive||b.isInProgress))-Number(!!(a.isLive||a.isInProgress))||Date.parse(a.startDateTime)-Date.parse(b.startDateTime));
-      if(!fixtures.length){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
-      const fixture=fixtures[0];
-      const detail=await cricketJson('views/scorecard?fixtureId='+encodeURIComponent(fixture.id)+'&jsconfig=eccn%3Atrue&format=json');
-      const f=detail.fixture;
-      if(!f||String(f.id)!==String(fixture.id))throw Error('Invalid cricket scorecard');
+      const fixtures=new Map([...data.fixtures,...(results?.fixtures||[])].filter(validCricket).map(f=>[String(f.id),f]));
+      if(cricketLast&&!cricketLast.isCompleted&&inPlay(cricketLast)&&!fixtures.has(String(cricketLast.id))){
+        const gone=await scorecard(cricketLast.id).catch(()=>null);
+        if(gone?.fixture&&String(gone.fixture.id)===String(cricketLast.id))fixtures.set(String(cricketLast.id),gone.fixture);
+      }
+      if(cricketLast?.isCompleted&&!fixtures.has(String(cricketLast.id)))fixtures.set(String(cricketLast.id),cricketLast);
+      const all=[...fixtures.values()];
+      all.filter(inPlay).forEach(f=>cricketSeenLive.add(String(f.id)));
+      const current=all.filter(f=>cricketEligible(f,now)&&!f.isCompleted).sort((a,b)=>Number(inPlay(b))-Number(inPlay(a))||cricketStart(a)-cricketStart(b));
+      const finals=all.filter(f=>validCricket(f)&&recentCricket(f,now)).sort((a,b)=>finalAt(b,now)-finalAt(a,now));
+      const fixture=current.find(inPlay)||finals[0]||current[0];
+      if(!fixture){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
+      const detail=await scorecard(fixture.id).catch(()=>null);
+      const f=detail?.fixture&&String(detail.fixture.id)===String(fixture.id)?detail.fixture:fixture;
+      if(!f.homeTeam||!f.awayTeam)throw Error('Invalid cricket scorecard');
       if(!cricketEligible(f,now)){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
       cricketLast=f;cricketTarget.hidden=false;
       const pause=/stumps|lunch|tea|break|rain|delay|suspend|interruption/i.test(f.gameStatus||'');
-      const live=!!f.isLive&&!pause,active=f.isLive||f.isInProgress;
-      const state=live?'in':active?'paused':'pre';
+      const live=inPlay(f)&&!!f.isLive&&!pause,active=inPlay(f),final=!!f.isCompleted;
+      const state=live?'in':active?'paused':final?'post':'pre';
       const team=t=>({team:{displayName:t.name,abbreviation:t.shortName},score:cricketScore(f,t)});
-      const info=active?(f.resultText||f.gameStatus||'Match in progress'):localDate(f.startDateTime)+' Sydney';
-      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):'TODAY')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">Cricket Australia · checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
+      const info=active||final?(f.resultText||f.gameStatus||(final?'Final result':'Match in progress')):localDate(f.startDateTime)+' Sydney';
+      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):final?'FINAL':'UPCOMING')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active&&!final)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active&&!final)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">Cricket Australia · checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
     }catch(error){
       if(cricketLast&&cricketEligible(cricketLast,Date.now())){cricketTarget.hidden=false;markStale(cricketTarget,'CRICKET');if(!cricketTarget.querySelector('.live-game-stale'))cricketTarget.insertAdjacentHTML('beforeend','<p class="live-game-stale">Cricket update delayed. Displayed scores are the last successful check, not confirmed current.</p>');}
       else {cricketTarget.hidden=false;cricketTarget.innerHTML='<div class="live-game-badge">AUSTRALIA CRICKET · UPDATE UNAVAILABLE</div><p class="live-game-empty">Current match status could not be checked.</p>'+link(CRICKET_SCHEDULE,'Official cricket fixtures & scores');}

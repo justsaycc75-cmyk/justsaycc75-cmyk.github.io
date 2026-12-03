@@ -12,7 +12,8 @@
   const refreshButton = panel.querySelector('[data-supercars-refresh]');
   const bodies = [...panel.querySelectorAll('[data-supercars-rows]')];
   let busy = false;
-  const storageKey = 'supercars-last-top-ten:adelaide-2026';
+  const eventId=panel.dataset.supercarsEvent||'adelaide-2026';
+  const storageKey = 'supercars-last-top-ten:'+eventId;
   // Same verified practice snapshot already published in the feed. This seeds
   // even a first visit when the request for a newer snapshot fails.
   const fallback = {
@@ -106,10 +107,10 @@
       }
     ]
   };
-  let saved = fallback;
+  let saved = eventId===fallback.eventId ? fallback : null;
 
   function valid(d) {
-    if (!d || d.version !== 1 || d.eventId !== 'adelaide-2026' ||
+    if (!d || d.version !== 1 || d.eventId !== eventId ||
         !['in-progress', 'complete'].includes(d.status) ||
         !Array.isArray(d.positions) || d.positions.length !== 10) return false;
     const time = Date.parse(d.updatedAt);
@@ -129,6 +130,10 @@
   }
 
   function draw(d) {
+    if(d.status==='complete'&&typeof d.eventFinishedAt==='string') {
+      const stamp=Date.parse(d.eventFinishedAt);
+      if(Number.isFinite(stamp)&&stamp<=Date.now())panel.querySelector('[data-feature-current]')?.setAttribute('data-feature-final-at',d.eventFinishedAt);
+    }
     board.hidden = false;
     waiting.hidden = true;
     title.textContent = 'Top ' + d.positions.length + ' positions';
@@ -169,7 +174,7 @@
     source.textContent = 'View position source';
     const stale = d.status === 'in-progress' && Date.now() - Date.parse(d.updatedAt) > 90 * 60000;
     note.textContent = stale ? 'These saved positions are more than 90 minutes old. Check the position source for newer information.' :
-      'Published snapshot · checked hourly during the Adelaide weekend. This is not lap-by-lap live timing.';
+      'Published positions, not lap-by-lap live timing.';
     note.classList.toggle('golf-warning', stale);
   }
 
@@ -183,11 +188,12 @@
       if (!response.ok) throw new Error('Positions unavailable');
       const d = await response.json();
       if (!valid(d)) throw new Error('Invalid positions');
-      if (Date.parse(d.updatedAt) < Date.parse(saved.updatedAt)) throw new Error('Older positions');
+      if (saved && Date.parse(d.updatedAt) < Date.parse(saved.updatedAt)) throw new Error('Older positions');
       saved = d;
       draw(saved);
       try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (_) { /* optional */ }
     } catch (_) {
+      if(!saved)return;
       note.textContent = 'Showing the last verified top ten. Check Supercars results for newer information.';
       note.classList.add('golf-warning');
     } finally {
@@ -198,11 +204,13 @@
   }
   try {
     const cached = JSON.parse(localStorage.getItem(storageKey));
-    if (valid(cached) && Date.parse(cached.updatedAt) > Date.parse(fallback.updatedAt)) saved = cached;
+    if (valid(cached) && (!saved||Date.parse(cached.updatedAt) > Date.parse(saved.updatedAt))) saved = cached;
   } catch (_) { /* an unreadable cache must not blank the board */ }
-  draw(saved);
+  if(saved)draw(saved);
   refreshButton.addEventListener('click', refresh);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
-  setInterval(() => { if (!document.hidden) refresh(); }, 60000);
-  refresh();
+  const due=()=>!Number.isFinite(Number(panel.dataset.sportStart))||Date.now()>=Number(panel.dataset.sportStart)||!!saved;
+  const check=()=>{if(!document.hidden&&due())refresh();};
+  document.addEventListener('visibilitychange',check);
+  setInterval(check,60000);
+  check();
 })();
