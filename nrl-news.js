@@ -13,6 +13,18 @@ async function refresh() {
       !/^\d{4}-\d{2}-\d{2}$/.test(data.date) || !Number.isFinite(Date.parse(data.date)) ||
       typeof data.headline !== 'string' || data.headline.length > 200 ||
       typeof data.summary !== 'string' || data.summary.length > 800) return;
+  const graphic = data.graphic;
+  const graphicBox = panel.querySelector('[data-nrl-graphic]');
+  if (graphicBox && graphic && ['kicker','title','detail'].every(key => typeof graphic[key] === 'string' && graphic[key].length <= 180)) {
+   for (const key of ['kicker','title','detail']) panel.querySelector('[data-nrl-graphic-'+key+']').textContent = graphic[key];
+   graphicBox.setAttribute('aria-label', graphic.kicker + ': ' + graphic.title + '. ' + graphic.detail);
+   graphicBox.hidden = false;
+  } else if (graphicBox) {
+   panel.querySelector('[data-nrl-graphic-kicker]').textContent = 'NRL DAILY NEWS';
+   panel.querySelector('[data-nrl-graphic-title]').textContent = data.headline;
+   panel.querySelector('[data-nrl-graphic-detail]').textContent = '';
+   graphicBox.setAttribute('aria-label', data.headline);
+  }
   panel.querySelector('[data-nrl-headline]').textContent = data.headline;
   panel.querySelector('[data-nrl-summary]').textContent = data.summary;
   const time = panel.querySelector('time');
