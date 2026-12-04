@@ -20,7 +20,17 @@ async function refresh() {
    img.src = image.src;
    img.alt = image.alt;
    img.style.objectPosition = typeof image.position === 'string' && /^\d{1,3}% \d{1,3}%$/.test(image.position) ? image.position : '50% 50%';
-   panel.querySelector('[data-nrl-image-caption]').textContent = image.caption;
+   const caption = panel.querySelector('[data-nrl-image-caption]');
+   caption.textContent = image.caption;
+   for (const [key,label] of [['sourceUrl','Photo source'],['licenseUrl',image.license || 'Licence']]) {
+    try {
+     const linkUrl = new URL(image[key]);
+     if (linkUrl.protocol !== 'https:') continue;
+     const link = document.createElement('a');
+     link.href = linkUrl.href; link.textContent = label; link.target = '_blank'; link.rel = 'noopener noreferrer';
+     caption.append(' · ',link);
+    } catch { /* Optional credit link unavailable. */ }
+   }
    imageBox.hidden = false;
   } else if (imageBox) {
    imageBox.hidden = true;

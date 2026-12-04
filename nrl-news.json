@@ -9,9 +9,12 @@
   "author": "Cameron Mee",
   "publishedAt": "2026-12-04T06:01:00+11:00",
   "image": {
-    "src": "assets/img/nrl-sharks-next-wave.webp",
-    "alt": "Original illustration of rugby league players training in sky-blue, black and white kits",
-    "caption": "Original illustration · not a photograph of the named players",
-    "position": "50% 50%"
+    "src": "assets/img/nrl-shark-park-real.webp",
+    "alt": "Real archive photograph of the Peter Burns Stand at Endeavour Field, Woolooware, in May 2007",
+    "caption": "Shark Park · archive photo, 2007 · J Bar · resized and cropped for display",
+    "position": "50% 45%",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooloware_Endeavour_Field.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0"
   }
 }
