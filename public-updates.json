@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-04T20:56:43.000Z",
+    "checkedAt": "2026-12-04T21:57:24.270Z",
     "entries": [
+      {
+        "id": "radio-free-euphonia-6950-20261204",
+        "date": "2026-12-04",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard again on 6950 kHz AM",
+        "summary": "A listener in northeast Ohio heard music at 2020 UTC on 4 December (7:20 am Sydney on 5 December) and a station identification eight minutes later. A listener in Ontario logged the same opening track. This is a separate North American reception report from the previous day’s broadcast, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground • first-hand reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173844.0.html"
+      },
       {
         "id": "happy-hanukkah-radio-6925-20261204",
         "date": "2026-12-04",
@@ -90,20 +98,20 @@
         "summary": "HF Underground listeners reported an unidentified signal on 6960 kHz AM from 1342 UTC on 30 November. Initial reports described a carrier with no audio; later listeners noted bell or gong sounds, including at 1500 and 1530 UTC. Reports came from North America and online receivers there. No station identity or purpose is established. This is a past listening report, not a live signal or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · unidentified-signal thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173643.msg526486.html"
-      },
-      {
-        "id": "us-army-panama-hf-training-20261124",
-        "date": "2026-11-24",
-        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
-        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
-        "sourceLabel": "DVIDS · US Southern Command public release",
-        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-04T19:04:32.605Z",
+    "checkedAt": "2026-12-04T21:57:24.270Z",
     "entries": [
+      {
+        "id": "united-sydney-san-francisco-one-stop-20261204",
+        "date": "2026-12-04",
+        "headline": "SYDNEY AIRPORT • United simplifies San Francisco connections",
+        "summary": "United says eligible passengers connecting from its daily Sydney–San Francisco flight UA870 no longer need to collect and recheck their bags or go through a second TSA screening in San Francisco. US Customs and Border Protection checks still apply on arrival. This applies to eligible connections from UA870, not to all Sydney–US flights.",
+        "sourceLabel": "United Airlines • One Stop Security announcement",
+        "sourceUrl": "https://united.mediaroom.com/2026-12-03-United-Becomes-First-U-S-Airline-to-Launch-TSAs-One-Stop-Security-on-Transpacific-Flights"
+      },
       {
         "id": "airservices-newcastle-williamtown-atc-dec2026",
         "date": "2026-12-04",
@@ -191,14 +199,6 @@
         "summary": "The free guide brings existing Australian commercial drone rules and guidance together, from licensing and approvals to training, records and maintenance. It also covers specialised operations such as flying beyond visual line of sight. The guide explains existing requirements rather than announcing new rules.",
         "sourceLabel": "CASA commercial drone guide announcement",
         "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/new-plain-english-guide-commercial-drone-operators"
-      },
-      {
-        "id": "perth-christchurch-air-nz-20261130",
-        "date": "2026-11-30",
-        "headline": "Air New Zealand adds seasonal Perth–Christchurch flights",
-        "summary": "Perth Airport says Air New Zealand’s nonstop service from Christchurch is scheduled to start on 30 November, with the first return departure from Perth on 1 December. The airline plans three weekly flights on Boeing 787-9s through 7 May 2027, adding about 37,000 seats in both directions combined.",
-        "sourceLabel": "Perth Airport · launch notice via Airports Council International",
-        "sourceUrl": "https://www.aci-asiapac.aero/media-centre/news/air-new-zealand-s-new-christchurch-service-brings-the-south-island-closer-to-western-australia"
       }
     ]
   }
