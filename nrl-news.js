@@ -15,11 +15,11 @@ async function refresh() {
       typeof data.summary !== 'string' || data.summary.length > 800) return;
   const imageBox = panel.querySelector('[data-nrl-image]');
   const image = data.image;
-  if (imageBox && image && typeof image.src === 'string' && /^assets\\/[a-zA-Z0-9/_-]+\\.(webp|png|jpe?g)$/.test(image.src) && typeof image.alt === 'string' && typeof image.caption === 'string') {
+  if (imageBox && image && typeof image.src === 'string' && /^assets\/[a-zA-Z0-9/_-]+\.(webp|png|jpe?g)$/.test(image.src) && typeof image.alt === 'string' && typeof image.caption === 'string') {
    const img = panel.querySelector('[data-nrl-image-src]');
    img.src = image.src;
    img.alt = image.alt;
-   img.style.objectPosition = typeof image.position === 'string' && /^\\d{1,3}% \\d{1,3}%$/.test(image.position) ? image.position : '50% 50%';
+   img.style.objectPosition = typeof image.position === 'string' && /^\d{1,3}% \d{1,3}%$/.test(image.position) ? image.position : '50% 50%';
    panel.querySelector('[data-nrl-image-caption]').textContent = image.caption;
    imageBox.hidden = false;
   } else if (imageBox) {
