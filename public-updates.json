@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-04T03:56:20.799Z",
+    "checkedAt": "2026-12-04T07:04:12.753Z",
     "entries": [
+      {
+        "id": "unid-6950-20261204",
+        "date": "2026-12-04",
+        "headline": "UNIDENTIFIED • Music logged on 6950 kHz USB",
+        "summary": "A Los Angeles listener reported music on 6950 kHz USB at 0240 UTC on 4 December (1:40 pm Sydney), after initially tuning 6920 kHz. An Ontario listener logged music from 0252 UTC and sign-off at 0322 UTC, but no station identification. The station and purpose remain unconfirmed. These are past overseas reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated unidentified-signal thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173782.0.html"
+      },
       {
         "id": "liquid-6925-20261204",
         "date": "2026-12-04",
@@ -44,22 +52,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173745.0.html"
       },
       {
-        "id": "ion-6955-20261202",
-        "date": "2026-12-02",
-        "headline": "PIRATE LOG • Ion Radio carries vintage drama on 6955 kHz AM",
-        "summary": "Listeners in Connecticut and Ontario reported Ion Radio on 2 December UTC, with both noting its identification at 2010 UTC (7:10 am Sydney on 3 December). The broadcast included The Shadow and The Lone Ranger; the Ontario log records sign-off at 2106 UTC. These are past North American reception reports, not a regular schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Ion Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173729.0.html"
-      },
-      {
-        "id": "wdog-4070-20261202",
-        "date": "2026-12-02",
-        "headline": "PIRATE LOG • WDOG identified on 4070 kHz USB",
-        "summary": "HF Underground listeners logged WDOG from 0025 UTC on 2 December (11:25 am Sydney). Reports from Ontario and Ohio noted voice identifications, with a Morse-code identification also reported at 0034 UTC. Music and dog howls continued until sign-off around 0201–0202 UTC. These are past North American reception reports, including online receivers there, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated WDOG reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173699.msg526609.html"
-      },
-      {
         "id": "shortwave-central-pacific-qsl-dec2026",
         "date": "2026-12-01",
         "headline": "RECEPTION CONFIRMATIONS • Australian relay and RNZ Pacific",
@@ -98,6 +90,14 @@
         "summary": "Dan Greenall heard a broadcast linked to Radio Azadi’s return to shortwave for Afghanistan. On 29 November he used a receiver in Kuwait to record a station identification just before the 1330 UTC broadcast (12:30 am Sydney on 30 November). He also reported hearing the broadcast on 7510 kHz. This is an overseas reception report, not a confirmed schedule or an Australian log.",
         "sourceLabel": "The SWLing Post · Dan Greenall’s recording",
         "sourceUrl": "https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/"
+      },
+      {
+        "id": "noble-skywave-20261029",
+        "date": "2026-10-29",
+        "headline": "MILITARY HF • Noble Skywave tested alternatives to satellite links",
+        "summary": "The US Army’s 29 October report describes the completed 20–22 October Noble Skywave exercise. Soldiers in Texas made long-distance HF contacts using single sideband voice and automatic link establishment during the Canadian-hosted competition. The report concerns a past exercise; it gives no listening frequency or confirmation of reception in Australia.",
+        "sourceLabel": "US Army · public exercise report",
+        "sourceUrl": "https://www.army.mil/article/296461/11th_corps_signal_brigade_participates_in_noble_skywave_2026"
       }
     ]
   },
