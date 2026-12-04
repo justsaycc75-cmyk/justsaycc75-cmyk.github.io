@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-03T12:59:57.006Z",
+    "checkedAt": "2026-12-04T01:04:23.870Z",
     "entries": [
+      {
+        "id": "airservices-newcastle-williamtown-atc-dec2026",
+        "date": "2026-12-04",
+        "headline": "NEWCASTLE AIRPORT • Williamtown tower on reduced hours",
+        "summary": "Airservices published a notice on 4 December advising that the tower at Williamtown, the airfield used by Newcastle Airport, is operating on reduced hours through 31 March 2027. Aircraft may wait longer for clearance or be subject to traffic management. This is a change to air traffic control hours, not an announcement that the passenger terminal is closing or that particular flights are cancelled.",
+        "sourceLabel": "Airservices Australia · circular H58/26",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h58.pdf"
+      },
       {
         "id": "sydney-t2-plaza-premium-20261203",
         "date": "2026-12-03",
@@ -191,14 +199,6 @@
         "summary": "Air New Zealand expects the first of its domestic jets to get free Starlink Wi-Fi in early 2027 and plans to start fitting international jets from mid-2027. The rollout excludes ATR and Q300 turboprops. The airline also expects its final refurbished Boeing 787-9 to return on 5 December, completing a cabin upgrade across 14 Dreamliners.",
         "sourceLabel": "Air New Zealand · fleet announcement",
         "sourceUrl": "https://www.airnewzealandnewsroom.com/press-release-2026-air-new-zealand-takes-customer-experience-to-new-heights-with-starlink-wi-fi-new-cabins-and-more-choice"
-      },
-      {
-        "id": "sydney-air-india-20261130",
-        "date": "2026-11-30",
-        "headline": "Air India to add four weekly Delhi–Sydney flights",
-        "summary": "Sydney Airport says Air India will increase its Delhi–Sydney service from seven to 11 flights a week from 15 December. The airline plans to use a mix of Boeing 777-300ERs and 787-8 Dreamliners. The airport expects the expansion to add more than 12,000 seats a month on the route.",
-        "sourceLabel": "Sydney Airport · Air India announcement",
-        "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/sydney-airport-welcomes-air-india-expansion"
       }
     ]
   }
