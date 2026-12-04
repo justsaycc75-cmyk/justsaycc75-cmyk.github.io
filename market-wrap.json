@@ -1,28 +1,36 @@
 {
-  "updatedAt": "2026-12-03T19:01:19.254Z",
-  "headline": "Wall Street claws back early losses as gold rallies",
+  "updatedAt": "2026-12-04T07:02:07.074Z",
+  "headline": "ASX makes it seven straight as gold and oil give ground",
   "paragraphs": [
-    "Australian shares ended Thursday higher for a sixth straight session. Banks and miners helped the ASX 200 close up 0.61% at 9,121.60. The Australian dollar went the other way: the RBA’s 4 pm Sydney reference rate was 66.20 US cents, down from 66.33 US cents on Wednesday.",
-    "US trading was still open at this update. At 12:30 pm Thursday in New York (4:30 am Friday in Sydney), the S&P 500 was up 0.1% and the Nasdaq Composite was up 0.5%, both recovering from early losses. The Dow was down 0.3%. AP reported that the early swings tracked Nvidia as CEO Jensen Huang testified to a Senate committee on chip exports.",
-    "Gold picked up later in the session. The December Comex futures contract settled 2.52% higher at US$3,743.80 a troy ounce on Thursday in New York. That is a futures settlement, not a spot quote. The next test for US rate expectations is the official November jobs report, due at 12:30 am Saturday Sydney time.",
-    "Oil went the other way. AP quoted Brent crude down 1.5% at US$93.87 a barrel during Thursday’s US session, giving back some of its earlier gains this week. That was an intraday quote, not a settlement."
+    "Australian shares notched a seventh straight gain on Friday, 4 December. The ASX 200 rose 40.3 points, or 0.4%, to 9,161.9, off its intraday high as US share futures and copper weakened. Healthcare led the advance, with eight of 11 sectors ending higher. The Australian dollar didn’t follow shares up: the RBA’s 4 pm Sydney reference rate slipped from 66.20 to 66.04 US cents.",
+    "Wall Street had finished mixed on Thursday, 3 December. The S&P 500 edged up 0.1% to 7,405.98 after recovering from an early fall, while a 0.2% decline left the Dow at 51,156.87. The tech-heavy Nasdaq-100 did better, gaining 0.89% to 27,610.99. Nvidia swung during its chief executive’s Senate testimony, but the Nasdaq-100 still ended firmly higher.",
+    "Gold gave back some of Thursday’s rally. Reuters put spot gold down 1.1% at US$3,689.02 a troy ounce at 2:48 pm Friday Sydney time and pointed to a firmer US dollar. The next test for US rate expectations is November’s jobs report, due at 12:30 am Saturday Sydney time.",
+    "Oil kept sliding. Brent futures were down 0.9% at US$92.10 a barrel at 3:21 pm Friday Sydney time, following a roughly 2.5% fall on Thursday. Reuters reported that higher US crude and fuel inventories eased some supply concerns, even as risks to Middle East shipments persisted. The gold and Brent figures are intraday snapshots, not Friday closes."
   ],
   "sources": [
     {
-      "label": "ABC: Thursday Australian market close",
-      "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+      "label": "AFR: Friday ASX close",
+      "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-flat-bitcoin-plummets-on-crypto-selloff-20261204-p61jqf"
     },
     {
       "label": "RBA: Australian dollar reference rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "AP: US shares and Brent intraday",
-      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+      "label": "AP: Thursday Wall Street close",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
     },
     {
-      "label": "WSJ: Thursday Comex gold settlement",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c"
+      "label": "Nasdaq: Nasdaq-100 benchmark",
+      "url": "https://indexes.nasdaq.com/Index/overview/NDX"
+    },
+    {
+      "label": "Reuters: Friday spot gold",
+      "url": "https://uk.marketscreener.com/news/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data-ce7851d2d988ff20"
+    },
+    {
+      "label": "Reuters: Friday Brent futures",
+      "url": "https://za.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4610133"
     },
     {
       "label": "US labour statistics: December release calendar",
