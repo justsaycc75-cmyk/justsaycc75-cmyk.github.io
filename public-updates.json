@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-04T16:02:42.173Z",
+    "checkedAt": "2026-12-04T20:56:43.000Z",
     "entries": [
       {
         "id": "happy-hanukkah-radio-6925-20261204",
@@ -44,28 +44,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173747.0.html"
       },
       {
-        "id": "liquid-6955-20261203",
-        "date": "2026-12-03",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6955 kHz AM",
-        "summary": "A thread initially marked unidentified records music from 0057 UTC on 3 December (11:57 am Sydney). Listeners using receivers in Tennessee and Michigan reported Liquid Radio identifications at 0106 and 0113 UTC; a New Mexico listener also heard an identification at 0147 UTC. These are past North American reception reports, not a schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Liquid Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173746.0.html"
-      },
-      {
-        "id": "radio-6935-20261203",
-        "date": "2026-12-03",
-        "headline": "PIRATE LOG • Radio 6935 heard with music and spoof commercials",
-        "summary": "HF Underground listeners reported Radio 6935 on 6935 kHz AM from 0007 UTC on 3 December (11:07 am Sydney). An Ontario listener noted an identification at 0022 UTC and sign-off at 0056 UTC; a Cape Cod listener also reported a station identification at 0048 UTC. These are past overseas reception logs, not a live transmission, a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated Radio 6935 thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173745.0.html"
-      },
-      {
         "id": "historic-shortwave-archive-20261203",
         "date": "2026-12-03",
         "headline": "RADIO ARCHIVE • Tune a virtual shortwave receiver",
         "summary": "Historic Shortwave lets you tune through 670 recordings made from 1969 to 1992 on the 90, 60 and 49 metre bands. The virtual dial plays recordings at their original frequencies, and there’s a station identification challenge. This is an archive, not a live receiver or a guide to what’s on air today.",
         "sourceLabel": "Historic Shortwave • tune the archive",
         "sourceUrl": "https://historicshortwave.org/"
+      },
+      {
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       },
       {
         "id": "shortwave-central-pacific-qsl-dec2026",
@@ -98,6 +90,14 @@
         "summary": "HF Underground listeners reported an unidentified signal on 6960 kHz AM from 1342 UTC on 30 November. Initial reports described a carrier with no audio; later listeners noted bell or gong sounds, including at 1500 and 1530 UTC. Reports came from North America and online receivers there. No station identity or purpose is established. This is a past listening report, not a live signal or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · unidentified-signal thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173643.msg526486.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
