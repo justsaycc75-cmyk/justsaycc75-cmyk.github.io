@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-04T09:57:43.768Z",
+    "checkedAt": "2026-12-04T16:02:42.173Z",
     "entries": [
+      {
+        "id": "happy-hanukkah-radio-6925-20261204",
+        "date": "2026-12-04",
+        "headline": "PIRATE LOG • Happy Hanukkah Radio heard on 6925 kHz USB",
+        "summary": "An Ontario listener logged holiday music from 1249 UTC on 4 December (11:49 pm Sydney) and heard the station identify itself four minutes later. Florida and Pennsylvania reception reports also identified the broadcast. The Ontario log records the repeat ending at 1337 UTC (12:37 am Sydney on 5 December). These are past North American reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground • first-hand reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173805.0.html"
+      },
       {
         "id": "unid-6950-20261204",
         "date": "2026-12-04",
@@ -90,14 +98,6 @@
         "summary": "HF Underground listeners reported an unidentified signal on 6960 kHz AM from 1342 UTC on 30 November. Initial reports described a carrier with no audio; later listeners noted bell or gong sounds, including at 1500 and 1530 UTC. Reports came from North America and online receivers there. No station identity or purpose is established. This is a past listening report, not a live signal or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · unidentified-signal thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173643.msg526486.html"
-      },
-      {
-        "id": "azadi-kuwait-recording-20261130",
-        "date": "2026-11-30",
-        "headline": "CROSS-BORDER RADIO • Listener records Radio Free Europe / Radio Liberty on 9350 kHz",
-        "summary": "Dan Greenall heard a broadcast linked to Radio Azadi’s return to shortwave for Afghanistan. On 29 November he used a receiver in Kuwait to record a station identification just before the 1330 UTC broadcast (12:30 am Sydney on 30 November). He also reported hearing the broadcast on 7510 kHz. This is an overseas reception report, not a confirmed schedule or an Australian log.",
-        "sourceLabel": "The SWLing Post · Dan Greenall’s recording",
-        "sourceUrl": "https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/"
       }
     ]
   },
