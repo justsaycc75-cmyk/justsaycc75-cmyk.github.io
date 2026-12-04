@@ -8,9 +8,10 @@
   "sourceTitle": "Young guns driving Sharks bid to rebuild on the run",
   "author": "Cameron Mee",
   "publishedAt": "2026-12-04T06:01:00+11:00",
-  "graphic": {
-    "kicker": "CRONULLA SHARKS · 2027",
-    "title": "The next wave",
-    "detail": "Young players compete for centre and wing places"
+  "image": {
+    "src": "assets/img/nrl-sharks-next-wave.webp",
+    "alt": "Original illustration of rugby league players training in sky-blue, black and white kits",
+    "caption": "Original illustration · not a photograph of the named players",
+    "position": "50% 50%"
   }
 }
