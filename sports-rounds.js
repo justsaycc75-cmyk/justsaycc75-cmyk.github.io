@@ -154,6 +154,72 @@ Object.assign(venuePhotos,{
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 });
+// NFL Week 14 venue archive photographs.
+Object.assign(venuePhotos,{
+ "Lambeau Field": {
+  "name": "Lambeau Field",
+  "url": "assets/img/sport-venues/lambeau-field.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:Lambeau_Field_in_December_2016_during_a_game_versus_the_Seattle_Seahawks.jpg",
+  "credit": "Mtyson84 · Packers–Seahawks, 2016",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "description": "2016 Packers–Seahawks snow game"
+ },
+ "Hard Rock Stadium": {
+  "name": "Hard Rock Stadium",
+  "url": "assets/img/sport-venues/hard-rock-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_updated_Hard_Rock_Stadium.jpg",
+  "credit": "Gatorfan252525",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "description": "View from the stands toward the field"
+ },
+ "Paycor Stadium": {
+  "name": "Paycor Stadium",
+  "url": "assets/img/sport-venues/paycor-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:Paul_Brown_Stadium_interior_2017.jpg",
+  "credit": "JonRidinger",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "description": "The stadium in 2017, then known as Paul Brown Stadium"
+ },
+ "M&T Bank Stadium": {
+  "name": "M&T Bank Stadium",
+  "url": "assets/img/sport-venues/m-and-t-bank-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:M%26T_Bank_Stadium_in_Baltimore.jpg",
+  "credit": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Baltimore stadium exterior"
+ },
+ "Allegiant Stadium": {
+  "name": "Allegiant Stadium",
+  "url": "assets/img/sport-venues/allegiant-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Las_Vegas_Bowl_Allegiant_Stadium.jpg",
+  "credit": "Frogis",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "description": "Inside Allegiant Stadium during the 2022 Las Vegas Bowl"
+ },
+ "Levi's Stadium": {
+  "name": "Levi's Stadium",
+  "url": "assets/img/sport-venues/levis-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:Levis_Stadium_interior_02_dllu.jpg",
+  "credit": "Daniel Lu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "description": "Interior of Levi's Stadium in 2020"
+ },
+ "EverBank Stadium": {
+  "name": "EverBank Stadium",
+  "url": "assets/img/sport-venues/everbank-stadium.webp",
+  "source": "https://commons.wikimedia.org/wiki/File:EverBank_Stadium_aerial_view.jpg",
+  "credit": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "January 2026 aerial view of EverBank Stadium"
+ }
+});
 const visualCards=document.body.classList.contains('sport-page');
 const refresh=panel.querySelector('[data-game-refresh]'),updated=panel.querySelector('[data-game-updated]');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
