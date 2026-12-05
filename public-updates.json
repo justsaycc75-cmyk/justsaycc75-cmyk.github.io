@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-05T07:01:16.351Z",
+    "checkedAt": "2026-12-05T07:05:06.000Z",
     "entries": [
       {
         "id": "captain-morgan-69315-20261205",
@@ -52,20 +52,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173782.0.html"
       },
       {
-        "id": "liquid-6925-20261204",
+        "id": "quality-time-tentative-6950-20261204",
         "date": "2026-12-04",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "A listener in northeast Ohio logged weak music and a station identification at 0147 UTC on 4 December (12:47 pm Sydney). Listeners in New York and Ontario also reported a weak signal later in the broadcast. These are past North American reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated Liquid Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173781.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6950-20261203",
-        "date": "2026-12-03",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6950 kHz AM",
-        "summary": "A Maryland listener logged sign-on at 2129 UTC on 3 December (8:29 am Sydney on 4 December) and a station identification three minutes later. Listeners in Ohio and Connecticut also reported station identifications, and the Ohio log records sign-off at 2155 UTC. These are past US reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated Radio Free Euphonia thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173777.0.html"
+        "headline": "UNCONFIRMED ID • Possible Quality Time Radio on 6950 kHz USB",
+        "summary": "Listeners in northeast Ohio and Maryland reported weak speech and music around 2004–2013 UTC on 4 December (7:04–7:13 am Sydney on 5 December). The Maryland listener queried a Quality Time Radio identification; the Ohio post was retitled accordingly, but neither report establishes a clear identification. This is a past US reception log with a tentative station name, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173843.0.html"
       },
       {
         "id": "bandaid-6945-20261203",
@@ -98,6 +90,14 @@
         "summary": "Shortwave Central’s December report lists two listener confirmations, known as QSLs: an HCJB Japan relay via Reach Beyond Australia on 15460 kHz and RNZ Pacific on 7440 kHz. The report does not give reception dates or times. These are confirmations of past reception, not a current schedule or evidence of reception in Sydney.",
         "sourceLabel": "Shortwave Central · December QSL Report",
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/qsl-report-20-december-2026.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
