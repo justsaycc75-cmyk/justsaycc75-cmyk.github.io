@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-04T21:57:24.270Z",
+    "checkedAt": "2026-12-05T01:05:37.685Z",
     "entries": [
+      {
+        "id": "blue-rhino-radio-6935-20261204",
+        "date": "2026-12-04",
+        "headline": "PIRATE LOG • Blue Rhino Radio heard on 6935 kHz USB",
+        "summary": "A North Carolina listener logged the signal from 2326 UTC on 4 December (10:26 am Sydney on 5 December). Listeners in Ohio and Ontario both noted a station identification at 2337 UTC and another at 2350 UTC before a Disturbed track. This is a past North American reception report, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground • first-hand reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173852.0.html"
+      },
       {
         "id": "radio-free-euphonia-6950-20261204",
         "date": "2026-12-04",
@@ -90,20 +98,20 @@
         "summary": "An HF Underground listener reported S11a via the University of Twente receiver on 30 November: 9050 kHz USB at 0700 UTC and 6252 kHz USB at 0915 UTC. The report was posted on 1 December. This is a past overseas listening report, not a schedule or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground · dated S11a listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172084.msg526518.html"
-      },
-      {
-        "id": "unid-bell-6960-20261130",
-        "date": "2026-11-30",
-        "headline": "UNUSUAL SIGNAL • Unidentified carrier and bell tones logged on 6960 kHz",
-        "summary": "HF Underground listeners reported an unidentified signal on 6960 kHz AM from 1342 UTC on 30 November. Initial reports described a carrier with no audio; later listeners noted bell or gong sounds, including at 1500 and 1530 UTC. Reports came from North America and online receivers there. No station identity or purpose is established. This is a past listening report, not a live signal or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · unidentified-signal thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173643.msg526486.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-04T21:57:24.270Z",
+    "checkedAt": "2026-12-05T01:05:37.685Z",
     "entries": [
+      {
+        "id": "casa-pilot-weather-newsletter-20261204",
+        "date": "2026-12-04",
+        "headline": "PILOT SAFETY • CASA highlights weather-planning resources",
+        "summary": "CASA’s 4 December pilot safety update points fixed-wing and helicopter pilots to a webinar recording about using weather sources together, a short animation on setting personal limits before flying, and an article on weather tools in electronic flight bags. The resources are collected in CASA’s Pilot Safety Hub.",
+        "sourceLabel": "CASA • weather and forecasting resources",
+        "sourceUrl": "https://www.casa.gov.au/resources-and-education/pilot-safety-hub/weather-and-forecasting"
+      },
       {
         "id": "united-sydney-san-francisco-one-stop-20261204",
         "date": "2026-12-04",
@@ -191,14 +199,6 @@
         "summary": "Garmin’s 1 December alert says two editions of its Australia and South Pacific FliteCharts omitted revised Sydney Airport noise-abatement procedures. The underlying Airservices revision took effect on 6 November. Garmin says it will correct the charts in its 24 December cycle. The alert concerns the affected Garmin charts, not a newly announced change to Sydney flight paths.",
         "sourceLabel": "Garmin · FliteCharts data alert",
         "sourceUrl": "https://www.garmin.com/en-US/aviationalerts/sydney-kingsford-smith-aerodrome-yssy-dap-east-noise-abatement-procedures-nap/"
-      },
-      {
-        "id": "casa-commercial-drone-guide-nov2026",
-        "date": "2026-11-30",
-        "headline": "CASA publishes plain-English guide for commercial drone pilots",
-        "summary": "The free guide brings existing Australian commercial drone rules and guidance together, from licensing and approvals to training, records and maintenance. It also covers specialised operations such as flying beyond visual line of sight. The guide explains existing requirements rather than announcing new rules.",
-        "sourceLabel": "CASA commercial drone guide announcement",
-        "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/new-plain-english-guide-commercial-drone-operators"
       }
     ]
   }
