@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-05T01:05:37.685Z",
+    "checkedAt": "2026-12-05T04:01:28.077Z",
     "entries": [
+      {
+        "id": "liquid-radio-6925-20261205",
+        "date": "2026-12-05",
+        "headline": "PIRATE LOG • Liquid Radio returns on 6925 kHz AM",
+        "summary": "A New Mexico listener heard music and a station identification at 0115 UTC on 5 December (12:15 pm Sydney). A North Carolina listener separately logged an identification at 0124 UTC. The New Mexico listener reported large swings in signal strength during the broadcast. This is a past North American reception report, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground • first-hand reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173855.0.html"
+      },
       {
         "id": "blue-rhino-radio-6935-20261204",
         "date": "2026-12-04",
@@ -90,19 +98,11 @@
         "summary": "A listener’s 30 November report lists E11 on upper sideband through the University of Twente receiver, including 5855 kHz at 0645 UTC and 6849 kHz at 1900 UTC. The report was posted on 1 December. These are records of overseas reception, not confirmed future transmissions or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg526519.html"
-      },
-      {
-        "id": "s11a-logs-20261130",
-        "date": "2026-11-30",
-        "headline": "NUMBERS STATION • S11a reported on 9050 and 6252 kHz USB",
-        "summary": "An HF Underground listener reported S11a via the University of Twente receiver on 30 November: 9050 kHz USB at 0700 UTC and 6252 kHz USB at 0915 UTC. The report was posted on 1 December. This is a past overseas listening report, not a schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · dated S11a listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172084.msg526518.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-05T01:05:37.685Z",
+    "checkedAt": "2026-12-05T04:01:28.077Z",
     "entries": [
       {
         "id": "casa-pilot-weather-newsletter-20261204",
@@ -127,6 +127,14 @@
         "summary": "Airservices published a notice on 4 December advising that the tower at Williamtown, the airfield used by Newcastle Airport, is operating on reduced hours through 31 March 2027. Aircraft may wait longer for clearance or be subject to traffic management. This is a change to air traffic control hours, not an announcement that the passenger terminal is closing or that particular flights are cancelled.",
         "sourceLabel": "Airservices Australia · circular H58/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h58.pdf"
+      },
+      {
+        "id": "transnusa-darwin-bali-20261203",
+        "date": "2026-12-03",
+        "headline": "DARWIN AIRPORT • TransNusa plans nonstop Bali flights",
+        "summary": "TransNusa said on 3 December it had opened ticket sales for flights between Bali and Darwin, with services planned to start in March 2027. The airline says some onward itineraries via Bali will allow bags to be checked through. This is an announced route, not a service already operating.",
+        "sourceLabel": "TransNusa announcement • via ANTARA / ACN Newswire",
+        "sourceUrl": "https://en.antaranews.com/amp/news/447087/transnusa-launches-bali-darwin-route-connecting-australias-northern-territory-to-indonesia-and-southeast-asia"
       },
       {
         "id": "casa-bondi-airspace-dec2026",
@@ -191,14 +199,6 @@
         "summary": "Air New Zealand plans to offer about 9% more seats between Australia and New Zealand from March to October 2027 than in the same period this year, Karryon reports. The plan includes bigger aircraft on three early Auckland–Sydney Kingsford Smith services, extra flights between Sydney and Queenstown at peak times, and a longer Auckland–Hobart season.",
         "sourceLabel": "Karryon aviation report",
         "sourceUrl": "https://karryon.com.au/industry-news/airline/air-new-zealand-ups-capacity/"
-      },
-      {
-        "id": "garmin-yssy-flitecharts-20261201",
-        "date": "2026-12-01",
-        "headline": "SYDNEY AIRPORT • Garmin flags outdated noise-abatement charts",
-        "summary": "Garmin’s 1 December alert says two editions of its Australia and South Pacific FliteCharts omitted revised Sydney Airport noise-abatement procedures. The underlying Airservices revision took effect on 6 November. Garmin says it will correct the charts in its 24 December cycle. The alert concerns the affected Garmin charts, not a newly announced change to Sydney flight paths.",
-        "sourceLabel": "Garmin · FliteCharts data alert",
-        "sourceUrl": "https://www.garmin.com/en-US/aviationalerts/sydney-kingsford-smith-aerodrome-yssy-dap-east-noise-abatement-procedures-nap/"
       }
     ]
   }
