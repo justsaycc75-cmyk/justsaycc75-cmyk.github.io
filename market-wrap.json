@@ -1,40 +1,44 @@
 {
-  "updatedAt": "2026-12-04T19:04:27.639Z",
-  "headline": "US tech slides after a weak jobs report, while gold claws back losses",
+  "updatedAt": "2026-12-05T07:02:37.372Z",
+  "headline": "Wall Street’s tech sell-off deepens at the close as gold rebounds",
   "paragraphs": [
-    "The ASX 200 closed Friday, 4 December, at 9,161.9, up 40.3 points or 0.4% for a seventh straight gain. Healthcare led the rise, but the index came off its highs as US share futures and copper weakened. There’s no new ASX cash session on Saturday. The RBA’s Friday 4 pm Sydney reference rate put the Australian dollar at 66.04 US cents, down from 66.20 on Thursday and before the US jobs release.",
-    "US employers shed 6,000 jobs in November and unemployment was 4.0%, according to the Bureau of Labor Statistics. Treasury yields eased after the weaker-than-expected report, but that didn’t stem a sell-off in Nvidia and other AI stocks. The S&P 500 was down 1.2% and the Dow was down about 0.3% at 12:30 pm Friday in New York (4:30 am Saturday Sydney), AP reported. Nasdaq’s delayed board later showed the Nasdaq-100 down about 2.4%. The US Friday cash session was still open.",
-    "Gold responded differently to the jobs report. Reuters said the US dollar fell 0.3% after the release and spot gold recovered most of its earlier fall of more than 2%. It was down just 0.1% at US$3,728.51 a troy ounce at 2:34 am Saturday Sydney time. That’s a trading snapshot, not a closing price.",
-    "Oil stayed under pressure. Reuters put Brent futures at US$90.44 a barrel, down 2.7%, at 12:32 am Saturday Sydney time, following a 2.5% fall in the previous session. Higher US crude and fuel inventories eased some immediate supply worries even though disruptions to Middle East shipments remained a risk. That Brent quote is also intraday."
+    "Wall Street’s Friday, 4 December session ended at 8 am Saturday Sydney time. The S&P 500 fell 1.5%, the Dow lost 0.8% and the Nasdaq-100 dropped about 2.6% to 26,895.39. Selling in AI and chip stocks drove the weakness. The US lost 6,000 jobs in November and unemployment was 4.0%; Treasury yields eased, but that was not enough to steady stocks.",
+    "Australian shares closed before those US figures. On Friday the ASX 200 rose 40.3 points, or 0.4%, to 9,161.9, led by healthcare, while weakness in copper weighed on miners. There was no Saturday ASX session. The RBA’s Friday reference rate was 66.04 US cents, down from 66.20 on Thursday. The Aussie recovered from its overseas low after the US jobs report but was still lower on the day at about 65.83 US cents at 5:27 am Saturday Sydney time, according to FXStreet.",
+    "Gold reversed an earlier fall of more than 2%. By 6:15 am Saturday Sydney time, spot gold was up 1.4% at US$3,766.92 a troy ounce, Reuters reported. Lower US yields helped bullion, which pays no interest. That is a timed spot quote, not a closing price.",
+    "Brent moved the other way. February Brent futures settled 1.4% lower at US$91.63 a barrel, the second daily fall. Reuters reported that weaker US jobs and rising US crude and fuel stocks weighed on prices. The same jobs release helped gold through lower yields, but for oil it raised doubts about demand."
   ],
   "sources": [
     {
-      "label": "AFR: Friday’s ASX close",
-      "url": "https://www.afr.com/markets/equity-markets/asx-live-updates-asx-to-open-flat-bitcoin-plummets-on-crypto-selloff-20261204-p61jqf"
+      "label": "Market Index: Friday’s ASX close",
+      "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-caps-bumper-week-with-seventh-straight-win-but-copper"
     },
     {
-      "label": "RBA: Australian dollar reference rates",
-      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+      "label": "AP: Friday’s US market close",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
     },
     {
-      "label": "US Bureau of Labor Statistics: jobs report",
+      "label": "Nasdaq: Nasdaq-100 history",
+      "url": "https://indexes.nasdaq.com/Index/History/NDX"
+    },
+    {
+      "label": "US Bureau of Labor Statistics: November jobs",
       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
     },
     {
-      "label": "AP: Friday Wall Street trading",
-      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+      "label": "RBA: AUD reference rate",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Nasdaq: Nasdaq-100 benchmark",
-      "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+      "label": "FXStreet: Friday AUD/USD trading",
+      "url": "https://www.fxstreet.com/news/australian-dollar-finds-some-relief-from-weak-us-payrolls-but-rba-outlook-weighs-202612041827"
     },
     {
-      "label": "Reuters: Gold after US jobs data",
-      "url": "https://www.marketscreener.com/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dc89f122"
+      "label": "Reuters: Friday spot gold",
+      "url": "https://ca.marketscreener.com/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dc89f122"
     },
     {
-      "label": "Reuters: Brent futures and inventories",
-      "url": "https://au.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4812194"
+      "label": "Reuters: Friday Brent settlement",
+      "url": "https://ca.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4994718"
     }
   ]
 }
