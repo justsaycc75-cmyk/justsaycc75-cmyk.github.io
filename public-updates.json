@@ -1,8 +1,40 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-05T10:03:28.151Z",
+    "checkedAt": "2026-12-05T20:57:26.000Z",
     "entries": [
+      {
+        "id": "queer-berlin-6940-20261205",
+        "date": "2026-12-05",
+        "headline": "PIRATE LOG • Queer Berlin Underground heard on 6940 kHz LSB",
+        "summary": "A Maryland listener reported sign-on, an identification and music at 1503 UTC on 5 December (2:03 am Sydney on 6 December). Listeners in Pennsylvania, Ontario and Massachusetts also logged the broadcast; a Cape Cod listener recorded it ending at 1556 UTC. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated reception thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173907.0.html"
+      },
+      {
+        "id": "unid-bell-6960-20261205",
+        "date": "2026-12-05",
+        "headline": "UNUSUAL SIGNAL • Bell-and-gong signal reported again on 6960 kHz AM",
+        "summary": "A listener in Westminster, Maryland, reported the return of a bell or gong heard at half-hour intervals on 6960 kHz AM at 1430 UTC on 5 December (1:30 am Sydney on 6 December). The short log gives no station identification or explanation. This is a past US listening report, not a confirmed transmission schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · unidentified-signal log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173900.0.html"
+      },
+      {
+        "id": "arcade-radio-6925-20261205",
+        "date": "2026-12-05",
+        "headline": "PIRATE LOG • Arcade Radio mixes game sounds and music on 6925 kHz USB",
+        "summary": "An Ontario listener logged arcade sounds from 1429 UTC on 5 December (1:29 am Sydney on 6 December), with Arcade Radio identifications at 1430 and 1446 UTC. A Connecticut listener also reported an identification. These are past North American reception reports, not a schedule or confirmation that the signal reached Australia.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173899.0.html"
+      },
+      {
+        "id": "thunder-chicken-6950-20261205",
+        "date": "2026-12-05",
+        "headline": "PIRATE LOG • Listeners report Thunder Chicken Radio near 6950 kHz USB",
+        "summary": "A Maryland listener queried Thunder Chicken Radio near 6950 kHz USB at 1429 UTC on 5 December (1:29 am Sydney on 6 December), noting that it was slightly off frequency. A Florida listener recorded the announcer acknowledging radio-frequency problems at 1439 UTC, followed by Frank Zappa music. Ontario also reported music. This is an attributed overseas log, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173898.0.html"
+      },
       {
         "id": "captain-morgan-69315-20261205",
         "date": "2026-12-05",
@@ -36,28 +68,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173852.0.html"
       },
       {
-        "id": "radio-free-euphonia-6950-20261204",
-        "date": "2026-12-04",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard again on 6950 kHz AM",
-        "summary": "A listener in northeast Ohio heard music at 2020 UTC on 4 December (7:20 am Sydney on 5 December) and a station identification eight minutes later. A listener in Ontario logged the same opening track. This is a separate North American reception report from the previous day’s broadcast, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground • first-hand reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173844.0.html"
-      },
-      {
         "id": "happy-hanukkah-radio-6925-20261204",
         "date": "2026-12-04",
         "headline": "PIRATE LOG • Happy Hanukkah Radio heard on 6925 kHz USB",
         "summary": "An Ontario listener logged holiday music from 1249 UTC on 4 December (11:49 pm Sydney) and heard the station identify itself four minutes later. Florida and Pennsylvania reception reports also identified the broadcast. The Ontario log records the repeat ending at 1337 UTC (12:37 am Sydney on 5 December). These are past North American reception reports, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground • first-hand reception logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173805.0.html"
-      },
-      {
-        "id": "unid-6950-20261204",
-        "date": "2026-12-04",
-        "headline": "UNIDENTIFIED • Music logged on 6950 kHz USB",
-        "summary": "A Los Angeles listener reported music on 6950 kHz USB at 0240 UTC on 4 December (1:40 pm Sydney), after initially tuning 6920 kHz. An Ontario listener logged music from 0252 UTC and sign-off at 0322 UTC, but no station identification. The station and purpose remain unconfirmed. These are past overseas reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated unidentified-signal thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173782.0.html"
       },
       {
         "id": "quality-time-tentative-6950-20261204",
@@ -68,22 +84,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173843.0.html"
       },
       {
-        "id": "bandaid-6945-20261203",
-        "date": "2026-12-03",
-        "headline": "PIRATE LOG • Bandaid Radio identified on 6945 kHz USB",
-        "summary": "Listeners in Ontario and California reported a Bandaid Radio station identification at 0218 UTC on 3 December (1:18 pm Sydney). The broadcast mixed music with a spoken segment, and logs from Ontario and New Mexico put it off air at 0327 UTC. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated Bandaid Radio thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173747.0.html"
-      },
-      {
-        "id": "historic-shortwave-archive-20261203",
-        "date": "2026-12-03",
-        "headline": "RADIO ARCHIVE • Tune a virtual shortwave receiver",
-        "summary": "Historic Shortwave lets you tune through 670 recordings made from 1969 to 1992 on the 90, 60 and 49 metre bands. The virtual dial plays recordings at their original frequencies, and there’s a station identification challenge. This is an archive, not a live receiver or a guide to what’s on air today.",
-        "sourceLabel": "Historic Shortwave • tune the archive",
-        "sourceUrl": "https://historicshortwave.org/"
-      },
-      {
         "id": "free-north-korea-radio-7610-20261202",
         "date": "2026-12-02",
         "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
@@ -92,12 +92,12 @@
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       },
       {
-        "id": "shortwave-central-pacific-qsl-dec2026",
-        "date": "2026-12-01",
-        "headline": "RECEPTION CONFIRMATIONS • Australian relay and RNZ Pacific",
-        "summary": "Shortwave Central’s December report lists two listener confirmations, known as QSLs: an HCJB Japan relay via Reach Beyond Australia on 15460 kHz and RNZ Pacific on 7440 kHz. The report does not give reception dates or times. These are confirmations of past reception, not a current schedule or evidence of reception in Sydney.",
-        "sourceLabel": "Shortwave Central · December QSL Report",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/qsl-report-20-december-2026.html"
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
