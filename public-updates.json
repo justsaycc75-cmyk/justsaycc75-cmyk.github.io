@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T03:55:54.316Z",
+    "checkedAt": "2026-12-06T06:58:59Z",
     "entries": [
+      {
+        "id": "happy-hanukkah-6930-20261206",
+        "date": "2026-12-06",
+        "headline": "PIRATE LOG • Happy Hanukkah Radio heard on 6930 kHz USB",
+        "summary": "An Ontario listener logged music from 0143 UTC on 6 December (12:43 pm Sydney) and a Happy Hanukkah identification at 0149 UTC. The report describes music, comedy and a closing bell signal, with the broadcast ending at 0205 UTC. This is a past Canadian reception report, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated first-hand listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173943.0.html"
+      },
+      {
+        "id": "unidentified-6950-usb-20261206",
+        "date": "2026-12-06",
+        "headline": "UNIDENTIFIED • Music and picture transmission heard on 6950 kHz USB",
+        "summary": "Listeners in North Carolina and Ontario reported music from about 0136 UTC on 6 December (12:36 pm Sydney). The North Carolina listener logged a slow-scan television picture at 0230 UTC before the signal ended; a New Mexico listener also reported the closing picture. Although the thread title says U.N.I.D. Radio, the posts do not establish a station identification. These are past overseas reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173941.0.html"
+      },
       {
         "id": "bush-cricket-6930-20261206",
         "date": "2026-12-06",
@@ -68,36 +84,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173898.0.html"
       },
       {
-        "id": "captain-morgan-69315-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Captain Morgan Shortwave heard on 6931.5 kHz AM",
-        "summary": "An Ontario listener logged the station identifying itself at 0412 UTC on 5 December (3:12 pm Sydney time), followed by a set of blues. Listeners in Ohio and New York also reported reception. This is an overseas reception report, not a schedule or a Sydney reception.",
-        "sourceLabel": "HF Underground • listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173861.0.html"
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       },
       {
-        "id": "liquid-radio-6925-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Liquid Radio returns on 6925 kHz AM",
-        "summary": "A New Mexico listener heard music and a station identification at 0115 UTC on 5 December (12:15 pm Sydney). A North Carolina listener separately logged an identification at 0124 UTC. The New Mexico listener reported large swings in signal strength during the broadcast. This is a past North American reception report, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground • first-hand reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173855.0.html"
-      },
-      {
-        "id": "ballsmacker-6960-4032-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Ballsmacker Radio heard on two shortwave frequencies",
-        "summary": "North American listeners logged Ballsmacker Radio on 6960 kHz AM from 0158 UTC on 5 December (12:58 pm Sydney). A parallel broadcast of Beach Boys songs was heard on 4032 kHz USB from about 0200 UTC. These are reception reports, not an announced schedule or confirmed Sydney reception.",
-        "sourceLabel": "HF Underground dual-frequency reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173857.0.html"
-      },
-      {
-        "id": "blue-rhino-radio-6935-20261204",
-        "date": "2026-12-04",
-        "headline": "PIRATE LOG • Blue Rhino Radio heard on 6935 kHz USB",
-        "summary": "A North Carolina listener logged the signal from 2326 UTC on 4 December (10:26 am Sydney on 5 December). Listeners in Ohio and Ontario both noted a station identification at 2337 UTC and another at 2350 UTC before a Disturbed track. This is a past North American reception report, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground • first-hand reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173852.0.html"
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
