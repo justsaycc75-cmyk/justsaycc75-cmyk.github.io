@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-06T12:57:01.492Z",
+    "checkedAt": "2026-12-06T19:03:09.059Z",
     "entries": [
+      {
+        "id": "aircalin-december-a330-2026-12-06",
+        "date": "2026-12-06",
+        "headline": "AIRCALIN • A330 charter covers some Sydney flights this summer",
+        "summary": "Aircalin says it will use a Euro Atlantic Airways Airbus A330-300 from 7 December to 31 January, mainly between Nouméa and Singapore and on some Nouméa–Sydney flights. The airline will notify affected passengers directly and says its Wi-Fi will not be available on that aircraft. In a separate 6 December notice, Aircalin reported delays on its Nouméa–Bangkok–Paris service; it did not announce a Sydney cancellation in that notice.",
+        "sourceLabel": "Aircalin · official flight notices",
+        "sourceUrl": "https://www.aircalin.com/en/breaking-news"
+      },
       {
         "id": "virgin-australia-dec7-rebooking-20261205",
         "date": "2026-12-05",
@@ -191,14 +199,6 @@
         "summary": "The ATSB published a de-identified safety report on 1 December about traffic near Wedderburn Aerodrome after changes to Bankstown arrival and departure routes. The pilot raised the concern on 27 September. Airservices said the airspace directly above Wedderburn did not change, while CASA said it had submitted a change to improve pilot awareness. This is a reported concern and agency responses, not an accident finding.",
         "sourceLabel": "ATSB · safety report and agency responses",
         "sourceUrl": "https://www.atsb.gov.au/repcon-reports/ra2026-00155"
-      },
-      {
-        "id": "airport-environment-approval-reform-20261201",
-        "date": "2026-12-01",
-        "headline": "New environmental approval rules take effect for major airport projects",
-        "summary": "From 1 December, work in a major airport development plan may need separate approval under federal environment law if it could significantly affect protected matters. The government says projects referred before 1 December continue under their previous assessment arrangements. This is a change to the approvals process, not a decision on any particular runway or terminal.",
-        "sourceLabel": "Australian Government · environment law changes",
-        "sourceUrl": "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform/greater-accountability-transparency-decision-making"
       }
     ]
   }
