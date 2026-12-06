@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T06:58:59Z",
+    "checkedAt": "2026-12-06T12:57:01.492Z",
     "entries": [
+      {
+        "id": "porto-alegre-unidentified-9730-2026-12-06",
+        "date": "2026-12-06",
+        "headline": "UNIDENTIFIED • Brazil listener shares 9730 kHz recording",
+        "summary": "Carlos Latuff recorded a noisy shortwave signal in Porto Alegre at 1035 UTC on 6 December (9:35 pm Sydney). He thought the voice might be Burmese and wondered if it was Myanmar Radio, but could not identify the station. The report includes an MP3 for comparison. This is a reception report from Brazil, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "The SWLing Post · first-hand report and audio",
+        "sourceUrl": "https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/"
+      },
       {
         "id": "happy-hanukkah-6930-20261206",
         "date": "2026-12-06",
@@ -90,19 +98,11 @@
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
-      },
-      {
-        "id": "us-army-panama-hf-training-20261124",
-        "date": "2026-11-24",
-        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
-        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
-        "sourceLabel": "DVIDS · US Southern Command public release",
-        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-06T09:59:18.698Z",
+    "checkedAt": "2026-12-06T12:57:01.492Z",
     "entries": [
       {
         "id": "virgin-australia-dec7-rebooking-20261205",
@@ -111,6 +111,14 @@
         "summary": "Ahead of planned cabin crew stoppages, Virgin says eligible Australian tickets issued by 5 December for its own domestic or short-haul international flights departing 7 December can be moved to the same route on 6–10 December without a change fee or extra fare or tax. Rebook at least 60 minutes before the original departure. Other airlines’ flights are excluded. The policy does not confirm any cancellation.",
         "sourceLabel": "Virgin Australia · 5 December commercial policy (PDF)",
         "sourceUrl": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-7-December-26-Published-5-Dec.pdf"
+      },
+      {
+        "id": "jetstar-singapore-routes-2027",
+        "date": "2026-12-04",
+        "headline": "JETSTAR • Airline plans to end remaining Singapore flights in 2027",
+        "summary": "Jetstar Airways told AsiaOne it plans to end Singapore–Denpasar flights from 1 June 2027 and Melbourne–Singapore flights from 1 August 2027. Qantas will continue flying between Melbourne and Singapore. These are announced 2027 route changes, not current cancellations.",
+        "sourceLabel": "AsiaOne · Jetstar’s statement",
+        "sourceUrl": "https://www.asiaone.com/singapore/jetstar-cease-singapore-flights"
       },
       {
         "id": "casa-pilot-weather-newsletter-20261204",
@@ -191,14 +199,6 @@
         "summary": "From 1 December, work in a major airport development plan may need separate approval under federal environment law if it could significantly affect protected matters. The government says projects referred before 1 December continue under their previous assessment arrangements. This is a change to the approvals process, not a decision on any particular runway or terminal.",
         "sourceLabel": "Australian Government · environment law changes",
         "sourceUrl": "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform/greater-accountability-transparency-decision-making"
-      },
-      {
-        "id": "casa-piloted-advanced-air-mobility-consultation-dec2026",
-        "date": "2026-12-01",
-        "headline": "CASA seeks feedback on rules for piloted air taxis",
-        "summary": "Australia’s aviation safety regulator is asking how new aircraft such as electric vertical-take-off air taxis could fit into existing safety rules. Its proposal covers areas including pilot licensing, airspace and maintenance; it is not a rule change and does not cover remotely piloted or automated aircraft. Feedback closes on 4 January 2027.",
-        "sourceLabel": "CASA consultation announcement",
-        "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/have-your-say-our-proposed-regulatory-approach-piloted-advanced-air-mobility"
       }
     ]
   }
