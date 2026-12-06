@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-05T21:56:42.593Z",
+    "checkedAt": "2026-12-06T00:58:20.585Z",
     "entries": [
+      {
+        "id": "brain-brothers-6905-20261206",
+        "date": "2026-12-06",
+        "headline": "PIRATE LOG • Brain Brothers Christmas show heard on 6905 kHz USB",
+        "summary": "A North Carolina listener logged a station identification and Chuck Berry at 0000 UTC on 6 December (11:00 am Sydney). Listeners in Pennsylvania and Ontario also reported the Christmas songs and comedy sketches, with the transmission ending at 0042 UTC. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173936.0.html"
+      },
       {
         "id": "unidentified-6930-am-20261205",
         "date": "2026-12-05",
@@ -90,14 +98,6 @@
         "summary": "Listeners in northeast Ohio and Maryland reported weak speech and music around 2004–2013 UTC on 4 December (7:04–7:13 am Sydney on 5 December). The Maryland listener queried a Quality Time Radio identification; the Ohio post was retitled accordingly, but neither report establishes a clear identification. This is a past US reception log with a tentative station name, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground · dated listening thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173843.0.html"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
