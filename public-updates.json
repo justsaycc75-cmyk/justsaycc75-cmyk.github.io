@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T16:05:38.620Z",
+    "checkedAt": "2026-12-06T21:05:36Z",
     "entries": [
+      {
+        "id": "unidentified-6925-usb-20261206",
+        "date": "2026-12-06",
+        "headline": "UNIDENTIFIED • Cryptocurrency discussion heard on 6925 kHz USB",
+        "summary": "An Ontario listener reported speech about cryptocurrencies from 1249 UTC on 6 December (11:49 pm Sydney). A Maryland listener independently heard discussion of bitcoin at 1252 UTC. Both logs place the end around 1310 UTC (12:10 am Sydney on 7 December). No station identification was established. These are past North American reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173990.0.html"
+      },
+      {
+        "id": "liquid-6925-am-20261206",
+        "date": "2026-12-06",
+        "headline": "PIRATE LOG • Liquid Radio heard playing INXS on 6925 kHz AM",
+        "summary": "North American listeners logged music from 0103 UTC on 6 December (12:03 pm Sydney). A Virginia listener noted INXS at 0112 UTC, and a listener near Roswell, New Mexico, reported a Liquid Radio identification during the broadcast. These are past overseas reception reports, not an announced schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173939.0.html"
+      },
       {
         "id": "porto-alegre-unidentified-9730-2026-12-06",
         "date": "2026-12-06",
@@ -68,36 +84,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173922.0.html"
       },
       {
-        "id": "queer-berlin-6940-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Queer Berlin Underground heard on 6940 kHz LSB",
-        "summary": "A Maryland listener reported sign-on, an identification and music at 1503 UTC on 5 December (2:03 am Sydney on 6 December). Listeners in Pennsylvania, Ontario and Massachusetts also logged the broadcast; a Cape Cod listener recorded it ending at 1556 UTC. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated reception thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173907.0.html"
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       },
       {
-        "id": "unid-bell-6960-20261205",
-        "date": "2026-12-05",
-        "headline": "UNUSUAL SIGNAL • Bell-and-gong signal reported again on 6960 kHz AM",
-        "summary": "A listener in Westminster, Maryland, reported the return of a bell or gong heard at half-hour intervals on 6960 kHz AM at 1430 UTC on 5 December (1:30 am Sydney on 6 December). The short log gives no station identification or explanation. This is a past US listening report, not a confirmed transmission schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · unidentified-signal log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173900.0.html"
-      },
-      {
-        "id": "arcade-radio-6925-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Arcade Radio mixes game sounds and music on 6925 kHz USB",
-        "summary": "An Ontario listener logged arcade sounds from 1429 UTC on 5 December (1:29 am Sydney on 6 December), with Arcade Radio identifications at 1430 and 1446 UTC. A Connecticut listener also reported an identification. These are past North American reception reports, not a schedule or confirmation that the signal reached Australia.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173899.0.html"
-      },
-      {
-        "id": "thunder-chicken-6950-20261205",
-        "date": "2026-12-05",
-        "headline": "PIRATE LOG • Listeners report Thunder Chicken Radio near 6950 kHz USB",
-        "summary": "A Maryland listener queried Thunder Chicken Radio near 6950 kHz USB at 1429 UTC on 5 December (1:29 am Sydney on 6 December), noting that it was slightly off frequency. A Florida listener recorded the announcer acknowledging radio-frequency problems at 1439 UTC, followed by Frank Zappa music. Ontario also reported music. This is an attributed overseas log, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173898.0.html"
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
