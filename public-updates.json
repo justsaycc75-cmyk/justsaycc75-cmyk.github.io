@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-05T19:01:45.347Z",
+    "checkedAt": "2026-12-06T03:57:25.550Z",
     "entries": [
+      {
+        "id": "virgin-australia-dec7-rebooking-20261205",
+        "date": "2026-12-05",
+        "headline": "VIRGIN AUSTRALIA • Free flight changes for eligible 7 December bookings",
+        "summary": "Ahead of planned cabin crew stoppages, Virgin says eligible Australian tickets issued by 5 December for its own domestic or short-haul international flights departing 7 December can be moved to the same route on 6–10 December without a change fee or extra fare or tax. Rebook at least 60 minutes before the original departure. Other airlines’ flights are excluded. The policy does not confirm any cancellation.",
+        "sourceLabel": "Virgin Australia · 5 December commercial policy (PDF)",
+        "sourceUrl": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-7-December-26-Published-5-Dec.pdf"
+      },
       {
         "id": "casa-pilot-weather-newsletter-20261204",
         "date": "2026-12-04",
@@ -151,14 +159,6 @@
         "summary": "Plaza Premium’s pay-per-use lounge opened on 1 December. The operator lists daily hours of 5:30 am to 8 pm and puts the lounge opposite Gate 49 at Pier B, after security in T2. No airline status or premium ticket is required, but this is a T2 domestic departures lounge, not a lounge in T1 or T3.",
         "sourceLabel": "Plaza Premium · Sydney T2 lounge details",
         "sourceUrl": "https://www.plazapremiumlounge.com/en-uk/find/Asia/Australia/Sydney/Sydney-Airport/Plaza-Premium-Lounge-Dom-Dep-T2"
-      },
-      {
-        "id": "virgin-faaa-stoppages-20261202",
-        "date": "2026-12-02",
-        "headline": "VIRGIN AUSTRALIA • Cabin crew union plans 7 December stoppages",
-        "summary": "The Flight Attendants’ Association of Australia told ABC News that members plan to stop work from 6–7 am and 5–6 pm on Monday 7 December, following other work bans due to start on Saturday. Virgin’s in-principle agreement with the Transport Workers’ Union is separate. The planned action could affect flights, but no specific cancellations are confirmed in the report. Check Virgin’s flight status before heading to the airport.",
-        "sourceLabel": "ABC News · Virgin cabin crew industrial action",
-        "sourceUrl": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694"
       },
       {
         "id": "airservices-sunshine-coast-taxiway-works-dec2026",
