@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T00:58:20.585Z",
+    "checkedAt": "2026-12-06T03:55:54.316Z",
     "entries": [
+      {
+        "id": "bush-cricket-6930-20261206",
+        "date": "2026-12-06",
+        "headline": "PIRATE LOG • Bush Cricket Radio heard on 6930 kHz USB",
+        "summary": "An Ontario listener logged music from 0223 UTC on 6 December (1:23 pm Sydney) and heard a Bush Cricket Radio identification at 0226 UTC. Ohio listeners also heard music, including Cut Chemist’s The Garden. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173945.0.html"
+      },
+      {
+        "id": "bandaid-6945-20261206",
+        "date": "2026-12-06",
+        "headline": "PIRATE LOG • Bandaid Radio heard on 6945 kHz USB",
+        "summary": "A North Carolina listener logged music from 0104 UTC on 6 December (12:04 pm Sydney). Listeners in Oregon and California reported station identifications shortly afterwards, and the Oregon log includes Men at Work’s Down Under. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173940.0.html"
+      },
       {
         "id": "brain-brothers-6905-20261206",
         "date": "2026-12-06",
@@ -82,22 +98,6 @@
         "summary": "A North Carolina listener logged the signal from 2326 UTC on 4 December (10:26 am Sydney on 5 December). Listeners in Ohio and Ontario both noted a station identification at 2337 UTC and another at 2350 UTC before a Disturbed track. This is a past North American reception report, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground • first-hand reception logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173852.0.html"
-      },
-      {
-        "id": "happy-hanukkah-radio-6925-20261204",
-        "date": "2026-12-04",
-        "headline": "PIRATE LOG • Happy Hanukkah Radio heard on 6925 kHz USB",
-        "summary": "An Ontario listener logged holiday music from 1249 UTC on 4 December (11:49 pm Sydney) and heard the station identify itself four minutes later. Florida and Pennsylvania reception reports also identified the broadcast. The Ontario log records the repeat ending at 1337 UTC (12:37 am Sydney on 5 December). These are past North American reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground • first-hand reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173805.0.html"
-      },
-      {
-        "id": "quality-time-tentative-6950-20261204",
-        "date": "2026-12-04",
-        "headline": "UNCONFIRMED ID • Possible Quality Time Radio on 6950 kHz USB",
-        "summary": "Listeners in northeast Ohio and Maryland reported weak speech and music around 2004–2013 UTC on 4 December (7:04–7:13 am Sydney on 5 December). The Maryland listener queried a Quality Time Radio identification; the Ohio post was retitled accordingly, but neither report establishes a clear identification. This is a past US reception log with a tentative station name, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173843.0.html"
       }
     ]
   },
