@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T07:04:14.554Z",
-  "headline": "US exchanges prepare to extend trading after Friday’s tech sell-off",
+  "updatedAt": "2026-12-06T07:06:04.490Z",
+  "headline": "Nasdaq prepares to extend trading after Friday’s technology sell-off",
   "paragraphs": [
-    "Markets were closed on Sunday afternoon in Sydney, so Friday’s levels are still the reference point. On 4 December the S&P 500 fell 1.5%, the Dow lost 0.8% and the Nasdaq-100 fell about 2.6% to 26,895.39. AI and chip shares led the retreat. After the close, Nvidia told the US securities regulator it was delaying its quarterly filing after identifying weaknesses in financial reporting controls. That disclosure is a development for the next session, not an explanation for Friday’s closing prices.",
-    "Nasdaq and NYSE Arca are due to start trading 23 hours a day, five days a week, at 1 pm Monday Sydney time. That adds an overnight session in the US, during the Australian afternoon, without changing the regular New York stock market session. Friday’s index closes should not be confused with prices from the new extended session.",
-    "The ASX 200 closed Friday up 0.4% at 9,161.9, before the US jobs report. The RBA’s Friday reference rate was 66.04 US cents per Australian dollar; the Aussie was around 65.83 US cents later in US trading, according to FXStreet. The next local rate decision is due Tuesday at 2:30 pm Sydney time. The US Federal Reserve’s decision is due Thursday at 6 am Sydney time.",
+    "Markets were closed on Sunday afternoon in Sydney, so Friday’s levels are still the reference point. On 4 December the S&P 500 fell 1.5%, the Dow lost 0.8% and the Nasdaq-100 fell about 2.6% to 26,895.39. AI and chip shares led the retreat. Lower US bond yields after the jobs report supported gold but were not enough to steady Wall Street.",
+    "Nasdaq is due to start trading 23 hours a day, five days a week, at 1 pm Monday Sydney time. That adds an overnight session in the US, during the Australian afternoon, without changing the regular New York stock market session. Friday’s index closes should not be confused with prices from the new extended session.",
+    "The ASX 200 closed Friday up 0.4% at 9,161.9, before the US jobs report. The RBA’s Friday reference rate was 66.04 US cents per Australian dollar. The next local rate decision is due Tuesday at 2:30 pm Sydney time. The US Federal Reserve’s decision is due Thursday at 6 am Sydney time.",
     "Spot gold was up 1.4% at US$3,766.92 an ounce at 6:15 am Saturday Sydney time, according to Reuters, as US yields eased after the jobs data. February Brent futures settled at US$91.63 a barrel, down 1.4%, with weaker demand expectations and rising US stocks weighing on prices. Weekend tanker incidents off the UAE add a supply risk to watch when oil trading resumes; there is no new Brent settlement or confirmed price reaction yet."
   ],
   "sources": [
@@ -21,16 +21,8 @@
       "url": "https://indexes.nasdaq.com/Index/History/NDX"
     },
     {
-      "label": "US Bureau of Labor Statistics: November jobs",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-    },
-    {
       "label": "RBA: AUD reference rate",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
-    },
-    {
-      "label": "FXStreet: Friday AUD/USD trading",
-      "url": "https://www.fxstreet.com/news/australian-dollar-finds-some-relief-from-weak-us-payrolls-but-rba-outlook-weighs-202612041827"
     },
     {
       "label": "Reuters: Friday spot gold",
@@ -43,14 +35,6 @@
     {
       "label": "Nasdaq: extended trading hours",
       "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
-    },
-    {
-      "label": "NYSE Arca: extended trading hours",
-      "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_%28Arca_Equities%29_%2811.10.2026%29.pdf#page=3"
-    },
-    {
-      "label": "SEC: Nvidia filing notice",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
     },
     {
       "label": "RBA: release calendar",
