@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T12:57:01.492Z",
+    "checkedAt": "2026-12-06T16:05:38.620Z",
     "entries": [
       {
         "id": "porto-alegre-unidentified-9730-2026-12-06",
@@ -10,6 +10,14 @@
         "summary": "Carlos Latuff recorded a noisy shortwave signal in Porto Alegre at 1035 UTC on 6 December (9:35 pm Sydney). He thought the voice might be Burmese and wondered if it was Myanmar Radio, but could not identify the station. The report includes an MP3 for comparison. This is a reception report from Brazil, not a schedule or evidence of Australian reception.",
         "sourceLabel": "The SWLing Post · first-hand report and audio",
         "sourceUrl": "https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/"
+      },
+      {
+        "id": "curiousmarc-wwv-wwvb-tour-2026-12-06",
+        "date": "2026-12-06",
+        "headline": "TIME SIGNALS • Video tour of the WWV and WWVB transmitters",
+        "summary": "The SWLing Post shared CuriousMarc’s tour of the US time-signal stations near Fort Collins, Colorado. WWV announces UTC on shortwave, including 5, 10 and 15 MHz. WWVB is a separate 60 kHz longwave signal that sets compatible clocks across North America. The video is a station tour, not a reception report.",
+        "sourceLabel": "The SWLing Post · station tour video",
+        "sourceUrl": "https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/"
       },
       {
         "id": "happy-hanukkah-6930-20261206",
@@ -90,14 +98,6 @@
         "summary": "A Maryland listener queried Thunder Chicken Radio near 6950 kHz USB at 1429 UTC on 5 December (1:29 am Sydney on 6 December), noting that it was slightly off frequency. A Florida listener recorded the announcer acknowledging radio-frequency problems at 1439 UTC, followed by Frank Zappa music. Ontario also reported music. This is an attributed overseas log, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground · dated listening thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173898.0.html"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
