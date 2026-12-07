@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-07T03:59:35.313Z",
+    "checkedAt": "2026-12-07T06:58:06.401Z",
     "entries": [
       {
         "id": "bob-dylan-radio-6950-20261207",
@@ -10,6 +10,14 @@
         "summary": "Shortwave listeners in Ontario and several US states logged Bob Dylan Radio from 00:50 UTC on 7 December (11:50 am Sydney). The programme moved from acoustic songs such as “Song to Woody” to electric tracks including “Like a Rolling Stone”, with spoken introductions. That is a North American reception report, not a confirmed Sydney catch.",
         "sourceLabel": "HF Underground listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174053.0.html"
+      },
+      {
+        "id": "bangalore-poacher-6930-20261206",
+        "date": "2026-12-06",
+        "headline": "NUMBERS-STYLE PIRATE • Bangalore Poacher logged on 6930 kHz USB",
+        "summary": "A Maryland listener logged the sign-on at 21:49 UTC on 6 December (8:49 am Sydney on 7 December). Listeners in Ontario and Ohio heard spoken number groups, a tune associated with the Lincolnshire Poacher and brief Morse. This was logged as a North American pirate broadcast, not as a confirmed clandestine service or a Sydney reception.",
+        "sourceLabel": "HF Underground · first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174050.0.html"
       },
       {
         "id": "hour-of-propagation-6930-20261206",
@@ -90,20 +98,20 @@
         "summary": "A North Carolina listener logged music from 0104 UTC on 6 December (12:04 pm Sydney). Listeners in Oregon and California reported station identifications shortly afterwards, and the Oregon log includes Men at Work’s Down Under. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
         "sourceLabel": "HF Underground · first-hand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173940.0.html"
-      },
-      {
-        "id": "brain-brothers-6905-20261206",
-        "date": "2026-12-06",
-        "headline": "PIRATE LOG • Brain Brothers Christmas show heard on 6905 kHz USB",
-        "summary": "A North Carolina listener logged a station identification and Chuck Berry at 0000 UTC on 6 December (11:00 am Sydney). Listeners in Pennsylvania and Ontario also reported the Christmas songs and comedy sketches, with the transmission ending at 0042 UTC. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173936.0.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-07T03:59:35.313Z",
+    "checkedAt": "2026-12-07T06:58:06.401Z",
     "entries": [
+      {
+        "id": "airservices-sydney-harbour-nye-h172-20261207",
+        "date": "2026-12-07",
+        "headline": "SYDNEY HARBOUR • Airservices publishes New Year’s Eve airspace notice",
+        "summary": "Airservices published temporary restrictions for parts of Sydney Harbour airspace from 16 December to 5 January to cover fireworks preparation and the New Year’s Eve display. Conditions vary by location and time. This is not a closure of Sydney Airport; pilots should check the current notice and NOTAMs before flying.",
+        "sourceLabel": "Airservices Australia · H172/26 (PDF)",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h172.pdf"
+      },
       {
         "id": "qantaslink-a220-pilot-dispute-20261207",
         "date": "2026-12-07",
@@ -191,14 +199,6 @@
         "summary": "TransNusa said on 3 December it had opened ticket sales for flights between Bali and Darwin, with services planned to start in March 2027. The airline says some onward itineraries via Bali will allow bags to be checked through. This is an announced route, not a service already operating.",
         "sourceLabel": "TransNusa announcement • via ANTARA / ACN Newswire",
         "sourceUrl": "https://en.antaranews.com/amp/news/447087/transnusa-launches-bali-darwin-route-connecting-australias-northern-territory-to-indonesia-and-southeast-asia"
-      },
-      {
-        "id": "casa-bondi-airspace-dec2026",
-        "date": "2026-12-03",
-        "headline": "SYDNEY AIRSPACE • Temporary flight restrictions at Bondi Beach",
-        "summary": "CASA has announced temporary restrictions near Bondi Park for aircraft and drones from 3 pm to 10:30 pm Sydney time on Sunday 6 December. The rules apply to small drones as well. CASA also expects restrictions on Monday 14 December, but has not announced the hours. Drone flyers should check a CASA-verified safety app; pilots should check current notices before flying.",
-        "sourceLabel": "CASA · Bondi Beach airspace notice",
-        "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december"
       }
     ]
   }
