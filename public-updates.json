@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-07T06:58:06.401Z",
+    "checkedAt": "2026-12-07T09:56:17.629Z",
     "entries": [
+      {
+        "id": "qantas-palau-second-weekly-launch-20261207",
+        "date": "2026-12-07",
+        "headline": "QANTAS • Second weekly Brisbane–Palau flight begins",
+        "summary": "The first extra flight from Brisbane to Koror ran on Wednesday 2 December. Qantas has scheduled Brisbane departures on Wednesdays and Saturdays, with returns from Koror on Thursdays and Sundays, through the end of March 2027.",
+        "sourceLabel": "Australian Aviation · service launch",
+        "sourceUrl": "https://australianaviation.com.au/2026/12/qantas-begins-extra-services-to-palau/"
+      },
       {
         "id": "airservices-sydney-harbour-nye-h172-20261207",
         "date": "2026-12-07",
@@ -191,14 +199,6 @@
         "summary": "The Transport Workers’ Union says Sydney Airport’s Certis security workers voted for a deal that protects part-time hours and opens more paths to full-time work. The union also says a separate Qantas Ground Services agreement will add 120 full-time positions.",
         "sourceLabel": "Transport Workers’ Union",
         "sourceUrl": "https://www.twu.com.au/press/sydney-airport-security-workers-and-qantas-ground-staff-win-job-security-improvements-and-significant-pay-increases-after-twu-strikes/"
-      },
-      {
-        "id": "transnusa-darwin-bali-20261203",
-        "date": "2026-12-03",
-        "headline": "DARWIN AIRPORT • TransNusa plans nonstop Bali flights",
-        "summary": "TransNusa said on 3 December it had opened ticket sales for flights between Bali and Darwin, with services planned to start in March 2027. The airline says some onward itineraries via Bali will allow bags to be checked through. This is an announced route, not a service already operating.",
-        "sourceLabel": "TransNusa announcement • via ANTARA / ACN Newswire",
-        "sourceUrl": "https://en.antaranews.com/amp/news/447087/transnusa-launches-bali-darwin-route-connecting-australias-northern-territory-to-indonesia-and-southeast-asia"
       }
     ]
   }
