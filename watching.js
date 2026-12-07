@@ -1,5 +1,12 @@
 (()=>{
   const shows={
+    'Wentworth: Halfway Home':{
+      link:'https://www.youtube.com/watch?v=m98EKdV5hn4',
+      linkLabel:'Official trailer · BINGE',
+      poster:'assets/img/wentworth-halfway-home.webp',
+      summary:'On parole, Boomer moves into Sal’s Halfway House hoping to win back custody of her daughter. The discovery of a body leaves her wondering which of her new housemates she can trust.',
+      source:'BINGE'
+    },
     'Crime 101':{
       video:'f5y-cziwmMw',
       link:'https://www.youtube.com/watch?v=f5y-cziwmMw',
