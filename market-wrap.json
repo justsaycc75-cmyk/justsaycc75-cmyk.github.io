@@ -1,44 +1,36 @@
 {
-  "updatedAt": "2026-12-07T07:00:05.091Z",
-  "headline": "ASX winning streak ends as banks slide and Brent rebounds",
+  "updatedAt": "2026-12-07T19:02:14.345Z",
+  "headline": "US tech slides again, Brent gives back its gains and the RBA is next",
   "paragraphs": [
-    "The ASX 200 fell 19.8 points (0.22%) to 9,142.1 on Monday 7 December, ending seven straight gains. Banks, property trusts and retailers dragged the market lower despite a strong day for gold miners and a late rise in energy shares. The RBA’s reference rate slipped to 65.78 US cents per Australian dollar, from 66.04 on Friday, ahead of Tuesday’s 2:30 pm Sydney rate decision.",
-    "Wall Street had yet to open for its regular Monday session. ABC’s late-afternoon snapshot showed S&P 500 futures down about 0.3% and Nasdaq futures down 0.6%, following Friday’s sell-off in AI and chip stocks. The last regular closes were still Friday’s: the S&P 500 fell 1.5% and the Nasdaq-100 lost 2.6% to 26,895.39. Nasdaq’s new overnight stock session began at 1 pm Sydney time; that is separate from the regular cash session and from index futures.",
-    "At about 4:15 pm Sydney, ABC put spot gold at US$3,764 an ounce, down 0.7% on its snapshot, even as Australian gold miners finished higher. Reuters linked bullion’s retreat to a firmer US dollar and caution ahead of the Fed’s decision, due Thursday at 6 am Sydney. The strong showing in local gold stocks did not mean bullion was still rising.",
-    "Brent crude futures were about US$93.02 a barrel at the same snapshot, up 1.5% from Friday’s US$91.63 settlement. Reuters reported that oil had fallen early before turning higher as renewed concerns about supply outweighed worries about demand. That is an intraday Brent quote, not Monday’s settlement."
+    "US shares were still trading on Monday 7 December. At 4:42 am Tuesday Sydney time, the S&P 500 was down 1.2%, the Dow 0.7% and the Nasdaq Composite 1.7%, according to AP. Nvidia’s delayed quarterly filing and Tesla’s abandoned merger talks with SpaceX weighed on tech. These were regular-session readings, not closing prices; that session ends at 8 am Sydney time.",
+    "At home, Monday’s ASX 200 close of 9,142.1 was down 19.8 points (0.22%), snapping a seven-session winning streak. Bank and property shares weakened while gold miners rallied. The RBA’s Monday reference rate fell from 66.04 to 65.78 US cents per Australian dollar. That is the last local reference rate, not an overnight quote. The RBA announces its decision at 2:30 pm Sydney today.",
+    "Spot gold was down 0.7% at US$3,762.10 an ounce at 3:45 am Sydney after reaching US$3,822.83 earlier in the session. Reuters reported profit-taking after that two-week high, with traders positioning ahead of the Fed decision due Thursday at 6 am Sydney.",
+    "Brent crude futures reversed their earlier rise above US$93. By 3:28 am Sydney, Brent was down 0.55% from Friday’s settlement to US$91.13 a barrel. Reuters reported that expectations of a global supply surplus weighed on prices despite continuing concerns about tanker disruptions. That is an intraday quote, not Monday’s settlement."
   ],
   "sources": [
     {
-      "label": "ABC News: Monday ASX close, futures and commodities",
-      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+      "label": "Associated Press: Monday US cash-market snapshot",
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
     },
     {
-      "label": "AAP: ASX 200 closing level",
-      "url": "https://www.countrynews.com.au/aap-finance/australian-shares-trade-flat-as-miners-balance-weakness/"
+      "label": "ABC News: Monday ASX close and local sectors",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
     },
     {
       "label": "RBA: daily AUD reference rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Nasdaq: Nasdaq-100 index history",
-      "url": "https://indexes.nasdaq.com/Index/History/NDX"
-    },
-    {
-      "label": "Nasdaq: overnight trading hours",
-      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      "label": "RBA: decision calendar",
+      "url": "https://www.rba.gov.au/schedules-events/calendar/"
     },
     {
       "label": "Reuters: Monday spot gold",
-      "url": "https://au.marketscreener.com/news/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting-ce7851d2d08ff120"
+      "url": "https://www.marketscreener.com/news/gold-retreats-from-two-week-high-fed-rate-decision-in-focus-ce7851d3dd8af622"
     },
     {
-      "label": "Reuters: Monday Brent crude",
-      "url": "https://ae.marketscreener.com/news/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-ce7851d2d081f020"
-    },
-    {
-      "label": "RBA: decision calendar",
-      "url": "https://www.rba.gov.au/schedules-events/calendar/"
+      "label": "Reuters: Brent reverses earlier gains",
+      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
     },
     {
       "label": "Federal Reserve: decision calendar",
