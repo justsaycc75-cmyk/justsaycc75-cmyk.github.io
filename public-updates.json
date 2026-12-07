@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-06T22:02:44.005Z",
+    "checkedAt": "2026-12-07T03:59:35.313Z",
     "entries": [
+      {
+        "id": "bob-dylan-radio-6950-20261207",
+        "date": "2026-12-07",
+        "headline": "PIRATE LOG • Bob Dylan Radio heard on 6950 kHz USB",
+        "summary": "Shortwave listeners in Ontario and several US states logged Bob Dylan Radio from 00:50 UTC on 7 December (11:50 am Sydney). The programme moved from acoustic songs such as “Song to Woody” to electric tracks including “Like a Rolling Stone”, with spoken introductions. That is a North American reception report, not a confirmed Sydney catch.",
+        "sourceLabel": "HF Underground listener logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174053.0.html"
+      },
       {
         "id": "hour-of-propagation-6930-20261206",
         "date": "2026-12-06",
@@ -90,20 +98,28 @@
         "summary": "A North Carolina listener logged a station identification and Chuck Berry at 0000 UTC on 6 December (11:00 am Sydney). Listeners in Pennsylvania and Ontario also reported the Christmas songs and comedy sketches, with the transmission ending at 0042 UTC. These are past North American reception reports, not a schedule or evidence of Sydney reception.",
         "sourceLabel": "HF Underground · first-hand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173936.0.html"
-      },
-      {
-        "id": "unidentified-6930-am-20261205",
-        "date": "2026-12-05",
-        "headline": "UNUSUAL SIGNAL • Music and picture signals reported on 6930 kHz AM",
-        "summary": "A Maryland listener logged a weak signal at 1801 UTC on 5 December (5:01 am Sydney on 6 December). It strengthened at 1927 UTC, and the listener noted slow-scan TV images between markings visible on the receiver display. Listeners in Ohio and Ontario heard music. The station name was not confirmed, and these are North American reports, not evidence of Sydney reception.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173922.0.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-07T01:04:44.001Z",
+    "checkedAt": "2026-12-07T03:59:35.313Z",
     "entries": [
+      {
+        "id": "qantaslink-a220-pilot-dispute-20261207",
+        "date": "2026-12-07",
+        "headline": "QANTASLINK • A220 pilot dispute could affect domestic flights",
+        "summary": "QantasLink told ABC News that pilot unions had indicated they would take industrial action in a pay dispute involving National Jet Systems, which operates its A220s. ABC reported on 7 December that the start date was unclear. No cancellations were confirmed in that report, and Qantas says it has contingency plans.",
+        "sourceLabel": "ABC News · QantasLink response",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886"
+      },
+      {
+        "id": "wsi-digital-tower-abc-20261207",
+        "date": "2026-12-07",
+        "headline": "WESTERN SYDNEY AIRPORT • Digital tower faults reported",
+        "summary": "ABC 7.30 reports that controllers logged at least 10 camera-related faults at Western Sydney International in October and November. Airservices says it will continue adjusting operations as traffic grows. CASA says its start-up traffic restrictions will stay until it is satisfied any changes can be made safely.",
+        "sourceLabel": "ABC 7.30 · Airservices and CASA responses",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208"
+      },
       {
         "id": "virgin-australia-dec7-stoppages-withdrawn-20261207",
         "date": "2026-12-07",
@@ -183,22 +199,6 @@
         "summary": "CASA has announced temporary restrictions near Bondi Park for aircraft and drones from 3 pm to 10:30 pm Sydney time on Sunday 6 December. The rules apply to small drones as well. CASA also expects restrictions on Monday 14 December, but has not announced the hours. Drone flyers should check a CASA-verified safety app; pilots should check current notices before flying.",
         "sourceLabel": "CASA · Bondi Beach airspace notice",
         "sourceUrl": "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/airspace-restrictions-bondi-beach-6-and-14-december"
-      },
-      {
-        "id": "sydney-t2-plaza-premium-20261203",
-        "date": "2026-12-03",
-        "headline": "SYDNEY AIRPORT • Independent lounge opens in domestic Terminal 2",
-        "summary": "Plaza Premium’s pay-per-use lounge opened on 1 December. The operator lists daily hours of 5:30 am to 8 pm and puts the lounge opposite Gate 49 at Pier B, after security in T2. No airline status or premium ticket is required, but this is a T2 domestic departures lounge, not a lounge in T1 or T3.",
-        "sourceLabel": "Plaza Premium · Sydney T2 lounge details",
-        "sourceUrl": "https://www.plazapremiumlounge.com/en-uk/find/Asia/Australia/Sydney/Sydney-Airport/Plaza-Premium-Lounge-Dom-Dep-T2"
-      },
-      {
-        "id": "airservices-sunshine-coast-taxiway-works-dec2026",
-        "date": "2026-12-01",
-        "headline": "SUNSHINE COAST • Overnight taxiway works from 6 December",
-        "summary": "Airservices published a notice on 1 December for four overnight shifts at Sunshine Coast Airport. Work is scheduled from 9 pm to 5 am Queensland time (1100–1900 UTC), starting Sunday 6 December and finishing Thursday morning. Some taxiways will close during the work, but runway 13/31 is scheduled to remain available.",
-        "sourceLabel": "Airservices Australia · H57/26 (PDF)",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h57.pdf"
       }
     ]
   }
