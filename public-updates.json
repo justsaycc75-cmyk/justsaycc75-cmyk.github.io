@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-07T16:05:48.514Z",
+    "checkedAt": "2026-12-07T20:58:58Z",
     "entries": [
+      {
+        "id": "radio-free-whatever-6941-20261207",
+        "date": "2026-12-07",
+        "headline": "PIRATE LOG • Radio Free Whatever marks Pearl Harbor anniversary on 6941 kHz USB",
+        "summary": "An Ontario listener logged Radio Free Whatever from 1244 UTC on 7 December (11:44 pm Sydney), with a station identification at 1247 UTC. The programme mixed wartime music with archived Pearl Harbor news reports. A Florida listener also identified the station; both reported it ending at 1353 UTC (12:53 am Sydney on 8 December). These are past North American reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174067.0.html"
+      },
       {
         "id": "nasb-hfcc-dallas-202701",
         "date": "2026-12-07",
@@ -60,14 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174009.0.html"
       },
       {
-        "id": "unidentified-6925-usb-20261206",
-        "date": "2026-12-06",
-        "headline": "UNIDENTIFIED • Cryptocurrency discussion heard on 6925 kHz USB",
-        "summary": "An Ontario listener reported speech about cryptocurrencies from 1249 UTC on 6 December (11:49 pm Sydney). A Maryland listener independently heard discussion of bitcoin at 1252 UTC. Both logs place the end around 1310 UTC (12:10 am Sydney on 7 December). No station identification was established. These are past North American reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173990.0.html"
-      },
-      {
         "id": "porto-alegre-unidentified-9730-2026-12-06",
         "date": "2026-12-06",
         "headline": "UNIDENTIFIED • Brazil listener shares 9730 kHz recording",
@@ -84,20 +84,20 @@
         "sourceUrl": "https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/"
       },
       {
-        "id": "happy-hanukkah-6930-20261206",
-        "date": "2026-12-06",
-        "headline": "PIRATE LOG • Happy Hanukkah Radio heard on 6930 kHz USB",
-        "summary": "An Ontario listener logged music from 0143 UTC on 6 December (12:43 pm Sydney) and a Happy Hanukkah identification at 0149 UTC. The report describes music, comedy and a closing bell signal, with the broadcast ending at 0205 UTC. This is a past Canadian reception report, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated first-hand listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,173943.0.html"
-      },
-      {
         "id": "free-north-korea-radio-7610-20261202",
         "date": "2026-12-02",
         "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command video release posted on 24 November shows 10th Mountain Division soldiers learning to connect improvised cables to HF radios during jungle training at Aeronaval Base Cristóbal Colón in Panama. Panamanian instructors led the course. The public release gives no operating frequencies or modes. This is a report about completed training, not a listening log or an announcement of a transmission.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
