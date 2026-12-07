@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-06T19:03:09.059Z",
+    "checkedAt": "2026-12-07T01:04:44.001Z",
     "entries": [
+      {
+        "id": "virgin-australia-dec7-stoppages-withdrawn-20261207",
+        "date": "2026-12-07",
+        "headline": "VIRGIN AUSTRALIA • Planned 7 December cabin crew stoppages withdrawn",
+        "summary": "A Virgin Australia spokesperson confirmed to The West Australian that the Flight Attendants’ Association of Australia withdrew its planned industrial action. The two one-hour cabin crew stoppages planned for Monday 7 December were called off. This updates the earlier notice below. Travellers should still check their own flight status for any unrelated delays or changes.",
+        "sourceLabel": "Virgin Australia spokesperson · via The West Australian",
+        "sourceUrl": "https://thewest.com.au/news/wa/virgin-australia-passengers-spared-major-travel-disruption-as-cabin-crew-strike-called-off-after-late-deal-c-23261144"
+      },
       {
         "id": "aircalin-december-a330-2026-12-06",
         "date": "2026-12-06",
@@ -115,7 +123,7 @@
       {
         "id": "virgin-australia-dec7-rebooking-20261205",
         "date": "2026-12-05",
-        "headline": "VIRGIN AUSTRALIA • Free flight changes for eligible 7 December bookings",
+        "headline": "EARLIER NOTICE • Virgin Australia’s 5 December rebooking policy",
         "summary": "Ahead of planned cabin crew stoppages, Virgin says eligible Australian tickets issued by 5 December for its own domestic or short-haul international flights departing 7 December can be moved to the same route on 6–10 December without a change fee or extra fare or tax. Rebook at least 60 minutes before the original departure. Other airlines’ flights are excluded. The policy does not confirm any cancellation.",
         "sourceLabel": "Virgin Australia · 5 December commercial policy (PDF)",
         "sourceUrl": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-7-December-26-Published-5-Dec.pdf"
@@ -191,14 +199,6 @@
         "summary": "Airservices published a notice on 1 December for four overnight shifts at Sunshine Coast Airport. Work is scheduled from 9 pm to 5 am Queensland time (1100–1900 UTC), starting Sunday 6 December and finishing Thursday morning. Some taxiways will close during the work, but runway 13/31 is scheduled to remain available.",
         "sourceLabel": "Airservices Australia · H57/26 (PDF)",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h57.pdf"
-      },
-      {
-        "id": "atsb-wedderburn-bankstown-repcon-20261201",
-        "date": "2026-12-01",
-        "headline": "ATSB publishes pilot concern about Bankstown routes near Wedderburn",
-        "summary": "The ATSB published a de-identified safety report on 1 December about traffic near Wedderburn Aerodrome after changes to Bankstown arrival and departure routes. The pilot raised the concern on 27 September. Airservices said the airspace directly above Wedderburn did not change, while CASA said it had submitted a change to improve pilot awareness. This is a reported concern and agency responses, not an accident finding.",
-        "sourceLabel": "ATSB · safety report and agency responses",
-        "sourceUrl": "https://www.atsb.gov.au/repcon-reports/ra2026-00155"
       }
     ]
   }
