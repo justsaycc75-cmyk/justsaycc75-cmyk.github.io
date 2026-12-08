@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-08T19:05:32.761Z",
+    "checkedAt": "2026-12-08T20:57:22Z",
     "entries": [
+      {
+        "id": "liquid-6925-am-20261208",
+        "date": "2026-12-08",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
+        "summary": "A listener in Massillon, Ohio, heard the Liquid Radio identification three times at 0108 UTC on 8 December (12:08 pm Sydney), followed by music. Another Ohio listener logged George Benson at 0120 UTC, while a listener using a Wisconsin receiver heard technopop at 0146 UTC. These are past US reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174116.0.html"
+      },
+      {
+        "id": "radio-free-whatever-6935-20261208",
+        "date": "2026-12-08",
+        "headline": "PIRATE LOG • Radio Free Whatever repeats Pearl Harbor programme on 6935 kHz USB",
+        "summary": "An Ontario listener identified Radio Free Whatever at 0100 UTC on 8 December (noon Sydney). The programme returned to wartime music and archived Pearl Harbor news, with another identification before sign-off at 0214 UTC and the signal ending at 0216 UTC. An Ohio listener also heard music at 0113 UTC. These are past North American logs, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174115.0.html"
+      },
       {
         "id": "bandaid-radio-6950-20261208",
         "date": "2026-12-08",
@@ -20,36 +36,20 @@
         "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
       },
       {
+        "id": "copycat-radio-6950-20261207",
+        "date": "2026-12-07",
+        "headline": "PIRATE LOG • Copycat Radio plays blues and rock on 6950 kHz USB",
+        "summary": "Tony Pavick in Hope, British Columbia, logged blues from 2330 UTC on 7 December (10:30 am Sydney on 8 December), with Copycat Radio identifications at 2340 and 2343 UTC. Other listeners reported classic rock, including reception through a northern Utah receiver. Pavick later shared an aircheck. These are past overseas reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated logs and listener recording",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174112.0.html"
+      },
+      {
         "id": "ret-world-service-wrmi-dec2026",
         "date": "2026-12-07",
         "headline": "ON AIR • RET World Service schedules December radio documentaries on WRMI",
         "summary": "Producer Jim Salmon says WRMI in Florida will air the new series on 9395 kHz on Tuesdays throughout December at 01:00 UTC (noon Sydney), starting 8 December Sydney time. The series covers topics including the BBC Shipping Forecast and offshore radio. Listeners can also use the RET World Service website. These are scheduled transmissions, not confirmed reception in Australia.",
         "sourceLabel": "The SWLing Post · announcement from producer Jim Salmon",
         "sourceUrl": "https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/"
-      },
-      {
-        "id": "radio-free-whatever-6941-20261207",
-        "date": "2026-12-07",
-        "headline": "PIRATE LOG • Radio Free Whatever marks Pearl Harbor anniversary on 6941 kHz USB",
-        "summary": "An Ontario listener logged Radio Free Whatever from 1244 UTC on 7 December (11:44 pm Sydney), with a station identification at 1247 UTC. The programme mixed wartime music with archived Pearl Harbor news reports. A Florida listener also identified the station; both reported it ending at 1353 UTC (12:53 am Sydney on 8 December). These are past North American reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174067.0.html"
-      },
-      {
-        "id": "nasb-hfcc-dallas-202701",
-        "date": "2026-12-07",
-        "headline": "SHORTWAVE BROADCASTING • Dallas meetings pair listeners with frequency planners",
-        "summary": "The National Association of Shortwave Broadcasters will meet in Dallas on 21–22 January 2027, alongside the 18–22 January conference where broadcasters coordinate international shortwave frequencies. The listener programme includes a talk on decoding text and images sent over shortwave and a factory visit to see a solid-state shortwave transmitter under construction. This is a conference announcement, not a broadcast schedule change.",
-        "sourceLabel": "The SWLing Post · announcement from WRMI’s Jeff White",
-        "sourceUrl": "https://swling.com/blog/2026/12/january-2027-nasb-annual-meeting-to-share-the-stage-with-the-hfcc-conference-in-dallas/"
-      },
-      {
-        "id": "liquid-6925-am-20261207",
-        "date": "2026-12-07",
-        "headline": "PIRATE LOG • Liquid Radio returns with rock on 6925 kHz AM",
-        "summary": "A listener near Roswell, New Mexico, heard electronic music at 0108 UTC on 7 December (12:08 pm Sydney), followed by a Liquid Radio identification at 0111 UTC and tracks by AC/DC and Rush. A separate listener using a Wisconsin receiver reported the signal ending at 0312 UTC. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174054.0.html"
       },
       {
         "id": "bob-dylan-radio-6950-20261207",
@@ -66,14 +66,6 @@
         "summary": "A Maryland listener logged the sign-on at 21:49 UTC on 6 December (8:49 am Sydney on 7 December). Listeners in Ontario and Ohio heard spoken number groups, a tune associated with the Lincolnshire Poacher and brief Morse. This was logged as a North American pirate broadcast, not as a confirmed clandestine service or a Sydney reception.",
         "sourceLabel": "HF Underground · first-hand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174050.0.html"
-      },
-      {
-        "id": "hour-of-propagation-6930-20261206",
-        "date": "2026-12-06",
-        "headline": "PIRATE LOG • The Hour of Propagation heard on 6930 kHz USB",
-        "summary": "An Ontario listener logged a mock radio sermon from 1807 UTC on 6 December (5:07 am Sydney on 7 December). Listeners in the US also heard the show, including jokes about solar flares and shortwave reception. The presenter named the programme at sign-off, shortly before the signal ended around 1911 UTC. This is a past North American reception report, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174039.0.html"
       },
       {
         "id": "curiousmarc-wwv-wwvb-tour-2026-12-06",
@@ -98,6 +90,14 @@
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command release posted on 24 November shows 10th Mountain Division soldiers connecting improvised cables to HF radios during jungle training in Panama. Its caption dates the training to 11 November at Aeronaval Base Cristóbal Colón, led by Panamanian instructors. No operating frequencies or modes are given. This is completed training, not a listening log or a transmission announcement.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
