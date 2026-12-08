@@ -102,8 +102,24 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T09:56:49.421Z",
+    "checkedAt": "2026-12-08T13:01:05.012Z",
     "entries": [
+      {
+        "id": "qantaslink-a220-pilot-dispute-20261207",
+        "date": "2026-12-08",
+        "headline": "QANTASLINK • Union details pilot work bans from Friday",
+        "summary": "The Transport Workers’ Union says National Jet Systems pilots plan to start work bans on Friday 11 December. The bans cover working on days off or while on leave, and taking duties outside rostered hours. National Jet Systems operates QantasLink’s A220s. The union notice does not name any cancelled flights.",
+        "sourceLabel": "Transport Workers’ Union · 8 December notice",
+        "sourceUrl": "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/"
+      },
+      {
+        "id": "qantas-sydney-international-lounge-20261208",
+        "date": "2026-12-08",
+        "headline": "SYDNEY AIRPORT • Qantas unveils expanded international lounge",
+        "summary": "Qantas says the revamped lounge will welcome eligible travellers before Christmas, earlier than first planned. The airline says it can seat about 600 people and includes an outdoor terrace with more than 50 seats and a view of the Sydney skyline.",
+        "sourceLabel": "Qantas Newsroom · lounge announcement",
+        "sourceUrl": "https://news.qantas.com/media-releases/2026/qantas-unveils-reimagined-new-sydney-international-lounge-built-for-the-future-of-long-haul-flying"
+      },
       {
         "id": "qatar-retro-777-sydney-doha-va4-20261208",
         "date": "2026-12-08",
@@ -145,14 +161,6 @@
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h172.pdf"
       },
       {
-        "id": "qantaslink-a220-pilot-dispute-20261207",
-        "date": "2026-12-07",
-        "headline": "QANTASLINK • A220 pilot dispute could affect domestic flights",
-        "summary": "QantasLink told ABC News that pilot unions had indicated they would take industrial action in a pay dispute involving National Jet Systems, which operates its A220s. The ABC’s updated 7 December report says action is expected from Friday 11 December. It did not confirm cancellations or list affected flights. Qantas says it has spare aircraft and other pilots available to limit disruption.",
-        "sourceLabel": "ABC News · QantasLink response",
-        "sourceUrl": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886"
-      },
-      {
         "id": "wsi-digital-tower-abc-20261207",
         "date": "2026-12-07",
         "headline": "WESTERN SYDNEY AIRPORT • Digital tower faults reported",
@@ -191,14 +199,6 @@
         "summary": "Ahead of planned cabin crew stoppages, Virgin says eligible Australian tickets issued by 5 December for its own domestic or short-haul international flights departing 7 December can be moved to the same route on 6–10 December without a change fee or extra fare or tax. Rebook at least 60 minutes before the original departure. Other airlines’ flights are excluded. The policy does not confirm any cancellation.",
         "sourceLabel": "Virgin Australia · 5 December commercial policy (PDF)",
         "sourceUrl": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-7-December-26-Published-5-Dec.pdf"
-      },
-      {
-        "id": "jetstar-singapore-routes-2027",
-        "date": "2026-12-04",
-        "headline": "JETSTAR • Airline plans to end remaining Singapore flights in 2027",
-        "summary": "Jetstar Airways told AsiaOne it plans to end Singapore–Denpasar flights from 1 June 2027 and Melbourne–Singapore flights from 1 August 2027. Qantas will continue flying between Melbourne and Singapore. These are announced 2027 route changes, not current cancellations.",
-        "sourceLabel": "AsiaOne · Jetstar’s statement",
-        "sourceUrl": "https://www.asiaone.com/singapore/jetstar-cease-singapore-flights"
       }
     ]
   }
