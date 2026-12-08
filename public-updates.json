@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T13:01:05.012Z",
+    "checkedAt": "2026-12-08T15:59:44.674Z",
     "entries": [
+      {
+        "id": "qatar-canberra-doha-daily-resumption-20261208",
+        "date": "2026-12-08",
+        "headline": "CANBERRA AIRPORT • Daily Qatar Airways flights to Doha due back Wednesday",
+        "summary": "Qatar Airways is scheduled to resume daily Canberra–Doha services on 9 December. The Boeing 777 stops in Melbourne, but Canberra Airport says passengers stay on the same aircraft. Canberra also has direct flights to Bali and Nadi. The published schedule does not confirm that the first Qatar flight has operated.",
+        "sourceLabel": "ACT Government · 8 December route update",
+        "sourceUrl": "https://www.act.gov.au/our-canberra/latest-news/2026/december/everywhere-you-can-fly-to-from-canberra"
+      },
       {
         "id": "qantaslink-a220-pilot-dispute-20261207",
         "date": "2026-12-08",
@@ -191,14 +199,6 @@
         "summary": "Melbourne Airport says the new Echo and Lima taxiways complete a ten-year project and make room for five more widebody gates. The airport plans to suspend all flights from 10 pm Wednesday 9 June to 6 am Thursday 10 June 2027, Melbourne time, while it renames 24 taxiways. That closure is in June, not part of the December works.",
         "sourceLabel": "Melbourne Airport · official announcement",
         "sourceUrl": "https://melbourneairport.com.au/corporate/new-taxiways-paving-the-way-for-melbourne-airport-expansion"
-      },
-      {
-        "id": "virgin-australia-dec7-rebooking-20261205",
-        "date": "2026-12-05",
-        "headline": "EARLIER NOTICE • Virgin Australia’s 5 December rebooking policy",
-        "summary": "Ahead of planned cabin crew stoppages, Virgin says eligible Australian tickets issued by 5 December for its own domestic or short-haul international flights departing 7 December can be moved to the same route on 6–10 December without a change fee or extra fare or tax. Rebook at least 60 minutes before the original departure. Other airlines’ flights are excluded. The policy does not confirm any cancellation.",
-        "sourceLabel": "Virgin Australia · 5 December commercial policy (PDF)",
-        "sourceUrl": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-7-December-26-Published-5-Dec.pdf"
       }
     ]
   }
