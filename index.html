@@ -232,6 +232,10 @@
 #shortwave-updates .intel-visual-caption a:focus-visible {color:#dbff85}
 [data-sports-feature] [hidden]{display:none!important}
 </style><style id="homepage-sports-desk-styles">
+#homepage-sports-desk [data-desk-story][hidden]{display:none!important}
+#homepage-sports-desk .desk-latest-story{margin-top:1.1rem;padding-top:.85rem;border-top:1px solid var(--desk-rule);overflow-wrap:anywhere}
+#homepage-sports-desk .desk-latest-story h3{margin:.3rem 0;font-size:clamp(1.05rem,2vw,1.25rem)}
+#homepage-sports-desk .desk-latest-story p{margin:.35rem 0 .55rem}
 #homepage-sports-desk{scroll-margin-top:92px}
 #homepage-sports-desk .golf-table tbody td{text-align:center;font-variant-numeric:tabular-nums}
 #homepage-sports-desk #golf-tournament .golf-bmw-table thead th:nth-child(1){width:14%}
@@ -416,6 +420,7 @@
   <p class="golf-note">Also 10–13 December: <a href="https://www.europeantour.com/dpworld-tour/afrasia-bank-mauritius-open-2027/" target="_blank" rel="noopener noreferrer">AfrAsia Bank Mauritius Open coverage ↗</a></p>
 </div></div>
 <div data-feature-next hidden class="golf-panel-head"><div><p class="golf-kicker">DP WORLD TOUR</p><h2>AfrAsia Bank Mauritius Open</h2><p class="golf-details">10–13 December 2026 · Mont Choisy Le Golf</p><div class="golf-actions"><a class="golf-primary-link" href="https://www.europeantour.com/dpworld-tour/afrasia-bank-mauritius-open-2027/" target="_blank" rel="noopener noreferrer">Official Mauritius Open coverage ↗</a></div></div></div>
+<article class="desk-latest-story" data-desk-story="golf" hidden aria-labelledby="golf-desk-story-title"><p class="desk-date">Latest story · <time></time></p><h3 id="golf-desk-story-title"></h3><p data-desk-story-summary></p><div class="golf-actions"><a target="_blank" rel="noopener noreferrer"></a></div></article>
 <details class="golf-previous" data-feature-archived hidden><summary>Previous event: Victorian PGA Championship</summary><div class="golf-previous-body"><a href="https://golf.com.au/victorian-pga-championship/" target="_blank" rel="noopener noreferrer">Official Victorian PGA Championship information ↗</a></div></details>
 <details class="golf-previous" id="golf-australian-open-archive"><summary>Previous event: Capital.com Australian Open · Joaquín Niemann won the playoff</summary><div class="golf-previous-body">
 <div class="golf-panel-footer" aria-labelledby="golf-board-title">
@@ -484,6 +489,7 @@
 <div data-supercars-board hidden><h3 data-supercars-board-title>Top 10 positions</h3><div class="golf-tables"><table class="golf-table supercars-position-table"><caption class="golf-sr-only">Supercars positions — first 10 drivers</caption><colgroup><col><col><col><col></colgroup><thead><tr><th scope="col">Pos</th><th scope="col">Driver</th><th scope="col" data-supercars-column>Gap</th><th scope="col">Laps</th></tr></thead><tbody data-supercars-rows></tbody></table><table class="golf-table supercars-position-table"><caption class="golf-sr-only">Supercars positions — next 10 drivers</caption><colgroup><col><col><col><col></colgroup><thead><tr><th scope="col">Pos</th><th scope="col">Driver</th><th scope="col" data-supercars-column>Gap</th><th scope="col">Laps</th></tr></thead><tbody data-supercars-rows></tbody></table></div></div>
 <div class="golf-panel-footer"><p class="golf-status" data-supercars-status role="status">No Sydney session positions yet.</p><p class="golf-note" data-supercars-note>The top 10 will appear here once verified session positions are available, with the time they were updated.</p><div class="golf-actions"><button type="button" data-supercars-refresh>Refresh panel</button><a data-supercars-source href="https://www.supercars.com/events/2027-sydney" target="_blank" rel="noopener noreferrer">Official event information</a><a href="https://www.supercars.com/events/2027-sydney/schedule" target="_blank" rel="noopener noreferrer">Official Sydney timetable</a></div><noscript><p class="golf-note">Enable JavaScript to view the latest published positions here, or open the event information above.</p></noscript></div></div>
 <div data-feature-next hidden class="golf-panel-head"><div><p class="golf-kicker">NEXT ON THE SUPERCARS CALENDAR</p><h2>Tyrepower Tasmania Super 440</h2><p class="golf-details">12–14 March 2027 · Symmons Plains Raceway</p><div class="golf-actions"><a href="https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events" target="_blank" rel="noopener noreferrer">Official championship calendar ↗</a></div></div></div>
+<article class="desk-latest-story" data-desk-story="supercars" hidden aria-labelledby="supercars-desk-story-title"><p class="desk-date">Latest story · <time></time></p><h3 id="supercars-desk-story-title"></h3><p data-desk-story-summary></p><div class="golf-actions"><a target="_blank" rel="noopener noreferrer"></a></div></article>
 <details class="golf-previous" data-feature-archived hidden><summary>Previous event: Dunlop Sydney Super 440</summary><div class="golf-previous-body"><a href="https://www.supercars.com/events/2027-sydney" target="_blank" rel="noopener noreferrer">Official event results and coverage ↗</a></div></details>
 <details class="golf-previous" id="supercars-adelaide-archive"><summary>Previous event: Adelaide Grand Final · Broc Feeney won Race 37</summary><div class="golf-previous-body"><table class="golf-table"><caption class="golf-sr-only">Adelaide Grand Final, Race 37: final top ten</caption><thead><tr><th scope="col">Pos</th><th scope="col">Driver</th><th scope="col">Car</th><th scope="col">Laps</th></tr></thead><tbody><tr><td>1</td><th scope="row">Broc Feeney</th><td>88</td><td>78</td></tr>
 <tr><td>2</td><th scope="row">Kai Allen</th><td>26</td><td>78</td></tr>
@@ -996,7 +1002,53 @@
  cards.forEach(card=>observer.observe(card,{subtree:true,childList:true,attributes:true,attributeFilter:['data-sport-state','data-sport-start','hidden']}));
  schedule();
 })();
-</script><img src="https://www.stats4u.net/c/7154822844-980.png" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"><script src="supercars-leaderboard.js?v=20261204-final-window" defer></script><script src="nrl-news.js?v=20261204" defer></script><script src="nfl-story.js?v=20261118-sharp" defer></script><script src="epl-story.js?v=20261126-credit" defer></script><script>
+</script><img src="https://www.stats4u.net/c/7154822844-980.png" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"><script src="supercars-leaderboard.js?v=20261204-final-window" defer></script><script>
+(() => {
+  'use strict';
+  const stories = new Map([...document.querySelectorAll('#homepage-sports-desk [data-desk-story]')]
+    .map(block => [block.dataset.deskStory, block]));
+  if (!stories.size) return;
+  const allowed = {
+    golf: /^(?:[\w-]+\.)?(?:golf\.com\.au|pga\.org\.au|europeantour\.com|pgatour\.com|lpga\.com)$/,
+    supercars: /^(?:[\w-]+\.)?(?:supercars\.com|nascar\.com|speedcafe\.com|motorsport\.com)$/
+  };
+  const dateLabel = new Intl.DateTimeFormat('en-AU', { dateStyle:'long', timeZone:'Australia/Sydney' });
+  let pending = false;
+  async function refresh() {
+    if (pending || document.hidden) return;
+    pending = true;
+    try {
+      const response = await fetch('sports-desk-news.json', { cache:'no-store' });
+      if (!response.ok) return;
+      const feed = await response.json();
+      if (feed?.version !== 1) return;
+      for (const [key, block] of stories) {
+        const item = feed[key];
+        if (!item || !['headline','summary','source','sourceUrl','publishedDate','updatedAt'].every(k => typeof item[k] === 'string' && item[k].trim())) continue;
+        let url;
+        try { url = new URL(item.sourceUrl); } catch { continue; }
+        if (url.protocol !== 'https:' || url.username || url.password || !allowed[key]?.test(url.hostname)) continue;
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(item.publishedDate)) continue;
+        const day = new Date(item.publishedDate + 'T00:00:00Z'), updated = Date.parse(item.updatedAt);
+        if (!Number.isFinite(+day) || day.toISOString().slice(0,10) !== item.publishedDate || !Number.isFinite(updated) || updated <= (Number(block.dataset.storyVersion) || 0)) continue;
+        block.querySelector('h3').textContent = item.headline;
+        block.querySelector('[data-desk-story-summary]').textContent = item.summary;
+        const time = block.querySelector('time'), link = block.querySelector('a');
+        time.dateTime = item.publishedDate;
+        time.textContent = dateLabel.format(day);
+        link.href = url.href;
+        link.textContent = 'Read the report at ' + item.source + ' ↗';
+        block.dataset.storyVersion = String(updated);
+        block.hidden = false;
+      }
+    } catch { /* Keep the last verified on-screen story. */ }
+    finally { pending = false; }
+  }
+  refresh();
+  setInterval(refresh, 300000);
+  document.addEventListener('visibilitychange', refresh);
+})();
+</script><script src="nrl-news.js?v=20261204" defer></script><script src="nfl-story.js?v=20261118-sharp" defer></script><script src="epl-story.js?v=20261126-credit" defer></script><script>
 (() => {
 'use strict';
 const desk = document.getElementById('homepage-sports-desk');
