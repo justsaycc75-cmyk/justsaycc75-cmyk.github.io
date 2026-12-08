@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-07T21:57:50.027Z",
+    "checkedAt": "2026-12-08T07:00:15.600Z",
     "entries": [
       {
         "id": "ret-world-service-wrmi-dec2026",
@@ -26,14 +26,6 @@
         "summary": "The National Association of Shortwave Broadcasters will meet in Dallas on 21–22 January 2027, alongside the 18–22 January conference where broadcasters coordinate international shortwave frequencies. The listener programme includes a talk on decoding text and images sent over shortwave and a factory visit to see a solid-state shortwave transmitter under construction. This is a conference announcement, not a broadcast schedule change.",
         "sourceLabel": "The SWLing Post · announcement from WRMI’s Jeff White",
         "sourceUrl": "https://swling.com/blog/2026/12/january-2027-nasb-annual-meeting-to-share-the-stage-with-the-hfcc-conference-in-dallas/"
-      },
-      {
-        "id": "unidentified-6955-wwii-20261207",
-        "date": "2026-12-07",
-        "headline": "UNIDENTIFIED • Wartime recordings and big-band music heard on 6955 kHz USB",
-        "summary": "A New Mexico listener logged big-band music and historic speeches from 0139 UTC on 7 December (12:39 pm Sydney), including Roosevelt’s Pearl Harbor address. Ohio and Ontario listeners also reported the programme; the Ontario log records it ending at 0244 UTC. A clear station identification was not established. These are past overseas reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174056.0.html"
       },
       {
         "id": "liquid-6925-am-20261207",
@@ -84,6 +76,14 @@
         "sourceUrl": "https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/"
       },
       {
+        "id": "hamsci-geminids-listening-20261203",
+        "date": "2026-12-03",
+        "headline": "LISTENING EVENT • Try meteor scatter during the Geminids",
+        "summary": "HamSCI welcomes receive-only listeners from 11 am Sunday 13 December to 10:59 am Wednesday 16 December Sydney time (13 December 00:00 to 15 December 23:59 UTC). A meteor trail can briefly reflect a distant radio signal. The event uses MSK144 digital signals around 28.145 and 50.260 MHz. Those are frequencies to try, not a guarantee of reception in Sydney.",
+        "sourceLabel": "ARRL 3 December bulletin · links to HamSCI’s event guide",
+        "sourceUrl": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
+      },
+      {
         "id": "free-north-korea-radio-7610-20261202",
         "date": "2026-12-02",
         "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T01:00:31.428Z",
+    "checkedAt": "2026-12-08T07:00:15.600Z",
     "entries": [
       {
         "id": "atsb-masig-r44-final-20261208",
@@ -111,6 +111,14 @@
         "summary": "The ATSB’s final report on the 31 March accident at Yorke Island (Masig) says the helicopter struck the ground during an emergency landing shortly after take-off. Investigators could not determine why the engine lost power. They also found that the emergency beacon’s mounting prevented it from activating automatically, and urged operators to check their installations.",
         "sourceLabel": "ATSB · final investigation summary",
         "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-collision-terrain-after-power-loss-take"
+      },
+      {
+        "id": "airservices-wsi-digital-tower-response-20261207",
+        "date": "2026-12-07",
+        "headline": "WESTERN SYDNEY AIRPORT • Airservices explains how the digital tower operates",
+        "summary": "Airservices says controllers at Eastern Creek use 25 cameras to monitor Western Sydney International, with extra spacing between arrivals during the start-up phase. For the separate firefighting camera system, an officer continues to watch the airfield directly while Airservices and CASA finalise the camera arrangements. This is Airservices’ account; it does not announce an end to the start-up limits.",
+        "sourceLabel": "Airservices Australia · digital aerodrome statement",
+        "sourceUrl": "https://www.airservicesaustralia.com/facts-on-the-digital-aerodrome-service-at-western-sydney-international-airport/"
       },
       {
         "id": "qantas-palau-second-weekly-launch-20261207",
@@ -183,14 +191,6 @@
         "summary": "Jetstar Airways told AsiaOne it plans to end Singapore–Denpasar flights from 1 June 2027 and Melbourne–Singapore flights from 1 August 2027. Qantas will continue flying between Melbourne and Singapore. These are announced 2027 route changes, not current cancellations.",
         "sourceLabel": "AsiaOne · Jetstar’s statement",
         "sourceUrl": "https://www.asiaone.com/singapore/jetstar-cease-singapore-flights"
-      },
-      {
-        "id": "united-sydney-san-francisco-one-stop-20261204",
-        "date": "2026-12-04",
-        "headline": "SYDNEY AIRPORT • United simplifies San Francisco connections",
-        "summary": "United says eligible passengers connecting from its daily Sydney–San Francisco flight UA870 no longer need to collect and recheck their bags or go through a second TSA screening in San Francisco. US Customs and Border Protection checks still apply on arrival. This applies to eligible connections from UA870, not to all Sydney–US flights.",
-        "sourceLabel": "United Airlines • One Stop Security announcement",
-        "sourceUrl": "https://united.mediaroom.com/2026-12-03-United-Becomes-First-U-S-Airline-to-Launch-TSAs-One-Stop-Security-on-Transpacific-Flights"
       },
       {
         "id": "airservices-newcastle-williamtown-atc-dec2026",
