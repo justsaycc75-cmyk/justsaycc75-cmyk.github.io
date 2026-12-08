@@ -244,25 +244,33 @@
 #homepage-sports-desk .desk-header h2{color:var(--desk-title);font-size:clamp(1.65rem,3.3vw,2.45rem);line-height:1.12;margin:0}
 #homepage-sports-desk .desk-jumps{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 #homepage-sports-desk .desk-jumps a{display:inline-flex;min-height:38px;align-items:center;padding:0 12px;border:1px solid #466078;border-radius:8px;color:#edf6ff;background:#182635;text-decoration:none;font-size:.85rem;font-weight:700}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news){--sport-accent:#c7f47f;box-sizing:border-box;min-width:0;margin:0;padding:clamp(15px,2.3vw,28px);border:1px solid var(--desk-rule);border-top:3px solid var(--sport-accent);border-radius:14px;background:var(--desk-bg);color:var(--desk-text);scroll-margin-top:105px;box-shadow:0 9px 22px #0002}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature){--sport-accent:#c7f47f;box-sizing:border-box;min-width:0;margin:0;padding:clamp(15px,2.3vw,28px);border:1px solid var(--desk-rule);border-top:3px solid var(--sport-accent);border-radius:14px;background:var(--desk-bg);color:var(--desk-text);scroll-margin-top:105px;box-shadow:0 9px 22px #0002}
 #homepage-sports-desk #live-supercars-next{--sport-accent:#ffbd75}
 #homepage-sports-desk #nrl-daily-news{--sport-accent:#a9d8ff}
+#homepage-sports-desk #nfl-news-feature{--sport-accent:#ffb8a4}
+#homepage-sports-desk #epl-news-feature{--sport-accent:#ddd0ff}
+#homepage-sports-desk .desk-story-summary{margin:0 0 14px;line-height:1.55}
+#homepage-sports-desk .desk-story-status{margin-top:10px}
+#homepage-sports-desk .desk-league-news .desk-photo img{object-fit:contain;background:#0b1119}
+#homepage-sports-desk .desk-photo img[hidden],#homepage-sports-desk [data-desk-fallback-credit][hidden],#homepage-sports-desk [data-desk-story-credit][hidden]{display:none}
+#homepage-sports-desk .desk-league-news .golf-actions a:first-child{border-color:var(--sport-accent);background:var(--sport-accent);color:#111b24}
+
 #homepage-sports-desk .desk-sport-label{display:flex;align-items:center;gap:9px;color:var(--sport-accent);font-size:.82rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--desk-rule)}
 #homepage-sports-desk .desk-sport-label::before{content:"";display:block;width:8px;height:8px;border-radius:2px;background:currentColor}
 #homepage-sports-desk .desk-head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start;margin:0}
 #homepage-sports-desk .desk-head>*{min-width:0}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) :is(.desk-head h2,[data-feature-next] h2){color:var(--desk-title);font-size:clamp(1.42rem,2.65vw,2.15rem);line-height:1.17;margin:0 0 9px;overflow-wrap:anywhere}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) .golf-kicker{font-size:.73rem;letter-spacing:.08em;color:var(--sport-accent);margin:0 0 7px}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) :is(.desk-head h2,[data-feature-next] h2){color:var(--desk-title);font-size:clamp(1.42rem,2.65vw,2.15rem);line-height:1.17;margin:0 0 9px;overflow-wrap:anywhere}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .golf-kicker{font-size:.73rem;letter-spacing:.08em;color:var(--sport-accent);margin:0 0 7px}
 #homepage-sports-desk .desk-head .golf-details,#homepage-sports-desk [data-nrl-summary]{color:var(--desk-text);font-size:1rem;line-height:1.55;margin:0 0 14px}
 #homepage-sports-desk .desk-head .desk-date{color:#bacbdb;font-size:.83rem;margin:0 0 12px}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) .desk-photo{margin:0;min-width:0}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) .desk-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:10px;background:#253342}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .desk-photo{margin:0;min-width:0}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .desk-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:10px;background:#253342}
 #homepage-sports-desk #golf-tournament .desk-photo img{object-position:50% 56%}
 #homepage-sports-desk #live-supercars-next .desk-photo img{object-position:50% 64%}
 #homepage-sports-desk .desk-photo figcaption{font-size:.76rem;line-height:1.45;margin:7px 0 0;color:#b9c9d7}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) :is(.desk-photo,.desk-inline) a{display:inline;padding:0;margin:0;border:0;border-radius:0;background:none;color:#c5e1fa;font:inherit;text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) :is(.desk-photo,.desk-inline) a{display:inline;padding:0;margin:0;border:0;border-radius:0;background:none;color:#c5e1fa;font:inherit;text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
 #homepage-sports-desk .golf-actions{gap:8px}
-#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news) .golf-actions :is(a,button){display:inline-flex;justify-content:center;align-items:center;box-sizing:border-box;min-height:42px;padding:8px 12px;margin:0;border:1px solid #4a6177;border-radius:8px;background:#192a39;color:#eff5fa;text-decoration:none;text-align:center;font-size:.9rem;font-weight:700;line-height:1.28}
+#homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .golf-actions :is(a,button){display:inline-flex;justify-content:center;align-items:center;box-sizing:border-box;min-height:42px;padding:8px 12px;margin:0;border:1px solid #4a6177;border-radius:8px;background:#192a39;color:#eff5fa;text-decoration:none;text-align:center;font-size:.9rem;font-weight:700;line-height:1.28}
 #homepage-sports-desk #golf-tournament .golf-actions .golf-primary-link,#homepage-sports-desk #live-supercars-next .golf-actions [data-supercars-source],#homepage-sports-desk #nrl-daily-news .golf-actions [data-nrl-source]{border-color:var(--sport-accent);background:var(--sport-accent);color:#111b24}
 #homepage-sports-desk :is(a,button,summary):focus-visible{outline:2px solid #fff;outline-offset:3px}
 #homepage-sports-desk :is(#golf-tournament,#live-supercars-next) .golf-panel-footer{margin-top:17px;padding-top:15px;border-top:1px solid var(--desk-rule)}
@@ -380,8 +388,8 @@
 })();
 </script>
 <a class="watch-feature" href="watching.html" aria-label="Open What We’re Watching"><div class="watch-feature-copy"><div class="kicker">Screen time</div><h2>What We’re Watching</h2><p>Crime, thrillers, dark drama and the series actually worth sticking with.</p><strong>Open the watch list →</strong></div><div class="stream-montage" aria-hidden="true"><span>NETFLIX</span><span>STAN</span><span>HBO MAX</span><span>PRIME VIDEO</span><span>APPLE TV+</span><span>FOXTEL</span></div></a>
-<section id="homepage-sports-desk" aria-labelledby="homepage-sports-title"><header class="desk-header"><div><p class="desk-eyebrow">Results &amp; headlines</p><h2 id="homepage-sports-title">Sports Desk</h2></div><nav class="desk-jumps" aria-label="Jump to a sport"><a href="#golf-tournament">Golf</a><a href="#live-supercars-next">Supercars</a><a href="#nrl-daily-news">NRL</a></nav></header>
-<section id="golf-tournament" class="supercars-feature golf-feature" data-sports-feature data-golf-event="victorian-pga-2026" aria-label="Golf tournaments">
+<section id="homepage-sports-desk" aria-labelledby="homepage-sports-title"><header class="desk-header"><div><p class="desk-eyebrow">Results &amp; headlines</p><h2 id="homepage-sports-title">Sports Desk</h2></div><nav class="desk-jumps" aria-label="Jump to a sport"><a href="#golf-tournament">Golf</a><a href="#nfl-news-feature">NFL</a><a href="#epl-news-feature">EPL</a><a href="#live-supercars-next">Supercars</a><a href="#nrl-daily-news">NRL</a></nav></header>
+<section data-desk-card id="golf-tournament" class="supercars-feature golf-feature" data-sports-feature data-golf-event="victorian-pga-2026" aria-label="Golf tournaments">
 <p class="desk-sport-label">Golf</p>
 <div data-feature-current>
 <div class="golf-panel-head golf-card-head desk-head">
@@ -445,7 +453,26 @@
   </div>
 </details>
 </section>
-<section id="live-supercars-next" class="supercars-feature supercars-score-panel" data-sports-feature data-supercars-event="sydney-2027" data-sport-state="pre" data-sport-start="1803560400000" aria-label="Supercars events">
+<section data-desk-card id="nfl-news-feature" class="supercars-feature desk-league-news" data-desk-league="nfl" data-desk-next="2026-12-11T12:15:00+11:00" aria-labelledby="desk-nfl-title">
+<p class="desk-sport-label">NFL</p>
+<article class="desk-head"><div><p class="golf-kicker">Daily news · <span data-nfl-news-source>ESPN</span></p>
+<h2 id="desk-nfl-title" data-nfl-news-title>Jones backs Schottenheimer through Cowboys’ final four games</h2>
+<p class="desk-date"><time data-nfl-news-date datetime="2026-12-08">8 Dec 2026</time></p>
+<p class="desk-story-summary" data-nfl-news-summary>ESPN reports Dallas owner Jerry Jones will not replace head coach Brian Schottenheimer during the Cowboys’ final four games, despite a 36–10 loss to Seattle that left them 5–8. Schottenheimer is 12–18–1 as coach, and Jones says keeping him gives Dallas its best chance to finish the season well.</p>
+<div class="golf-actions"><a data-nfl-source-link href="https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season" target="_blank" rel="noopener noreferrer">Read the full story at ESPN →</a><a href="sport-current.html#sport-nfl">NFL scores &amp; fixtures →</a></div>
+<p class="desk-date desk-story-status" data-nfl-news-status hidden>Latest available story. Check the source for newer coverage.</p></div>
+<figure class="golf-photo desk-photo" data-desk-story-photo><img data-nfl-news-image src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/f_auto/cowboys/jjhiktxvewcf5ss0gs6x.jpg" alt="Dallas Cowboys owner Jerry Jones looks toward the field before a game" width="768" height="432" loading="eager" decoding="async"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ATT_Stadium_Interior.jpg/960px-ATT_Stadium_Interior.jpg" alt="AT&amp;T Stadium from the stands" loading="lazy" width="960" height="540" decoding="async" data-desk-fallback hidden><figcaption><span data-desk-story-credit data-nfl-news-credit>Photo: Dallas Cowboys</span><span data-desk-fallback-credit hidden>AT&T Stadium · NFL archive photo · Drew Tarvin · <a href="https://commons.wikimedia.org/wiki/File:ATT_Stadium_Interior.jpg" target="_blank" rel="noopener noreferrer">Photo source</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></span></figcaption></figure></article>
+</section><section data-desk-card id="epl-news-feature" class="supercars-feature desk-league-news" data-desk-league="epl" data-desk-next="2026-12-13T02:00:00+11:00" aria-labelledby="desk-epl-title">
+<p class="desk-sport-label">Premier League</p>
+<article class="desk-head"><div><p class="golf-kicker">Daily news · <span data-epl-news-source>Sky Sports</span></p>
+<h2 id="desk-epl-title" data-epl-news-title>Regulators clear Bezos-backed Liverpool stake</h2>
+<p class="desk-date"><time data-epl-news-date datetime="2026-12-07">7 Dec 2026</time></p>
+<p class="desk-story-summary" data-epl-news-summary>Sky Sports reports regulators have approved a consortium led by Amit Bhatia, including Jeff Bezos and Eduardo Saverin, to buy about 38 per cent of Liverpool. The £2bn deal values the club at roughly £5.3bn, while the investors hold an option to seek majority control within 12 months.</p>
+<div class="golf-actions"><a data-epl-news-link href="https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake" target="_blank" rel="noopener noreferrer">Read the full story →</a><a href="sport-current.html#sport-epl">Premier League scores &amp; fixtures →</a></div>
+<p class="desk-date desk-story-status" data-epl-news-status hidden>Latest available story. Check the source for newer coverage.</p></div>
+<figure class="golf-photo desk-photo" data-desk-story-photo><img data-epl-news-image src="https://e0.365dm.com/26/09/768x432/skysports-amit-bhatia-wife_7338658.jpg?20260902121732=" alt="Liverpool investor Amit Bhatia and his wife Vanisha Mittal Bhatia watch from the stands at Anfield" width="768" height="432" loading="eager" decoding="async"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Manchester_City_-_Burnley_31_Jan_2024.jpg/960px-Manchester_City_-_Burnley_31_Jan_2024.jpg" alt="Etihad Stadium from the stands" loading="lazy" width="960" height="540" decoding="async" data-desk-fallback hidden><figcaption><span data-desk-story-credit data-epl-news-credit>Photo: Sky Sports</span><span data-desk-fallback-credit hidden>Etihad Stadium · Premier League archive photo · Fra Casa · <a href="https://commons.wikimedia.org/wiki/File:Manchester_City_-_Burnley_31_Jan_2024.jpg" target="_blank" rel="noopener noreferrer">Photo source</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a></span></figcaption></figure></article>
+</section>
+<section data-desk-card id="live-supercars-next" class="supercars-feature supercars-score-panel" data-sports-feature data-supercars-event="sydney-2027" data-sport-state="pre" data-sport-start="1803560400000" aria-label="Supercars events">
 <p class="desk-sport-label">Supercars</p>
 <div data-feature-current>
 <div class="golf-panel-head desk-head"><div><p class="golf-kicker">REPCO SUPERCARS CHAMPIONSHIP</p><h2 id="supercars-panel-title">Dunlop Sydney Super 440</h2><p class="golf-details">26–28 February 2027<br>Sydney Motorsport Park, Eastern Creek</p><p class="golf-details desk-inline">Friday night qualifying, the first championship race Saturday night, then two races on Sunday. Exact session times are not yet published. <a href="https://premier.ticketek.com.au/shows/show.aspx?sh=SYDOR27" target="_blank" rel="noopener noreferrer">Published event programme</a></p><span class="golf-round" data-supercars-session>Next event · 2027 season opener</span></div><figure class="golf-photo desk-photo"><img src="assets/img/home-sport-sydney-supercars.webp" alt="Chaz Mostert leads a line of Supercars through a corner at Sydney Motorsport Park" width="1440" height="960" loading="eager" decoding="async"><figcaption>Sydney Motorsport Park archive · 2015 · Kytabu · resized and displayed cropped · <a href="https://commons.wikimedia.org/wiki/File:Chaz_Mostert_leads_2015_Sydney.JPG" target="_blank" rel="noopener noreferrer">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></figcaption></figure></div>
@@ -465,7 +492,7 @@
 <tr><td>9</td><th scope="row">Jayden Ojeda</th><td>31</td><td>78</td></tr>
 <tr><td>10</td><th scope="row">Matt Payne</th><td>19</td><td>78</td></tr></tbody></table><div class="golf-actions"><a href="https://www.supercars.com/results/2026/2026-adelaide/R16" target="_blank" rel="noopener noreferrer">Official Adelaide results ↗</a></div></div></details>
 </section>
-<section id="nrl-daily-news" class="supercars-feature" aria-labelledby="nrl-news-title">
+<section data-desk-card id="nrl-daily-news" data-desk-next="2027-02-28T00:00:00+11:00" class="supercars-feature" aria-labelledby="nrl-news-title">
 <p class="desk-sport-label">NRL</p>
 <article class="desk-head"><div><p class="golf-kicker">Daily news · NRL.com</p><h2 id="nrl-news-title" data-nrl-headline>Cronulla’s next generation competes for 2027 starting spots</h2><p class="desk-date"><time datetime="2026-12-04">4 December 2026</time></p><p data-nrl-summary>Cronulla’s younger players are competing for places after several senior departures. Riley Jones and Michael Gabrael are in contention at centre, while Sam Stonestreet and Leo Jaques are pushing for wing roles. NRL.com reports that Jones believes the competition can help the Sharks remain contenders in 2027.</p><div class="golf-actions"><a data-nrl-source href="https://www.nrl.com/news/2026/12/04/young-guns-driving-sharks-bid-to-rebuild-on-the-run/" target="_blank" rel="noopener noreferrer">Read the full report on NRL.com</a></div></div><figure class="golf-photo desk-photo" data-nrl-image><img data-nrl-image-src src="assets/img/home-sport-cronulla-action.webp" alt="A Wests Tigers ball carrier is tackled by Cronulla Sharks defenders at the 2021 NRL game in Rockhampton" width="1435" height="1000" loading="eager" decoding="async"><figcaption data-nrl-image-caption>Sharks v Wests Tigers · Rockhampton, 2021 archive · RegionalQueenslander · resized and displayed cropped · <a href="https://commons.wikimedia.org/wiki/File:RockyNRL26.jpg" target="_blank" rel="noopener noreferrer">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></figcaption></figure></article>
 </section>
@@ -965,7 +992,99 @@
  cards.forEach(card=>observer.observe(card,{subtree:true,childList:true,attributes:true,attributeFilter:['data-sport-state','data-sport-start','hidden']}));
  schedule();
 })();
-</script><img src="https://www.stats4u.net/c/7154822844-980.png" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"><script src="supercars-leaderboard.js?v=20261204-final-window" defer></script><script src="nrl-news.js?v=20261204" defer></script></body></html>
+</script><img src="https://www.stats4u.net/c/7154822844-980.png" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"><script src="supercars-leaderboard.js?v=20261204-final-window" defer></script><script src="nrl-news.js?v=20261204" defer></script><script src="nfl-story.js?v=20261118-sharp" defer></script><script src="epl-story.js?v=20261126-credit" defer></script><script>
+(() => {
+'use strict';
+const desk = document.getElementById('homepage-sports-desk');
+if (!desk) return;
+const ids = ['golf-tournament','nfl-news-feature','epl-news-feature','live-supercars-next','nrl-daily-news'];
+const cards = ids.map(id => document.getElementById(id)).filter(Boolean);
+const menu = desk.querySelector('.desk-jumps');
+const dayKey = new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Sydney',year:'numeric',month:'2-digit',day:'2-digit'});
+const localDay = ms => {
+ const fields = Object.fromEntries(dayKey.formatToParts(ms).map(p => [p.type,p.value]));
+ return fields.year+'-'+fields.month+'-'+fields.day;
+};
+const SydneyOffset = ms => {
+ const formatter = new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Sydney',timeZoneName:'longOffset'});
+ return formatter.formatToParts(ms).find(p => p.type === 'timeZoneName').value.slice(3);
+};
+const months = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
+function dateOf(d,m,y) {
+ const month = months.indexOf(m.toLowerCase().slice(0,3))+1;
+ if (!month || d<1 || d>31) return NaN;
+ const iso = y+'-'+String(month).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+ return Date.parse(iso+'T00:00:00'+SydneyOffset(Date.parse(iso+'T00:00:00Z')));
+}
+function eventDates(text) {
+ const m = text.match(/\b(\d{1,2})\s*(?:([A-Za-z]{3,9})\s*)?[–—-]\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})\b/);
+ if (m) return [dateOf(+m[1],m[2]||m[4],+m[5]),dateOf(+m[3],m[4],+m[5])];
+ const one = text.match(/\b(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})\b/);
+ if (one) {const t=dateOf(+one[1],one[2],+one[3]);return [t,t];}
+ return [NaN,NaN];
+}
+const hours12 = 12*3600000;
+const unknown = [4,0];
+const nextRank = (t,now) => Number.isFinite(t)&&t>=now ? [2,t] : unknown;
+function rank(card,now) {
+ const league=card.dataset.deskLeague;
+ if (league) {
+  const board=document.querySelector((league==='nfl'?'#live-sports-games':'#live-epl-game')+' > [data-sport-state]');
+  const state=board?.dataset.sportState;
+  const at=Number(board?.dataset.sportStart);
+  const stale=!!board?.querySelector('.live-game-stale');
+  if (state==='in'&&!stale&&Number.isFinite(at)) return [0,at];
+  if (state==='pre'&&!stale&&Number.isFinite(at)&&at>=now) return [2,at];
+  if (state==='post'&&!stale) return [3,0]; // The round board already enforces its verified final window.
+  return nextRank(Date.parse(card.dataset.deskNext||''),now);
+ }
+ if (card.id==='nrl-daily-news') {
+  const nrl=Date.parse(card.dataset.deskNext||'');
+  return Number.isFinite(nrl)&&localDay(nrl)===localDay(now)?[1,nrl]:nextRank(nrl,now);
+ }
+ const active=card.querySelector('[data-feature-current]:not([hidden]),[data-feature-next]:not([hidden])');
+ const finish=Date.parse(active?.dataset.featureFinalAt||'');
+ if (Number.isFinite(finish)&&now>=finish) return now-finish<hours12?[3,-finish]:unknown;
+ const [from,to]=eventDates(active?.querySelector('.golf-details')?.innerText||'');
+ if (!Number.isFinite(from)||!Number.isFinite(to)) return unknown;
+ const today=localDay(now);
+ if(today>=localDay(from)&&today<=localDay(to))return [1,from]; // Scheduled coverage, not a claim of live play.
+ return nextRank(from,now);
+}
+function arrange() {
+ if (desk.contains(document.activeElement) && document.activeElement!==document.body) return;
+ const now=Date.now();
+ const ordered=cards.map((card,i)=>({card,i,key:rank(card,now)})).sort((a,b)=>a.key[0]-b.key[0]||a.key[1]-b.key[1]||a.i-b.i);
+ function reorder(parent,items,selector) {
+  const current=Array.from(parent.querySelectorAll(selector));
+  if(items.every((e,i)=>e===current[i]))return;
+  for(const item of items) parent.appendChild(item);
+ }
+ reorder(desk,ordered.map(o=>o.card),':scope > [data-desk-card]');
+ if(menu)reorder(menu,ordered.map(o=>menu.querySelector('a[href="#'+o.card.id+'"]')).filter(Boolean),':scope > a');
+}
+let queued=false;
+const schedule=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;arrange();});};
+for(const selector of ['#live-sports-games','#live-epl-game']) {
+ const el=document.querySelector(selector);
+ if(el)new MutationObserver(schedule).observe(el,{childList:true});
+}
+for(const card of cards) {
+ for(const state of card.querySelectorAll('[data-feature-current],[data-feature-next]')) new MutationObserver(schedule).observe(state,{attributes:true,attributeFilter:['hidden','data-feature-final-at']});
+ const figure=card.querySelector('[data-desk-story-photo]');
+ if (!figure) continue;
+ const story=figure.querySelector('img:not([data-desk-fallback])'),fallback=figure.querySelector('[data-desk-fallback]');
+ const useFallback=use=>{story.hidden=use;fallback.hidden=!use;figure.querySelector('[data-desk-story-credit]').hidden=use;figure.querySelector('[data-desk-fallback-credit]').hidden=!use;};
+ story.addEventListener('load',()=>useFallback(false));
+ story.addEventListener('error',()=>useFallback(true));
+ if(story.complete&&!story.naturalWidth)useFallback(true);
+}
+desk.addEventListener('focusout',schedule);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule();});
+setInterval(()=>{if(!document.hidden)schedule();},15000);
+schedule();
+})();
+</script></body></html>
 
 
 
