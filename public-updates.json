@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-08T07:05:16Z",
+    "checkedAt": "2026-12-08T09:56:49.421Z",
     "entries": [
+      {
+        "id": "imaginary-stations-radio-ace-20261208",
+        "date": "2026-12-08",
+        "headline": "ON AIR • Radio Ace revisits old-school AM on 9395 kHz",
+        "summary": "Imaginary Stations has scheduled Radio Ace on WRMI at 03:00 UTC on Wednesday 9 December (2 pm Sydney). The programme recreates the music and DJs of old medium-wave radio, but airs on shortwave. The organisers also link to earlier shows online. This is a broadcast schedule, not a confirmed reception report for Sydney.",
+        "sourceLabel": "The SWLing Post · Imaginary Stations schedule",
+        "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
+      },
       {
         "id": "ret-world-service-wrmi-dec2026",
         "date": "2026-12-07",
@@ -60,14 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174039.0.html"
       },
       {
-        "id": "porto-alegre-unidentified-9730-2026-12-06",
-        "date": "2026-12-06",
-        "headline": "UNIDENTIFIED • Brazil listener shares 9730 kHz recording",
-        "summary": "Carlos Latuff recorded a noisy shortwave signal in Porto Alegre at 1035 UTC on 6 December (9:35 pm Sydney). He thought the voice might be Burmese and wondered if it was Myanmar Radio, but could not identify the station. The report includes an MP3 for comparison. This is a reception report from Brazil, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "The SWLing Post · first-hand report and audio",
-        "sourceUrl": "https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/"
-      },
-      {
         "id": "curiousmarc-wwv-wwvb-tour-2026-12-06",
         "date": "2026-12-06",
         "headline": "TIME SIGNALS • Video tour of the WWV and WWVB transmitters",
@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T07:00:15.600Z",
+    "checkedAt": "2026-12-08T09:56:49.421Z",
     "entries": [
+      {
+        "id": "qatar-retro-777-sydney-doha-va4-20261208",
+        "date": "2026-12-08",
+        "headline": "SYDNEY AIRPORT • Qatar’s retro 777 arrives for extra Doha service",
+        "summary": "Flightradar24 recorded Qatar Airways’ 25th-anniversary retro Boeing 777, A7-BAC, landing at Kingsford Smith at 6:10 pm Sydney time on 8 December as VA4 from Doha. Qatar operates the extra daily service for Virgin Australia, bringing the two airlines’ combined Sydney–Doha schedule to three flights a day. Virgin lists the extra service through 28 March 2027.",
+        "sourceLabel": "Flightradar24 · A7-BAC flight history",
+        "sourceUrl": "https://www.flightradar24.com/data/aircraft/a7-bac"
+      },
       {
         "id": "atsb-masig-r44-final-20261208",
         "date": "2026-12-08",
@@ -191,14 +199,6 @@
         "summary": "Jetstar Airways told AsiaOne it plans to end Singapore–Denpasar flights from 1 June 2027 and Melbourne–Singapore flights from 1 August 2027. Qantas will continue flying between Melbourne and Singapore. These are announced 2027 route changes, not current cancellations.",
         "sourceLabel": "AsiaOne · Jetstar’s statement",
         "sourceUrl": "https://www.asiaone.com/singapore/jetstar-cease-singapore-flights"
-      },
-      {
-        "id": "airservices-newcastle-williamtown-atc-dec2026",
-        "date": "2026-12-04",
-        "headline": "NEWCASTLE AIRPORT • Williamtown tower on reduced hours",
-        "summary": "Airservices published a notice on 4 December advising that the tower at Williamtown, the airfield used by Newcastle Airport, is operating on reduced hours through 31 March 2027. Aircraft may wait longer for clearance or be subject to traffic management. This is a change to air traffic control hours, not an announcement that the passenger terminal is closing or that particular flights are cancelled.",
-        "sourceLabel": "Airservices Australia · circular H58/26",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h58.pdf"
       }
     ]
   }
