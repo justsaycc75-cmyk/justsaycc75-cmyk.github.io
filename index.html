@@ -251,8 +251,7 @@
 #homepage-sports-desk #epl-news-feature{--sport-accent:#ddd0ff}
 #homepage-sports-desk .desk-story-summary{margin:0 0 14px;line-height:1.55}
 #homepage-sports-desk .desk-story-status{margin-top:10px}
-#homepage-sports-desk .desk-league-news .desk-photo img{object-fit:contain;background:#0b1119}
-#homepage-sports-desk .desk-photo img[hidden],#homepage-sports-desk [data-desk-fallback-credit][hidden],#homepage-sports-desk [data-desk-story-credit][hidden]{display:none}
+
 #homepage-sports-desk .desk-league-news .golf-actions a:first-child{border-color:var(--sport-accent);background:var(--sport-accent);color:#111b24}
 
 #homepage-sports-desk .desk-sport-label{display:flex;align-items:center;gap:9px;color:var(--sport-accent);font-size:.82rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--desk-rule)}
@@ -265,6 +264,8 @@
 #homepage-sports-desk .desk-head .desk-date{color:#bacbdb;font-size:.83rem;margin:0 0 12px}
 #homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .desk-photo{margin:0;min-width:0}
 #homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) .desk-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:10px;background:#253342}
+#homepage-sports-desk :is(#nfl-news-feature,#epl-news-feature) .desk-photo img{object-fit:contain;background:#0b1119}
+#homepage-sports-desk :is(#nfl-news-feature,#epl-news-feature) .desk-photo [hidden]{display:none}
 #homepage-sports-desk #golf-tournament .desk-photo img{object-position:50% 56%}
 #homepage-sports-desk #live-supercars-next .desk-photo img{object-position:50% 64%}
 #homepage-sports-desk .desk-photo figcaption{font-size:.76rem;line-height:1.45;margin:7px 0 0;color:#b9c9d7}
