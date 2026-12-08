@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-07T21:57:50.027Z",
+    "checkedAt": "2026-12-08T01:00:31.428Z",
     "entries": [
+      {
+        "id": "atsb-masig-r44-final-20261208",
+        "date": "2026-12-08",
+        "headline": "ATSB FINAL REPORT • R44 lost engine power after take-off at Masig",
+        "summary": "The ATSB’s final report on the 31 March accident at Yorke Island (Masig) says the helicopter struck the ground during an emergency landing shortly after take-off. Investigators could not determine why the engine lost power. They also found that the emergency beacon’s mounting prevented it from activating automatically, and urged operators to check their installations.",
+        "sourceLabel": "ATSB · final investigation summary",
+        "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-collision-terrain-after-power-loss-take"
+      },
       {
         "id": "qantas-palau-second-weekly-launch-20261207",
         "date": "2026-12-07",
@@ -153,6 +161,14 @@
         "sourceUrl": "https://www.aircalin.com/en/breaking-news"
       },
       {
+        "id": "melbourne-airport-new-taxiways-20261205",
+        "date": "2026-12-05",
+        "headline": "MELBOURNE AIRPORT • Two taxiways open; overnight closure planned for June",
+        "summary": "Melbourne Airport says the new Echo and Lima taxiways complete a ten-year project and make room for five more widebody gates. The airport plans to suspend all flights from 10 pm Wednesday 9 June to 6 am Thursday 10 June 2027, Melbourne time, while it renames 24 taxiways. That closure is in June, not part of the December works.",
+        "sourceLabel": "Melbourne Airport · official announcement",
+        "sourceUrl": "https://melbourneairport.com.au/corporate/new-taxiways-paving-the-way-for-melbourne-airport-expansion"
+      },
+      {
         "id": "virgin-australia-dec7-rebooking-20261205",
         "date": "2026-12-05",
         "headline": "EARLIER NOTICE • Virgin Australia’s 5 December rebooking policy",
@@ -169,14 +185,6 @@
         "sourceUrl": "https://www.asiaone.com/singapore/jetstar-cease-singapore-flights"
       },
       {
-        "id": "casa-pilot-weather-newsletter-20261204",
-        "date": "2026-12-04",
-        "headline": "PILOT SAFETY • CASA highlights weather-planning resources",
-        "summary": "CASA’s 4 December pilot safety update points fixed-wing and helicopter pilots to a webinar recording about using weather sources together, a short animation on setting personal limits before flying, and an article on weather tools in electronic flight bags. The resources are collected in CASA’s Pilot Safety Hub.",
-        "sourceLabel": "CASA • weather and forecasting resources",
-        "sourceUrl": "https://www.casa.gov.au/resources-and-education/pilot-safety-hub/weather-and-forecasting"
-      },
-      {
         "id": "united-sydney-san-francisco-one-stop-20261204",
         "date": "2026-12-04",
         "headline": "SYDNEY AIRPORT • United simplifies San Francisco connections",
@@ -191,14 +199,6 @@
         "summary": "Airservices published a notice on 4 December advising that the tower at Williamtown, the airfield used by Newcastle Airport, is operating on reduced hours through 31 March 2027. Aircraft may wait longer for clearance or be subject to traffic management. This is a change to air traffic control hours, not an announcement that the passenger terminal is closing or that particular flights are cancelled.",
         "sourceLabel": "Airservices Australia · circular H58/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h58.pdf"
-      },
-      {
-        "id": "twu-sydney-airport-qantas-ground-agreements-2026-12-04",
-        "date": "2026-12-04",
-        "headline": "AIRPORT STAFFING • TWU announces Sydney security and Qantas ground deals",
-        "summary": "The Transport Workers’ Union says Sydney Airport’s Certis security workers voted for a deal that protects part-time hours and opens more paths to full-time work. The union also says a separate Qantas Ground Services agreement will add 120 full-time positions.",
-        "sourceLabel": "Transport Workers’ Union",
-        "sourceUrl": "https://www.twu.com.au/press/sydney-airport-security-workers-and-qantas-ground-staff-win-job-security-improvements-and-significant-pay-increases-after-twu-strikes/"
       }
     ]
   }
