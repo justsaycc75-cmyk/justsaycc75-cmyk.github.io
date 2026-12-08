@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T15:59:44.674Z",
+    "checkedAt": "2026-12-08T21:58:02.330Z",
     "entries": [
       {
         "id": "qatar-canberra-doha-daily-resumption-20261208",
@@ -143,6 +143,14 @@
         "summary": "The ATSB’s final report on the 31 March accident at Yorke Island (Masig) says the helicopter struck the ground during an emergency landing shortly after take-off. Investigators could not determine why the engine lost power. They also found that the emergency beacon’s mounting prevented it from activating automatically, and urged operators to check their installations.",
         "sourceLabel": "ATSB · final investigation summary",
         "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-collision-terrain-after-power-loss-take"
+      },
+      {
+        "id": "qantas-flight-credit-settlement-approved-20261207",
+        "date": "2026-12-07",
+        "headline": "QANTAS • Court approves flight-credit settlement",
+        "summary": "The Federal Court approved the $105 million settlement on 7 December, without an admission of liability. Echo Law says eligible registered members will receive an estimate by 22 January 2027, with payments expected in early 2027. Registration has closed.",
+        "sourceLabel": "Echo Law settlement update",
+        "sourceUrl": "https://www.echolaw.com.au/qantas/"
       },
       {
         "id": "airservices-wsi-digital-tower-response-20261207",
@@ -191,14 +199,6 @@
         "summary": "Aircalin says it will use a Euro Atlantic Airways Airbus A330-300 from 7 December to 31 January, mainly between Nouméa and Singapore and on some Nouméa–Sydney flights. The airline will notify affected passengers directly and says its Wi-Fi will not be available on that aircraft. In a separate 6 December notice, Aircalin reported delays on its Nouméa–Bangkok–Paris service; it did not announce a Sydney cancellation in that notice.",
         "sourceLabel": "Aircalin · official flight notices",
         "sourceUrl": "https://www.aircalin.com/en/breaking-news"
-      },
-      {
-        "id": "melbourne-airport-new-taxiways-20261205",
-        "date": "2026-12-05",
-        "headline": "MELBOURNE AIRPORT • Two taxiways open; overnight closure planned for June",
-        "summary": "Melbourne Airport says the new Echo and Lima taxiways complete a ten-year project and make room for five more widebody gates. The airport plans to suspend all flights from 10 pm Wednesday 9 June to 6 am Thursday 10 June 2027, Melbourne time, while it renames 24 taxiways. That closure is in June, not part of the December works.",
-        "sourceLabel": "Melbourne Airport · official announcement",
-        "sourceUrl": "https://melbourneairport.com.au/corporate/new-taxiways-paving-the-way-for-melbourne-airport-expansion"
       }
     ]
   }
