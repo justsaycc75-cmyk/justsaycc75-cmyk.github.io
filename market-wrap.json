@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-08T19:00:57.887Z",
-  "headline": "Wall Street rebounds before the Fed; Brent hovers below US$90",
+  "updatedAt": "2026-12-09T07:00:16.877Z",
+  "headline": "ASX slips despite Wall Street’s tech rebound; Brent tops US$90",
   "paragraphs": [
-    "Wall Street clawed back some of Monday’s losses on Tuesday 8 December, although AP reported most S&P 500 stocks were still down at 5:28 am Wednesday Sydney time. The Dow was up 0.3% at that point. At 5:50 am, the S&P 500 was up 0.34% at 7,247.28; at 5:56 am the Nasdaq-100 was up 0.75% at 26,653.50. The tech rebound was uneven: Nvidia steadied after Monday’s sell-off, while Tesla extended its losses. These are intraday readings; the US cash session closes at 8 am Sydney.",
-    "Australia’s market had already closed for Tuesday. The ASX 200 slipped 6.3 points to 9,135.8, with tech leading the declines. The Reserve Bank held the cash rate at 4.85% and said inflation was still too high. The Australian dollar recovered from its Asian-session low of 65.50 US cents to 65.72 US cents at 5:34 am Sydney, but was still below the previous market close of 65.82 US cents.",
-    "Spot gold was little changed at US$3,775.95 an ounce at 3:34 am Sydney, below Monday’s high of US$3,822.83. The next big test for shares, currencies and gold is the Federal Reserve decision at 6 am Thursday Sydney time.",
-    "Brent crude futures were at US$89.81 a barrel and WTI futures at US$81.53 at 4:37 am Sydney, both slightly below Monday’s settlement. Reuters reported that worries about oil demand were offsetting concerns about supply disruptions in the Middle East. Those are intraday futures prices, not settlements."
+    "Australian shares went against Wall Street on Wednesday 9 December. The ASX 200 fell 51.4 points, or 0.56%, to close at 9,084.4, with financials also down. The Australian dollar moved the other way: the RBA’s daily reading rose to 65.93 US cents from 65.61 on Tuesday, a day after the central bank held the cash rate at 4.85%.",
+    "US technology shares recovered some ground on Tuesday 8 December in New York. The S&P 500 closed 0.5% higher at 7,257.08 and the Dow gained 0.6%. The Nasdaq-100 rose 0.9% to 26,691.38. The Russell 2000 fell 0.3%, a sign that the rebound didn’t carry through to smaller US companies.",
+    "Spot gold rose 0.6% to US$3,779.51 a troy ounce at 3:08 pm Sydney on Wednesday, still below Monday’s high above US$3,820. That’s a trading snapshot rather than a close. The Federal Reserve’s final rate decision of the year is due at 6 am Thursday Sydney time.",
+    "Brent futures were up slightly at US$90.84 a barrel at 3:29 pm Sydney, with WTI at US$82.35. Reuters reported that concerns about shipping through the Strait of Hormuz were supporting prices, while a larger-than-expected rise in US crude inventories reported by industry sources limited the move. These are futures quotes, not settlements."
   ],
   "sources": [
     {
-      "label": "Associated Press: Wall Street and tech before the close",
-      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-nvidia-b144145fdb7bc332a6b5bb1b7820dd50"
+      "label": "MT Newswires: Wednesday ASX 200 close",
+      "url": "https://au.finance.yahoo.com/news/australian-shares-end-flat-commonwealth-053503010.html"
     },
     {
-      "label": "Investing.com: S&P 500 quote",
-      "url": "https://www.investing.com/indices/us-spx-500"
+      "label": "ASX index and financials readings",
+      "url": "https://hotcopper.com.au/?id=57238"
     },
     {
-      "label": "Investing.com: Nasdaq-100 quote",
-      "url": "https://www.investing.com/indices/nq-100"
-    },
-    {
-      "label": "Australian Financial Review: Tuesday ASX close",
-      "url": "https://www.afr.com/markets/equity-markets/asx-poised-to-defy-wall-street-selling-pressure-20261208-p61kjz"
+      "label": "RBA: daily AUD exchange rates",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
       "label": "RBA: December cash rate decision",
       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
     },
     {
-      "label": "Investing.com: AUD/USD quote",
-      "url": "https://www.investing.com/currencies/aud-usd"
+      "label": "Associated Press: Tuesday US index closes",
+      "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e"
     },
     {
-      "label": "Reuters: Tuesday spot gold",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/"
+      "label": "Nasdaq: Nasdaq-100 index value",
+      "url": "https://indexes.nasdaqomx.com/index/weighting/ndx"
+    },
+    {
+      "label": "Reuters: Wednesday spot gold",
+      "url": "https://uk.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122"
     },
     {
       "label": "Federal Reserve: decision calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-      "label": "Reuters: Tuesday Brent and WTI futures",
-      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+      "label": "Reuters: Wednesday Brent and WTI futures",
+      "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
     }
   ]
 }
