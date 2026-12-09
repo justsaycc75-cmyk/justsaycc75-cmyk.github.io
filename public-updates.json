@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-09T04:01:26.922Z",
+    "checkedAt": "2026-12-09T07:00:13Z",
     "entries": [
+      {
+        "id": "liquid-6935-am-20261209",
+        "date": "2026-12-09",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6935 kHz AM",
+        "summary": "A listener in Hamilton, Ontario, logged music from 0119 UTC on 9 December (12:19 pm Sydney), identifying Liquid Radio at 0127 UTC. Listeners in Ohio and Wisconsin also reported the ID. A later report using a Wisconsin receiver noted sign-off at 0333 UTC. These are past North American reception logs, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated first-hand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174161.0.html"
+      },
+      {
+        "id": "copycat-6955-usb-20261209",
+        "date": "2026-12-09",
+        "headline": "PIRATE LOG • Copycat Radio mixes blues and slow-scan pictures on 6955 kHz USB",
+        "summary": "Tony Pavick in Hope, British Columbia, logged blues and a slow-scan television image just after 0000 UTC on 9 December (11 am Sydney). An Ontario listener identified Copycat Radio at 0022 UTC; a listener using a receiver near Masset also heard the ID and later reported a cat picture and Morse identification. These are past Canadian reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · dated listener logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174159.0.html"
+      },
+      {
+        "id": "bandaid-6955-usb-20261209",
+        "date": "2026-12-09",
+        "headline": "PIRATE LOG • Bandaid Radio follows on 6955 kHz USB",
+        "summary": "A listener using a receiver near Masset, British Columbia, heard music from about 0110 UTC on 9 December (12:10 pm Sydney) and the Bandaid Radio identification at 0124 UTC. An Ontario listener reported another ID at 0146 UTC, followed later by an emergency-preparedness segment. These are past North American reception logs, not a broadcast schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174160.0.html"
+      },
       {
         "id": "sternradio-6940-drm-20261208",
         "date": "2026-12-08",
@@ -10,14 +34,6 @@
         "summary": "Sternradio posted about an experiment in DRM, a digital radio format, from 21:20 UTC on 8 December (8:20 am Sydney on 9 December). US listeners reported decoding the audio, including a set of metal tracks by bands such as Opeth and Judas Priest. This is a past North American reception report, not a schedule or a confirmed Australian catch.",
         "sourceLabel": "HF Underground · station post and listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174144.0.html"
-      },
-      {
-        "id": "liquid-6925-am-20261208",
-        "date": "2026-12-08",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
-        "summary": "A listener in Massillon, Ohio, heard the Liquid Radio identification three times at 0108 UTC on 8 December (12:08 pm Sydney), followed by music. Another Ohio listener logged George Benson at 0120 UTC, while a listener using a Wisconsin receiver heard technopop at 0146 UTC. These are past US reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174116.0.html"
       },
       {
         "id": "radio-free-whatever-6935-20261208",
@@ -28,28 +44,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174115.0.html"
       },
       {
-        "id": "bandaid-radio-6950-20261208",
-        "date": "2026-12-08",
-        "headline": "PIRATE LOG • Bandaid Radio identified on 6950 kHz USB",
-        "summary": "North American listeners logged the broadcast from 01:24 UTC on 8 December (12:24 pm Sydney). A listener using a receiver in Wisconsin reported fair reception, and others heard the Bandaid Radio station ID around 01:39 UTC before songs by Johnny Nash and Boston. This is a past reception report, not a schedule or a report of reception in Australia.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174117.0.html"
-      },
-      {
         "id": "imaginary-stations-radio-ace-20261208",
         "date": "2026-12-08",
         "headline": "ON AIR • Radio Ace revisits old-school AM on 9395 kHz",
-        "summary": "Imaginary Stations has scheduled Radio Ace on WRMI at 03:00 UTC on Wednesday 9 December (2 pm Sydney). The programme recreates the music and DJs of old medium-wave radio, but airs on shortwave. The organisers also link to earlier shows online. This is a broadcast schedule, not a confirmed reception report for Sydney.",
+        "summary": "Imaginary Stations announced Radio Ace a Radio Ace broadcast on WRMI at 03:00 UTC on Wednesday 9 December (2 pm Sydney). The programme recreates the music and DJs of old medium-wave radio, but airs on shortwave. The organisers also link to earlier shows online. This is a broadcast schedule, not a confirmed reception report for Sydney.",
         "sourceLabel": "The SWLing Post · Imaginary Stations schedule",
         "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
-      },
-      {
-        "id": "copycat-radio-6950-20261207",
-        "date": "2026-12-07",
-        "headline": "PIRATE LOG • Copycat Radio plays blues and rock on 6950 kHz USB",
-        "summary": "Tony Pavick in Hope, British Columbia, logged blues from 2330 UTC on 7 December (10:30 am Sydney on 8 December), with Copycat Radio identifications at 2340 and 2343 UTC. Other listeners reported classic rock, including reception through a northern Utah receiver. Pavick later shared an aircheck. These are past overseas reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated logs and listener recording",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174112.0.html"
       },
       {
         "id": "ret-world-service-wrmi-dec2026",
@@ -58,14 +58,6 @@
         "summary": "Producer Jim Salmon says WRMI in Florida will air the new series on 9395 kHz on Tuesdays throughout December at 01:00 UTC (noon Sydney), starting 8 December Sydney time. The series covers topics including the BBC Shipping Forecast and offshore radio. Listeners can also use the RET World Service website. These are scheduled transmissions, not confirmed reception in Australia.",
         "sourceLabel": "The SWLing Post · announcement from producer Jim Salmon",
         "sourceUrl": "https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/"
-      },
-      {
-        "id": "bob-dylan-radio-6950-20261207",
-        "date": "2026-12-07",
-        "headline": "PIRATE LOG • Bob Dylan Radio heard on 6950 kHz USB",
-        "summary": "Shortwave listeners in Ontario and several US states logged Bob Dylan Radio from 00:50 UTC on 7 December (11:50 am Sydney). The programme moved from acoustic songs such as “Song to Woody” to electric tracks including “Like a Rolling Stone”, with spoken introductions. That is a North American reception report, not a confirmed Sydney catch.",
-        "sourceLabel": "HF Underground listener logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174053.0.html"
       },
       {
         "id": "bangalore-poacher-6930-20261206",
@@ -98,6 +90,14 @@
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command release posted on 24 November shows 10th Mountain Division soldiers connecting improvised cables to HF radios during jungle training in Panama. Its caption dates the training to 11 November at Aeronaval Base Cristóbal Colón, led by Panamanian instructors. No operating frequencies or modes are given. This is completed training, not a listening log or a transmission announcement.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
