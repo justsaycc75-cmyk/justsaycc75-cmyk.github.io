@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-09T13:01:06.777Z",
+    "checkedAt": "2026-12-09T21:59:12.788Z",
     "entries": [
+      {
+        "id": "aviation-perth-doha-virgin-returns-20261209",
+        "date": "2026-12-09",
+        "headline": "PERTH AIRPORT • Virgin Australia’s Doha flights return",
+        "summary": "Virgin Australia’s Perth–Doha service resumed on 9 December, with Qatar Airways operating four flights a week on its behalf. The WA Government says Virgin’s service is due to go daily from 23 June 2027, taking the combined Perth–Doha schedule to two flights a day.",
+        "sourceLabel": "WA Government · 9 December announcement",
+        "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Virgin-Australia%27s-Doha-service-returns-to-strengthen-WA%27s-global-connectivity-20261209"
+      },
       {
         "id": "sydney-airport-summer-peak-t2-20261209",
         "date": "2026-12-09",
@@ -191,14 +199,6 @@
         "summary": "Airservices published temporary restrictions for parts of Sydney Harbour airspace from 16 December to 5 January to cover fireworks preparation and the New Year’s Eve display. Conditions vary by location and time. This is not a closure of Sydney Airport; pilots should check the current notice and NOTAMs before flying.",
         "sourceLabel": "Airservices Australia · H172/26 (PDF)",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h172.pdf"
-      },
-      {
-        "id": "wsi-digital-tower-abc-20261207",
-        "date": "2026-12-07",
-        "headline": "WESTERN SYDNEY AIRPORT • Digital tower faults reported",
-        "summary": "ABC 7.30 reports that controllers logged at least 10 camera-related faults at Western Sydney International in October and November. Airservices says it will continue adjusting operations as traffic grows. CASA says its start-up traffic restrictions will stay until it is satisfied any changes can be made safely.",
-        "sourceLabel": "ABC 7.30 · Airservices and CASA responses",
-        "sourceUrl": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208"
       }
     ]
   }
