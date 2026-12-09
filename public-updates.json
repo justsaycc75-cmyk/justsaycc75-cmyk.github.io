@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-09T19:03:23.690Z",
+    "checkedAt": "2026-12-09T21:05:27Z",
     "entries": [
       {
         "id": "liquid-6935-am-20261209",
@@ -36,18 +36,10 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174144.0.html"
       },
       {
-        "id": "radio-free-whatever-6935-20261208",
-        "date": "2026-12-08",
-        "headline": "PIRATE LOG • Radio Free Whatever repeats Pearl Harbor programme on 6935 kHz USB",
-        "summary": "An Ontario listener identified Radio Free Whatever at 0100 UTC on 8 December (noon Sydney). The programme returned to wartime music and archived Pearl Harbor news, with another identification before sign-off at 0214 UTC and the signal ending at 0216 UTC. An Ohio listener also heard music at 0113 UTC. These are past North American logs, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174115.0.html"
-      },
-      {
         "id": "imaginary-stations-radio-ace-20261208",
         "date": "2026-12-08",
-        "headline": "ON AIR • Radio Ace revisits old-school AM on 9395 kHz",
-        "summary": "Imaginary Stations announced Radio Ace a Radio Ace broadcast on WRMI at 03:00 UTC on Wednesday 9 December (2 pm Sydney). The programme recreates the music and DJs of old medium-wave radio, but airs on shortwave. The organisers also link to earlier shows online. This is a broadcast schedule, not a confirmed reception report for Sydney.",
+        "headline": "BROADCAST NOTICE • Radio Ace’s 9 December shortwave programme",
+        "summary": "Imaginary Stations announced Radio Ace on WRMI at 0300 UTC on 9 December (2 pm Sydney), on 9395 kHz. The programme revisits the music and presenters of older medium-wave radio. That advertised transmission time has passed; the source links to earlier programmes online. This is a dated programme announcement, not a reception report or a current live transmission.",
         "sourceLabel": "The SWLing Post · Imaginary Stations schedule",
         "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
       },
@@ -74,6 +66,14 @@
         "summary": "The SWLing Post shared CuriousMarc’s tour of the US time-signal stations near Fort Collins, Colorado. WWV announces UTC on shortwave, including 5, 10 and 15 MHz. WWVB is a separate 60 kHz longwave signal that sets compatible clocks across North America. The video is a station tour, not a reception report.",
         "sourceLabel": "The SWLing Post · station tour video",
         "sourceUrl": "https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/"
+      },
+      {
+        "id": "e11-7850-usb-20261206",
+        "date": "2026-12-06",
+        "headline": "NUMBERS LOG • E11 reported on 7850 kHz USB through a Twente receiver",
+        "summary": "HF Underground contributor Kris reported receiving E11 on 7850 kHz USB at 0600 UTC on 6 December (5 pm Sydney), using the University of Twente receiver. The dated log records an S7 signal. This is a past overseas reception report, not a fresh transmission announcement, a listening schedule or evidence that the signal reached Australia.",
+        "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
       },
       {
         "id": "hamsci-geminids-listening-20261203",
