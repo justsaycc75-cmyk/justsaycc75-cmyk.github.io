@@ -1,20 +1,24 @@
 {
-  "updatedAt": "2026-12-09T07:00:16.877Z",
-  "headline": "ASX slips despite Wall Street’s tech rebound; Brent tops US$90",
+  "updatedAt": "2026-12-09T19:02:59.026Z",
+  "headline": "Fed lifts rates to 4–4.25% as US stocks slip and Brent falls below US$90",
   "paragraphs": [
-    "Australian shares went against Wall Street on Wednesday 9 December. The ASX 200 fell 51.4 points, or 0.56%, to close at 9,084.4, with financials also down. The Australian dollar moved the other way: the RBA’s daily reading rose to 65.93 US cents from 65.61 on Tuesday, a day after the central bank held the cash rate at 4.85%.",
-    "US technology shares recovered some ground on Tuesday 8 December in New York. The S&P 500 closed 0.5% higher at 7,257.08 and the Dow gained 0.6%. The Nasdaq-100 rose 0.9% to 26,691.38. The Russell 2000 fell 0.3%, a sign that the rebound didn’t carry through to smaller US companies.",
-    "Spot gold rose 0.6% to US$3,779.51 a troy ounce at 3:08 pm Sydney on Wednesday, still below Monday’s high above US$3,820. That’s a trading snapshot rather than a close. The Federal Reserve’s final rate decision of the year is due at 6 am Thursday Sydney time.",
-    "Brent futures were up slightly at US$90.84 a barrel at 3:29 pm Sydney, with WTI at US$82.35. Reuters reported that concerns about shipping through the Strait of Hormuz were supporting prices, while a larger-than-expected rise in US crude inventories reported by industry sources limited the move. These are futures quotes, not settlements."
+    "The US Federal Reserve lifted its target rate by a quarter of a percentage point to 4–4.25% at 6 am Thursday Sydney time. The vote was unanimous. The Fed pointed to inflation still above its 2% goal and said US economic activity was expanding strongly. The market readings below were taken before the decision.",
+    "Wall Street had given up earlier gains by 12:41 pm Wednesday in New York: the S&P 500 and Nasdaq Composite were each down 0.2%, and the Dow was down 0.1%. Those are intraday moves, not closing figures. In Sydney, the ASX 200 had already closed Wednesday 0.56% lower at 9,084.4. The RBA’s daily reading put the Australian dollar at 65.93 US cents, up from 65.61 on Tuesday, when the RBA held its cash rate at 4.85%.",
+    "Spot gold was up 0.7% at US$3,784.12 a troy ounce at 1:18 am Thursday Sydney time. Reuters reported that the US dollar had eased from an earlier high, helping bullion before the Fed decision. That quote is not a measure of gold’s reaction to the rate rise.",
+    "Oil reversed its earlier gains. At 5:28 am Sydney, Brent futures were down 1.0% at US$89.82 a barrel and WTI futures were down 0.2% at US$82.16. Reuters linked the move to US crude stocks rising by 2.4 million barrels, more than forecast. These were trading prices, not settlements."
   ],
   "sources": [
     {
-      "label": "MT Newswires: Wednesday ASX 200 close",
-      "url": "https://au.finance.yahoo.com/news/australian-shares-end-flat-commonwealth-053503010.html"
+      "label": "Federal Reserve: December rate decision",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "label": "ASX index and financials readings",
-      "url": "https://hotcopper.com.au/?id=57238"
+      "label": "Associated Press: Wednesday US stocks at midday",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+    },
+    {
+      "label": "MT Newswires: Wednesday ASX 200 close",
+      "url": "https://au.finance.yahoo.com/news/australian-shares-end-flat-commonwealth-053503010.html"
     },
     {
       "label": "RBA: daily AUD exchange rates",
@@ -25,23 +29,11 @@
       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
     },
     {
-      "label": "Associated Press: Tuesday US index closes",
-      "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e"
+      "label": "Reuters via Kitco: Wednesday spot gold",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/gold-gains-dollar-takes-breather-investors-await-fed-verdict"
     },
     {
-      "label": "Nasdaq: Nasdaq-100 index value",
-      "url": "https://indexes.nasdaqomx.com/index/weighting/ndx"
-    },
-    {
-      "label": "Reuters: Wednesday spot gold",
-      "url": "https://uk.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122"
-    },
-    {
-      "label": "Federal Reserve: decision calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
-    {
-      "label": "Reuters: Wednesday Brent and WTI futures",
+      "label": "Reuters: Brent, WTI and US oil stocks",
       "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
     }
   ]
