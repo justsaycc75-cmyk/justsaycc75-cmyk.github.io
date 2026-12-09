@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-08T21:58:02.330Z",
+    "checkedAt": "2026-12-09T00:58:56.696Z",
     "entries": [
+      {
+        "id": "melbourne-east-west-runway-works-20261209",
+        "date": "2026-12-09",
+        "headline": "MELBOURNE AIRPORT • East–west runway closes for works",
+        "summary": "Airservices Australia lists runway 09/27 closed from 10 am to 4 pm Melbourne time on Wednesday 9 December and overnight from 10 pm to 6 am through Saturday morning. Flights use the alternate runway during the works. This is a planned runway closure, not an airport shutdown.",
+        "sourceLabel": "Airservices Australia · temporary operating changes",
+        "sourceUrl": "https://www.airservicesaustralia.com/community/environment/aircraft-noise/about-making-a-complaint/"
+      },
       {
         "id": "qatar-canberra-doha-daily-resumption-20261208",
         "date": "2026-12-08",
@@ -191,14 +199,6 @@
         "summary": "A Virgin Australia spokesperson confirmed to The West Australian that the Flight Attendants’ Association of Australia withdrew its planned industrial action. The two one-hour cabin crew stoppages planned for Monday 7 December were called off. This updates the earlier notice below. Travellers should still check their own flight status for any unrelated delays or changes.",
         "sourceLabel": "Virgin Australia spokesperson · via The West Australian",
         "sourceUrl": "https://thewest.com.au/news/wa/virgin-australia-passengers-spared-major-travel-disruption-as-cabin-crew-strike-called-off-after-late-deal-c-23261144"
-      },
-      {
-        "id": "aircalin-december-a330-2026-12-06",
-        "date": "2026-12-06",
-        "headline": "AIRCALIN • A330 charter covers some Sydney flights this summer",
-        "summary": "Aircalin says it will use a Euro Atlantic Airways Airbus A330-300 from 7 December to 31 January, mainly between Nouméa and Singapore and on some Nouméa–Sydney flights. The airline will notify affected passengers directly and says its Wi-Fi will not be available on that aircraft. In a separate 6 December notice, Aircalin reported delays on its Nouméa–Bangkok–Paris service; it did not announce a Sydney cancellation in that notice.",
-        "sourceLabel": "Aircalin · official flight notices",
-        "sourceUrl": "https://www.aircalin.com/en/breaking-news"
       }
     ]
   }
