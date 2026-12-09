@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-09T10:04:32.697Z",
+    "checkedAt": "2026-12-09T13:01:06.777Z",
     "entries": [
       {
         "id": "sydney-airport-summer-peak-t2-20261209",
@@ -122,11 +122,11 @@
       },
       {
         "id": "qatar-canberra-doha-daily-resumption-20261208",
-        "date": "2026-12-08",
-        "headline": "CANBERRA AIRPORT • Daily Qatar Airways flights to Doha due back Wednesday",
-        "summary": "Qatar Airways is scheduled to resume daily Canberra–Doha services on 9 December. The Boeing 777 stops in Melbourne, but Canberra Airport says passengers stay on the same aircraft. Canberra also has direct flights to Bali and Nadi. The published schedule does not confirm that the first Qatar flight has operated.",
-        "sourceLabel": "ACT Government · 8 December route update",
-        "sourceUrl": "https://www.act.gov.au/our-canberra/latest-news/2026/december/everywhere-you-can-fly-to-from-canberra"
+        "date": "2026-12-09",
+        "headline": "CANBERRA AIRPORT • Qatar Airways returns with daily Doha flights",
+        "summary": "Qatar Airways’ Boeing 777 landed at Canberra Airport on Wednesday 9 December, confirming the return of the daily Doha service. Flights stop in Melbourne, but passengers stay on the same aircraft. Canberra Airport’s chief executive says travellers clear customs in Canberra.",
+        "sourceLabel": "Region Canberra · 9 December arrival report",
+        "sourceUrl": "https://region.com.au/qatar-airways-brings-the-world-back-to-canberra-and-bargains-to-take-you-there/1022381/"
       },
       {
         "id": "qantaslink-a220-pilot-dispute-20261207",
