@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-09T00:58:56.696Z",
+    "checkedAt": "2026-12-09T10:04:32.697Z",
     "entries": [
+      {
+        "id": "sydney-airport-summer-peak-t2-20261209",
+        "date": "2026-12-09",
+        "headline": "SYDNEY AIRPORT • T2 upgrades ahead of summer peak",
+        "summary": "Sydney Airport forecasts 5.94 million passengers from 11 December to 26 January, with Friday 18 December expected to be its busiest day. Seven new security lanes and eight automated bag drops are open at T2. If flying with checked bags, the airport recommends allowing two hours for domestic departures and three for international unless your airline advises otherwise. A 120-metre koala painted beside Runway 34 Left marks its partnership with Taronga.",
+        "sourceLabel": "Sydney Airport · 9 December 2026 announcement",
+        "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/gday-summer-giant-airfield-koala-welcomes-almost-six-million-passengers-to-sydney-airport"
+      },
       {
         "id": "melbourne-east-west-runway-works-20261209",
         "date": "2026-12-09",
@@ -191,14 +199,6 @@
         "summary": "ABC 7.30 reports that controllers logged at least 10 camera-related faults at Western Sydney International in October and November. Airservices says it will continue adjusting operations as traffic grows. CASA says its start-up traffic restrictions will stay until it is satisfied any changes can be made safely.",
         "sourceLabel": "ABC 7.30 · Airservices and CASA responses",
         "sourceUrl": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208"
-      },
-      {
-        "id": "virgin-australia-dec7-stoppages-withdrawn-20261207",
-        "date": "2026-12-07",
-        "headline": "VIRGIN AUSTRALIA • Planned 7 December cabin crew stoppages withdrawn",
-        "summary": "A Virgin Australia spokesperson confirmed to The West Australian that the Flight Attendants’ Association of Australia withdrew its planned industrial action. The two one-hour cabin crew stoppages planned for Monday 7 December were called off. This updates the earlier notice below. Travellers should still check their own flight status for any unrelated delays or changes.",
-        "sourceLabel": "Virgin Australia spokesperson · via The West Australian",
-        "sourceUrl": "https://thewest.com.au/news/wa/virgin-australia-passengers-spared-major-travel-disruption-as-cabin-crew-strike-called-off-after-late-deal-c-23261144"
       }
     ]
   }
