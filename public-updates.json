@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-09T21:05:27Z",
+    "checkedAt": "2026-12-10T04:03:07.827Z",
     "entries": [
+      {
+        "id": "weno-6925-usb-20261209",
+        "date": "2026-12-09",
+        "headline": "PIRATE LOG • WENO plays Brian Eno on 6925 kHz USB",
+        "summary": "A listener on Cape Cod heard Brian Eno and David Byrne at 1405 UTC on 9 December (1:05 am Sydney on 10 December). Listeners in Florida and using a Pennsylvania receiver heard the WENO identification at 1428 UTC; the Florida listener logged sign-off at 1440 UTC. These were past US reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174182.msg527736.html"
+      },
       {
         "id": "liquid-6935-am-20261209",
         "date": "2026-12-09",
@@ -90,14 +98,6 @@
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
-      },
-      {
-        "id": "us-army-panama-hf-training-20261124",
-        "date": "2026-11-24",
-        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
-        "summary": "A US Southern Command release posted on 24 November shows 10th Mountain Division soldiers connecting improvised cables to HF radios during jungle training in Panama. Its caption dates the training to 11 November at Aeronaval Base Cristóbal Colón, led by Panamanian instructors. No operating frequencies or modes are given. This is completed training, not a listening log or a transmission announcement.",
-        "sourceLabel": "DVIDS · US Southern Command public release",
-        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
