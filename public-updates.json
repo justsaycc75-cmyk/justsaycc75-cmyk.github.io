@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-10T06:57:27.535Z",
+    "checkedAt": "2026-12-10T07:04:28Z",
     "entries": [
       {
         "id": "liquid-6925-am-20261210",
@@ -12,28 +12,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174201.msg527785.html"
       },
       {
+        "id": "copycat-6955-usb-20261209-late",
+        "date": "2026-12-09",
+        "headline": "PIRATE LOG • Copycat Radio returns with 1960s music on 6955 kHz USB",
+        "summary": "Tony Pavick in Hope, British Columbia, reported Copycat Radio from 2355 UTC on 9 December (10:55 am Sydney on 10 December), with music by the Rolling Stones, Van Morrison and the Turtles, plus a station identification. A New Hampshire listener later logged a slow-scan television image at 0024 UTC and Morse at 0026 UTC. These are past North American reception logs, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174200.0.html"
+      },
+      {
         "id": "weno-6925-usb-20261209",
         "date": "2026-12-09",
         "headline": "PIRATE LOG • WENO plays Brian Eno on 6925 kHz USB",
         "summary": "A listener on Cape Cod heard Brian Eno and David Byrne at 1405 UTC on 9 December (1:05 am Sydney on 10 December). Listeners in Florida and using a Pennsylvania receiver heard the WENO identification at 1428 UTC; the Florida listener logged sign-off at 1440 UTC. These were past US reception reports, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · dated firsthand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174182.msg527736.html"
-      },
-      {
-        "id": "liquid-6935-am-20261209",
-        "date": "2026-12-09",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6935 kHz AM",
-        "summary": "A listener in Hamilton, Ontario, logged music from 0119 UTC on 9 December (12:19 pm Sydney), identifying Liquid Radio at 0127 UTC. Listeners in Ohio and Wisconsin also reported the ID. A later report using a Wisconsin receiver noted sign-off at 0333 UTC. These are past North American reception logs, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174161.0.html"
-      },
-      {
-        "id": "copycat-6955-usb-20261209",
-        "date": "2026-12-09",
-        "headline": "PIRATE LOG • Copycat Radio mixes blues and slow-scan pictures on 6955 kHz USB",
-        "summary": "Tony Pavick in Hope, British Columbia, logged blues and a slow-scan television image just after 0000 UTC on 9 December (11 am Sydney). An Ontario listener identified Copycat Radio at 0022 UTC; a listener using a receiver near Masset also heard the ID and later reported a cat picture and Morse identification. These are past Canadian reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated listener logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174159.0.html"
       },
       {
         "id": "bandaid-6955-usb-20261209",
@@ -50,14 +42,6 @@
         "summary": "Sternradio posted about an experiment in DRM, a digital radio format, from 21:20 UTC on 8 December (8:20 am Sydney on 9 December). US listeners reported decoding the audio, including a set of metal tracks by bands such as Opeth and Judas Priest. This is a past North American reception report, not a schedule or a confirmed Australian catch.",
         "sourceLabel": "HF Underground · station post and listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174144.0.html"
-      },
-      {
-        "id": "imaginary-stations-radio-ace-20261208",
-        "date": "2026-12-08",
-        "headline": "BROADCAST NOTICE • Radio Ace’s 9 December shortwave programme",
-        "summary": "Imaginary Stations announced Radio Ace on WRMI at 0300 UTC on 9 December (2 pm Sydney), on 9395 kHz. The programme revisits the music and presenters of older medium-wave radio. That advertised transmission time has passed; the source links to earlier programmes online. This is a dated programme announcement, not a reception report or a current live transmission.",
-        "sourceLabel": "The SWLing Post · Imaginary Stations schedule",
-        "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
       },
       {
         "id": "ret-world-service-wrmi-dec2026",
@@ -98,6 +82,22 @@
         "summary": "HamSCI welcomes receive-only listeners from 11 am Sunday 13 December to 10:59 am Wednesday 16 December Sydney time (13 December 00:00 to 15 December 23:59 UTC). A meteor trail can briefly reflect a distant radio signal. The event uses MSK144 digital signals around 28.145 and 50.260 MHz. Those are frequencies to try, not a guarantee of reception in Sydney.",
         "sourceLabel": "ARRL 3 December bulletin · links to HamSCI’s event guide",
         "sourceUrl": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
+      },
+      {
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
+      },
+      {
+        "id": "us-army-panama-hf-training-20261124",
+        "date": "2026-11-24",
+        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
+        "summary": "A US Southern Command release posted on 24 November shows 10th Mountain Division soldiers connecting improvised cables to HF radios during jungle training in Panama. Its caption dates the training to 11 November at Aeronaval Base Cristóbal Colón, led by Panamanian instructors. No operating frequencies or modes are given. This is completed training, not a listening log or a transmission announcement.",
+        "sourceLabel": "DVIDS · US Southern Command public release",
+        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
