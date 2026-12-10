@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-10T21:06:19Z",
+    "checkedAt": "2026-12-10T22:00:03.462Z",
     "entries": [
       {
         "id": "unidentified-6935-am-20261210",
@@ -18,6 +18,14 @@
         "summary": "A Marine Corps public photo report posted on 10 December shows antenna installation on a Joint Light Tactical Vehicle in the Middle East on 7 December. The caption says the work supports long-distance HF communications. The precise location, operating frequencies and modes are not given. This documents completed equipment work, not a transmission announcement or listening report.",
         "sourceLabel": "DVIDS · U.S. Marine Corps Forces Central Command",
         "sourceUrl": "https://www.dvidshub.net/image/10148536/us-marines-install-antenna-jltv"
+      },
+      {
+        "id": "kobus-lampenkap-6290-lsb-20261210",
+        "date": "2026-12-10",
+        "headline": "PIRATE LOG • Kobus Lampenkap heard on 6290 kHz LSB",
+        "summary": "Listeners using UK receivers heard music on 6290 kHz LSB from 15:17 UTC on 10 December (2:17 am Sydney on 11 December). A listener using a receiver in Chichester reported a spoken station ID at 15:29 UTC. These were reception reports from UK receivers, not a broadcast schedule or a report of reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174224.msg527821.html"
       },
       {
         "id": "liquid-6925-am-20261210",
@@ -90,14 +98,6 @@
         "summary": "HamSCI welcomes receive-only listeners from 11 am Sunday 13 December to 10:59 am Wednesday 16 December Sydney time (13 December 00:00 to 15 December 23:59 UTC). A meteor trail can briefly reflect a distant radio signal. The event uses MSK144 digital signals around 28.145 and 50.260 MHz. Those are frequencies to try, not a guarantee of reception in Sydney.",
         "sourceLabel": "ARRL 3 December bulletin · links to HamSCI’s event guide",
         "sourceUrl": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
