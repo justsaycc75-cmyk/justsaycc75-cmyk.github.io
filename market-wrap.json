@@ -1,32 +1,28 @@
 {
-  "updatedAt": "2026-12-10T07:05:55.914Z",
-  "headline": "Wall Street recovers after Fed hike as gold falls and the ASX edges up",
+  "updatedAt": "2026-12-10T18:56:36.560Z",
+  "headline": "Wall Street slides and gold falls as US inflation stays at 3.7%",
   "paragraphs": [
-    "The Federal Reserve lifted US rates by a quarter of a percentage point to 4–4.25%. Its median projection puts rates at 4.6% by the end of 2027, roughly two more quarter-point hikes from here, not a commitment. The S&P 500 fell as much as 1.4% after the announcement but ended Wednesday in New York up 0.01% at 7,258.07. The Dow slipped 0.01%, while the Nasdaq-100 gained 0.60% to 26,852.44.",
-    "In Sydney, the ASX 200 closed Thursday up 0.13% at 9,096.5. Miners, tech and property helped lift the index even though most sectors fell. The Australian dollar barely moved against the greenback in the RBA’s daily reading: 65.91 US cents, down from 65.93 on Wednesday.",
-    "Spot gold fell 1.6% to US$3,775.19 a troy ounce at 5:30 pm Sydney time, retreating from a three-week high as traders weighed the prospect of higher US rates. The next test is the November US inflation report, due at 12:30 am Friday Sydney time.",
-    "Oil steadied after Wednesday’s fall, but a bigger-than-expected rise in US crude stocks kept Brent below US$90. At 3:15 pm Sydney time, Brent futures were up 0.08% at US$89.77 a barrel and US WTI futures were down 0.12% at US$81.91. Those were trading prices, not settlements."
+    "Cheaper petrol pulled US consumer prices down 0.1% in November, but headline inflation was still 3.7% over the year. Core inflation, which strips out food and energy, rose 0.2% for the month and 2.9% over the year. That offered little reassurance a day after the Fed raised rates to 4–4.25%.",
+    "The sell-off spread across Wall Street. At 3:57 am Friday Sydney time, the S&P 500 was down 2.3%, the Dow 2.6% and the Nasdaq Composite 2.2%. Those were Thursday intraday readings, not closing figures. Nvidia fell following a delayed filing, while a stronger revenue forecast helped Broadcom buck the sell-off.",
+    "Sydney had already closed before the US inflation release. The ASX 200 finished Thursday 0.13% higher at 9,096.5, with miners, tech and property providing support. The RBA’s Thursday reading was 65.91 US cents per Australian dollar. The US dollar strengthened in overnight trade, and Reuters reported spot gold down 2.5% at US$3,738.02 a troy ounce at 3:41 am Sydney time.",
+    "Oil was steadier. At 4 am Sydney time, Brent futures were up 0.3% at US$89.94 a barrel and WTI was up 0.06% at US$82.12. Reuters reported that concerns about Middle East shipping supported crude, while a 2.4-million-barrel rise in US stockpiles kept a lid on prices. These were trading quotes, not settlements."
   ],
   "sources": [
+    {
+      "label": "US Bureau of Labor Statistics: November CPI",
+      "url": "https://www.bls.gov/news.release/cpi.htm"
+    },
     {
       "label": "Federal Reserve: rate decision",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "label": "Federal Reserve: rate projections",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      "label": "AP: Thursday intraday US share markets",
+      "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
     },
     {
-      "label": "AP: Wednesday’s Wall Street close",
-      "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
-    },
-    {
-      "label": "Nasdaq: Nasdaq-100 index history",
-      "url": "https://indexes.nasdaq.com/index/History/NDX"
-    },
-    {
-      "label": "Investing.com: dated Nasdaq-100 close",
-      "url": "https://www.investing.com/indices/nq-100-historical-data"
+      "label": "Reuters: US dollar and global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
     },
     {
       "label": "The Australian: Thursday ASX close",
@@ -39,10 +35,6 @@
     {
       "label": "Reuters: spot gold after the rate decision",
       "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/"
-    },
-    {
-      "label": "US Bureau of Labor Statistics: CPI release calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
     },
     {
       "label": "Reuters: Brent, WTI and US oil inventories",
