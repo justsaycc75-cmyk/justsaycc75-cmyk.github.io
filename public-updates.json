@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-10T07:04:28Z",
+    "checkedAt": "2026-12-10T21:06:19Z",
     "entries": [
+      {
+        "id": "unidentified-6935-am-20261210",
+        "date": "2026-12-10",
+        "headline": "UNIDENTIFIED SIGNAL • Music and comedy heard on 6935 kHz AM",
+        "summary": "Listeners in Connecticut, Maryland and Ontario reported music on 6935 kHz AM from 1758 UTC on 10 December (4:58 am Sydney on 11 December). The thread includes disco, rock and comedy; some listeners heard a possible “Unit 91” identification, but the thread remains unidentified. These are past North American reception logs, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated firsthand listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174235.0.html"
+      },
+      {
+        "id": "marines-jltv-hf-antenna-20261210",
+        "date": "2026-12-10",
+        "headline": "MILITARY HF • Marines fit a vehicle antenna for long-distance radio",
+        "summary": "A Marine Corps public photo report posted on 10 December shows antenna installation on a Joint Light Tactical Vehicle in the Middle East on 7 December. The caption says the work supports long-distance HF communications. The precise location, operating frequencies and modes are not given. This documents completed equipment work, not a transmission announcement or listening report.",
+        "sourceLabel": "DVIDS · U.S. Marine Corps Forces Central Command",
+        "sourceUrl": "https://www.dvidshub.net/image/10148536/us-marines-install-antenna-jltv"
+      },
       {
         "id": "liquid-6925-am-20261210",
         "date": "2026-12-10",
@@ -28,12 +44,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174182.msg527736.html"
       },
       {
-        "id": "bandaid-6955-usb-20261209",
-        "date": "2026-12-09",
-        "headline": "PIRATE LOG • Bandaid Radio follows on 6955 kHz USB",
-        "summary": "A listener using a receiver near Masset, British Columbia, heard music from about 0110 UTC on 9 December (12:10 pm Sydney) and the Bandaid Radio identification at 0124 UTC. An Ontario listener reported another ID at 0146 UTC, followed later by an emergency-preparedness segment. These are past North American reception logs, not a broadcast schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174160.0.html"
+        "id": "warm-shortwave-gold-weekend-20261208",
+        "date": "2026-12-08",
+        "headline": "ON AIR • WARM announces festive weekend broadcasts",
+        "summary": "Imaginary Stations’ 8 December notice lists WARM via Shortwave Gold on 3975 and 6160 kHz at 1200 UTC Saturday 12 December (11 pm Sydney). Sunday’s 6160 kHz slots are 1000 and 1400 UTC (9 pm Sunday and 1 am Monday Sydney); 3975 kHz follows at 1900 UTC (6 am Monday Sydney). The notice does not specify the mode. These are announced broadcasts, not confirmed reception in Australia.",
+        "sourceLabel": "The SWLing Post · Imaginary Stations programme notice",
+        "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
       },
       {
         "id": "sternradio-6940-drm-20261208",
@@ -60,14 +76,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174050.0.html"
       },
       {
-        "id": "curiousmarc-wwv-wwvb-tour-2026-12-06",
-        "date": "2026-12-06",
-        "headline": "TIME SIGNALS • Video tour of the WWV and WWVB transmitters",
-        "summary": "The SWLing Post shared CuriousMarc’s tour of the US time-signal stations near Fort Collins, Colorado. WWV announces UTC on shortwave, including 5, 10 and 15 MHz. WWVB is a separate 60 kHz longwave signal that sets compatible clocks across North America. The video is a station tour, not a reception report.",
-        "sourceLabel": "The SWLing Post · station tour video",
-        "sourceUrl": "https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/"
-      },
-      {
         "id": "e11-7850-usb-20261206",
         "date": "2026-12-06",
         "headline": "NUMBERS LOG • E11 reported on 7850 kHz USB through a Twente receiver",
@@ -90,14 +98,6 @@
         "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · JRX dated listening report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
-      },
-      {
-        "id": "us-army-panama-hf-training-20261124",
-        "date": "2026-11-24",
-        "headline": "MILITARY HF • US Army practises improvised radio connections in Panama",
-        "summary": "A US Southern Command release posted on 24 November shows 10th Mountain Division soldiers connecting improvised cables to HF radios during jungle training in Panama. Its caption dates the training to 11 November at Aeronaval Base Cristóbal Colón, led by Panamanian instructors. No operating frequencies or modes are given. This is completed training, not a listening log or a transmission announcement.",
-        "sourceLabel": "DVIDS · US Southern Command public release",
-        "sourceUrl": "https://www.dvidshub.net/video/1030974/jungle-operations-training-course-panama-rolls-out-advanced-collective-training"
       }
     ]
   },
