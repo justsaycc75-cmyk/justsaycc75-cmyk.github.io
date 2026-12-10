@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-09T21:59:12.788Z",
+    "checkedAt": "2026-12-10T10:04:27.784Z",
     "entries": [
+      {
+        "id": "gold-coast-airport-overnight-works-h59-20261210",
+        "date": "2026-12-10",
+        "headline": "GOLD COAST AIRPORT • Three overnight closures for pavement works",
+        "summary": "Airservices has scheduled the airfield to close to aircraft from 10:30 pm to 5:30 am Queensland time on the nights of 15, 16 and 17 December. Both runways and all taxiways will be unavailable during those windows. The notice is for overnight maintenance, not an all-day closure.",
+        "sourceLabel": "Airservices Australia · AIC H59/26 (PDF)",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h59.pdf"
+      },
       {
         "id": "aviation-perth-doha-virgin-returns-20261209",
         "date": "2026-12-09",
@@ -191,14 +199,6 @@
         "summary": "The first extra flight from Brisbane to Koror ran on Wednesday 2 December. Qantas has scheduled Brisbane departures on Wednesdays and Saturdays, with returns from Koror on Thursdays and Sundays, through the end of March 2027.",
         "sourceLabel": "Australian Aviation · service launch",
         "sourceUrl": "https://australianaviation.com.au/2026/12/qantas-begins-extra-services-to-palau/"
-      },
-      {
-        "id": "airservices-sydney-harbour-nye-h172-20261207",
-        "date": "2026-12-07",
-        "headline": "SYDNEY HARBOUR • Airservices publishes New Year’s Eve airspace notice",
-        "summary": "Airservices published temporary restrictions for parts of Sydney Harbour airspace from 16 December to 5 January to cover fireworks preparation and the New Year’s Eve display. Conditions vary by location and time. This is not a closure of Sydney Airport; pilots should check the current notice and NOTAMs before flying.",
-        "sourceLabel": "Airservices Australia · H172/26 (PDF)",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h172.pdf"
       }
     ]
   }
