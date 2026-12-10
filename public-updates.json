@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-10T10:04:27.784Z",
+    "checkedAt": "2026-12-10T16:03:39.641Z",
     "entries": [
       {
         "id": "gold-coast-airport-overnight-works-h59-20261210",
@@ -143,6 +143,14 @@
         "summary": "Qatar Airways’ Boeing 777 landed at Canberra Airport on Wednesday 9 December, confirming the return of the daily Doha service. Flights stop in Melbourne, but passengers stay on the same aircraft. Canberra Airport’s chief executive says travellers clear customs in Canberra.",
         "sourceLabel": "Region Canberra · 9 December arrival report",
         "sourceUrl": "https://region.com.au/qatar-airways-brings-the-world-back-to-canberra-and-bargains-to-take-you-there/1022381/"
+      },
+      {
+        "id": "gold-coast-pacific-airshow-dates-20261208",
+        "date": "2026-12-08",
+        "headline": "PACIFIC AIRSHOW • Gold Coast dates confirmed for August 2027",
+        "summary": "The Pacific Airshow returns to Surfers Paradise from Friday 20 to Sunday 22 August 2027. The Queensland Government announced the dates on 8 December and said tickets were on sale. The announcement did not list the aircraft or flying times.",
+        "sourceLabel": "Queensland Government · 8 December announcement",
+        "sourceUrl": "https://statements.qld.gov.au/statements/106579"
       },
       {
         "id": "qantaslink-a220-pilot-dispute-20261207",
@@ -191,14 +199,6 @@
         "summary": "Airservices says controllers at Eastern Creek use 25 cameras to monitor Western Sydney International, with extra spacing between arrivals during the start-up phase. For the separate firefighting camera system, an officer continues to watch the airfield directly while Airservices and CASA finalise the camera arrangements. This is Airservices’ account; it does not announce an end to the start-up limits.",
         "sourceLabel": "Airservices Australia · digital aerodrome statement",
         "sourceUrl": "https://www.airservicesaustralia.com/facts-on-the-digital-aerodrome-service-at-western-sydney-international-airport/"
-      },
-      {
-        "id": "qantas-palau-second-weekly-launch-20261207",
-        "date": "2026-12-07",
-        "headline": "QANTAS • Second weekly Brisbane–Palau flight begins",
-        "summary": "The first extra flight from Brisbane to Koror ran on Wednesday 2 December. Qantas has scheduled Brisbane departures on Wednesdays and Saturdays, with returns from Koror on Thursdays and Sundays, through the end of March 2027.",
-        "sourceLabel": "Australian Aviation · service launch",
-        "sourceUrl": "https://australianaviation.com.au/2026/12/qantas-begins-extra-services-to-palau/"
       }
     ]
   }
