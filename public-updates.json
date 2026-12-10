@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-10T04:03:07.827Z",
+    "checkedAt": "2026-12-10T06:57:27.535Z",
     "entries": [
+      {
+        "id": "liquid-6925-am-20261210",
+        "date": "2026-12-10",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
+        "summary": "An Ohio listener logged Liquid Radio at 01:08 UTC on 10 December (12:08 pm in Sydney), heard Model 500 and Propaganda, and reported a station ID at 01:23 UTC. A second listener reported weak music later. Reception was reported in North America, not Australia.",
+        "sourceLabel": "HF Underground",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174201.msg527785.html"
+      },
       {
         "id": "weno-6925-usb-20261209",
         "date": "2026-12-09",
@@ -90,14 +98,6 @@
         "summary": "HamSCI welcomes receive-only listeners from 11 am Sunday 13 December to 10:59 am Wednesday 16 December Sydney time (13 December 00:00 to 15 December 23:59 UTC). A meteor trail can briefly reflect a distant radio signal. The event uses MSK144 digital signals around 28.145 and 50.260 MHz. Those are frequencies to try, not a guarantee of reception in Sydney.",
         "sourceLabel": "ARRL 3 December bulletin · links to HamSCI’s event guide",
         "sourceUrl": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio on a variable frequency near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His Hard-Core-DX report, posted on 3 December, describes Korean speech and brief music, with poor reception. The log does not specify the mode. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
