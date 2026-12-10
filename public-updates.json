@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-10T16:03:39.641Z",
+    "checkedAt": "2026-12-10T18:59:34.133Z",
     "entries": [
+      {
+        "id": "accc-australian-domestic-airfares-december-report-20261210",
+        "date": "2026-12-10",
+        "headline": "AUSTRALIAN AIRLINES • September fares rose as seat capacity fell",
+        "summary": "The ACCC’s December report found that domestic passenger numbers rose 2.6% in September from a year earlier, while airlines offered 1.3% fewer seats. Average fare revenue per passenger rose 5.8% after inflation. The ACCC cited major sporting events and school holidays as factors lifting demand.",
+        "sourceLabel": "ACCC · domestic airline competition update",
+        "sourceUrl": "https://www.accc.gov.au/media-release/domestic-airfares-rose-in-september-with-strong-event-driven-demand"
+      },
       {
         "id": "gold-coast-airport-overnight-works-h59-20261210",
         "date": "2026-12-10",
@@ -191,14 +199,6 @@
         "summary": "The Federal Court approved the $105 million settlement on 7 December, without an admission of liability. Echo Law says eligible registered members will receive an estimate by 22 January 2027, with payments expected in early 2027. Registration has closed.",
         "sourceLabel": "Echo Law settlement update",
         "sourceUrl": "https://www.echolaw.com.au/qantas/"
-      },
-      {
-        "id": "airservices-wsi-digital-tower-response-20261207",
-        "date": "2026-12-07",
-        "headline": "WESTERN SYDNEY AIRPORT • Airservices explains how the digital tower operates",
-        "summary": "Airservices says controllers at Eastern Creek use 25 cameras to monitor Western Sydney International, with extra spacing between arrivals during the start-up phase. For the separate firefighting camera system, an officer continues to watch the airfield directly while Airservices and CASA finalise the camera arrangements. This is Airservices’ account; it does not announce an end to the start-up limits.",
-        "sourceLabel": "Airservices Australia · digital aerodrome statement",
-        "sourceUrl": "https://www.airservicesaustralia.com/facts-on-the-digital-aerodrome-service-at-western-sydney-international-airport/"
       }
     ]
   }
