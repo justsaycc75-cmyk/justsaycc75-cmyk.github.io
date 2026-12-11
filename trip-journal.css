@@ -1,0 +1,19 @@
+
+.cruise-journal {--paper:#101b18;--muted:#bbccc1;--ink:#eff8ef;--accent:#c5f880;max-width:1060px;margin-inline:auto;color:var(--ink)}
+.cruise-journal a {color:var(--accent);text-underline-offset:.2em}
+.cruise-journal .cruise-hero {padding:clamp(22px,5vw,52px);border:1px solid #385345;border-radius:24px;background:radial-gradient(ellipse at top right,#2c4834,#14241e 68%);margin-block:18px 24px}
+.cruise-journal h1 {font-size:clamp(2rem,5.5vw,3.55rem);line-height:1.08;margin:.3em 0}
+.cruise-journal .cruise-kicker {color:var(--accent);font-size:.84rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.cruise-journal .cruise-links {display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cruise-journal .cruise-links a {display:inline-block;border:1px solid #63816b;border-radius:12px;padding:10px 13px;text-decoration:none;font-weight:750}
+.cruise-journal .cruise-leg {padding:clamp(17px,4vw,32px);background:var(--paper);border:1px solid #314b3f;border-radius:18px;margin:0 0 18px;scroll-margin-top:100px;min-width:0}
+.cruise-journal .cruise-leg h2 {font-size:clamp(1.4rem,3vw,2rem);line-height:1.15;margin:.3em 0}
+.cruise-journal .cruise-leg .cruise-route,.cruise-journal .cruise-empty {color:var(--muted)}
+.cruise-journal .cruise-entry {margin-top:22px;border-top:1px solid #385345;padding-top:20px;overflow-wrap:anywhere}
+.cruise-journal .entry-photos {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:14px 0}
+.cruise-journal .entry-photos figure {margin:0;min-width:0}
+.cruise-journal .entry-photos img {width:100%;height:auto;max-height:510px;object-fit:contain;background:#0a120e;border-radius:12px}
+.cruise-journal .entry-photos figcaption {font-size:.9rem;color:var(--muted);padding-block:6px}
+.cruise-journal :focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+
+.trip-cover{margin:20px 0 0}.trip-cover img{display:block;width:auto;max-width:100%;max-height:340px;border-radius:14px;margin:auto;object-fit:contain}.trip-cover figcaption{text-align:center;color:var(--muted);font-size:.9rem;margin-top:8px}.cruise-journal .trip-leg{margin:0 0 1em}
