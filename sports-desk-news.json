@@ -15,7 +15,14 @@
       "https://golf.com.au/news/wtgl-run-delays-lees-decision-on-immediate-future",
       "https://golf.com.au/news/australian-celebrities-set-to-take-on-moonah-links",
       "https://golf.com.au/news/emerging-us-talent-added-to-vic-pga-field"
-    ]
+    ],
+    "photo": {
+      "url": "https://static.golf.com.au/clubs/1000/uploads/news/2026_vic_pga_fri_4201.jpg",
+      "alt": "A golfer watches his shot after swinging at the Victorian PGA Championship",
+      "caption": "Victorian PGA Championship, Round 2 at Moonah Links",
+      "credit": "Golf Australia",
+      "sourceUrl": "https://golf.com.au/news/three-way-lead-after-low-scoring-day-at-vic-pga"
+    }
   },
   "supercars": {
     "headline": "Alice Buckley lands a new Commodore for Super2",

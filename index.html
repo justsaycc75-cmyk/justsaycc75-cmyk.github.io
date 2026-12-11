@@ -272,6 +272,8 @@
 #homepage-sports-desk :is(#nfl-news-feature,#epl-news-feature) .desk-photo img{object-fit:contain;background:#0b1119}
 #homepage-sports-desk :is(#nfl-news-feature,#epl-news-feature) .desk-photo [hidden]{display:none}
 #homepage-sports-desk #golf-tournament .desk-photo img{object-position:50% 56%}
+#homepage-sports-desk #golf-tournament .desk-photo[hidden]{display:none!important}
+#homepage-sports-desk #golf-tournament [data-golf-story-photo] img{object-fit:contain;object-position:center;background:#0b1119}
 #homepage-sports-desk #live-supercars-next .desk-photo img{object-position:50% 64%}
 #homepage-sports-desk .desk-photo figcaption{font-size:.76rem;line-height:1.45;margin:7px 0 0;color:#b9c9d7}
 #homepage-sports-desk :is(#golf-tournament,#live-supercars-next,#nrl-daily-news,#nfl-news-feature,#epl-news-feature) :is(.desk-photo,.desk-inline) a{display:inline;padding:0;margin:0;border:0;border-radius:0;background:none;color:#c5e1fa;font:inherit;text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
@@ -1052,6 +1054,58 @@
     supercars: /^(?:[\w-]+\.)?(?:supercars\.com|nascar\.com|speedcafe\.com|motorsport\.com)$/
   };
   const dateLabel = new Intl.DateTimeFormat('en-AU', { dateStyle:'long', timeZone:'Australia/Sydney' });
+  const golfPanel = document.getElementById('golf-tournament');
+  const venuePhoto = golfPanel?.querySelector('[data-feature-current] .golf-panel-head .desk-photo');
+  const photoHosts = /^(?:upload\.wikimedia\.org|pga-tour-res\.cloudinary\.com)$/;
+  const photoPages = /^(?:commons\.wikimedia\.org)$/;
+  const safePhotoUrl = (raw, extra) => {
+    if (typeof raw !== 'string' || !raw.trim()) return null;
+    try {
+      const url = new URL(raw);
+      return url.protocol === 'https:' && !url.username && !url.password && !url.port &&
+        (allowed.golf.test(url.hostname) || extra.test(url.hostname)) ? url : null;
+    } catch { return null; }
+  };
+  function setGolfStoryPhoto(photo, block, version) {
+    if (!golfPanel) return;
+    const resetPhoto = () => {
+      golfPanel.querySelectorAll('[data-golf-story-photo]').forEach(node => node.remove());
+      if (venuePhoto) venuePhoto.hidden = false;
+    };
+    resetPhoto(); // Never carry the previous headline's photo into the new story.
+    if (!photo || !['alt','caption','credit'].every(key => typeof photo[key] === 'string' && photo[key].trim())) return;
+    const src = safePhotoUrl(photo.url, photoHosts), creditUrl = safePhotoUrl(photo.sourceUrl, photoPages);
+    if (!src || !creditUrl) return;
+    const probe = new Image();
+    probe.onload = () => {
+      if (block.dataset.storyVersion !== version || probe.naturalWidth < 720 || probe.naturalHeight < 360) return;
+      const slots = golfPanel.querySelectorAll('[data-feature-current] .golf-panel-head, [data-feature-next].golf-panel-head');
+      if (!slots.length) return;
+      for (const slot of slots) {
+        const figure = document.createElement('figure'), img = document.createElement('img');
+        const caption = document.createElement('figcaption'), credit = document.createElement('a');
+        figure.className = 'golf-photo desk-photo';
+        figure.dataset.golfStoryPhoto = '';
+        img.alt = photo.alt;
+        img.width = 960;
+        img.height = 540;
+        img.decoding = 'async';
+        img.addEventListener('error', () => {
+          if (block.dataset.storyVersion === version) resetPhoto();
+        }, { once:true });
+        img.src = src.href;
+        credit.href = creditUrl.href;
+        credit.target = '_blank';
+        credit.rel = 'noopener noreferrer';
+        credit.textContent = photo.credit;
+        caption.append(photo.caption + ' · Photo: ', credit);
+        figure.append(img, caption);
+        slot.append(figure);
+      }
+      if (venuePhoto) venuePhoto.hidden = true;
+    };
+    probe.src = src.href;
+  }
   let pending = false;
   async function refresh() {
     if (pending || document.hidden) return;
@@ -1079,6 +1133,7 @@
         link.textContent = 'Read the report at ' + item.source + ' ↗';
         block.dataset.storyVersion = String(updated);
         block.hidden = false;
+        if (key === 'golf') setGolfStoryPhoto(item.photo, block, String(updated));
       }
     } catch { /* Keep the last verified on-screen story. */ }
     finally { pending = false; }
