@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-11T06:58:43Z",
+    "checkedAt": "2026-12-11T16:01:30Z",
     "entries": [
+      {
+        "id": "sternradio-6940-am-6947-drm-20261211",
+        "date": "2026-12-11",
+        "headline": "PIRATE LOG • Sternradio tests AM stereo and digital side by side",
+        "summary": "Sternradio reported transmitting AM stereo on 6940 kHz and digital DRM on 6947 kHz from 14:45 UTC on 11 December (1:45 am Sydney on 12 December). US listeners heard the AM programme but reported no digital decode, and the operator said they stopped the DRM portion. This was a test, not a schedule or an Australian reception report.",
+        "sourceLabel": "HF Underground · station post and firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174290.0.html"
+      },
+      {
+        "id": "vexis-radio-6930-usb-20261211",
+        "date": "2026-12-11",
+        "headline": "PIRATE LOG • Vexis Radio heard on 6930 kHz USB",
+        "summary": "A listener logged music from 12:56 UTC on 11 December (11:56 pm Sydney) and a spoken Vexis Radio identification at 13:00 UTC. A listener in Jacksonville, Florida, reported hearing the station identify a minute later. These are past reception reports, not a schedule or a confirmed Australian catch.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174285.0.html"
+      },
       {
         "id": "copycat-6965-usb-20261211",
         "date": "2026-12-11",
@@ -82,22 +98,6 @@
         "summary": "HF Underground contributor Kris logged E11 on 12385 kHz USB at 0645 UTC on 8 December (5:45 pm Sydney), using the University of Twente receiver and reporting an S7 signal. The dated entry also notes a recording-server error. This is a past overseas reception log, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
-      },
-      {
-        "id": "ret-world-service-wrmi-dec2026",
-        "date": "2026-12-07",
-        "headline": "ON AIR • RET World Service schedules December radio documentaries on WRMI",
-        "summary": "Producer Jim Salmon says WRMI in Florida will air the new series on 9395 kHz on Tuesdays throughout December at 01:00 UTC (noon Sydney), starting 8 December Sydney time. The series covers topics including the BBC Shipping Forecast and offshore radio. Listeners can also use the RET World Service website. These are scheduled transmissions, not confirmed reception in Australia.",
-        "sourceLabel": "The SWLing Post · announcement from producer Jim Salmon",
-        "sourceUrl": "https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
