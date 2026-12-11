@@ -188,6 +188,11 @@
     if (christmasFeature) {
       christmasFeature.hidden = phase(christmas,day) === 'past';
       byId('christmas-cruise-status').textContent = current.includes(christmas) ? 'Current Trip · Royal Princess' : 'Sails Friday 18 December';
+      const oldChristmasMention = document.querySelector('#fresh a[href="journeys.html#trip-eden-new-zealand"]')?.closest('li');
+      if (oldChristmasMention) oldChristmasMention.hidden = christmasFeature.hidden;
+      const worldPreview = document.querySelector('.world-cruise-teaser');
+      const world = trips.find(t => t.id === 'trip-grand-world-odyssey');
+      if (worldPreview && world) worldPreview.style.display = phase(world,day) === 'upcoming' ? '' : 'none';
       const entry = current.find(t => t !== christmas);
       const feature = byId('current-cruise-feature');
       feature.hidden = !entry;
