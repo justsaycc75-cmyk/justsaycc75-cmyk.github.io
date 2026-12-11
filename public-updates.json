@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-11T03:57:44.252Z",
+    "checkedAt": "2026-12-11T06:58:43Z",
     "entries": [
       {
         "id": "copycat-6965-usb-20261211",
@@ -44,28 +44,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174224.msg527821.html"
       },
       {
-        "id": "liquid-6925-am-20261210",
+        "id": "euphonia-6950-am-20261210",
         "date": "2026-12-10",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "An Ohio listener logged Liquid Radio at 01:08 UTC on 10 December (12:08 pm in Sydney), heard Model 500 and Propaganda, and reported a station ID at 01:23 UTC. A second listener reported weak music later. Reception was reported in North America, not Australia.",
-        "sourceLabel": "HF Underground",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174201.msg527785.html"
-      },
-      {
-        "id": "copycat-6955-usb-20261209-late",
-        "date": "2026-12-09",
-        "headline": "PIRATE LOG • Copycat Radio returns with 1960s music on 6955 kHz USB",
-        "summary": "Tony Pavick in Hope, British Columbia, reported Copycat Radio from 2355 UTC on 9 December (10:55 am Sydney on 10 December), with music by the Rolling Stones, Van Morrison and the Turtles, plus a station identification. A New Hampshire listener later logged a slow-scan television image at 0024 UTC and Morse at 0026 UTC. These are past North American reception logs, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174200.0.html"
-      },
-      {
-        "id": "weno-6925-usb-20261209",
-        "date": "2026-12-09",
-        "headline": "PIRATE LOG • WENO plays Brian Eno on 6925 kHz USB",
-        "summary": "A listener on Cape Cod heard Brian Eno and David Byrne at 1405 UTC on 9 December (1:05 am Sydney on 10 December). Listeners in Florida and using a Pennsylvania receiver heard the WENO identification at 1428 UTC; the Florida listener logged sign-off at 1440 UTC. These were past US reception reports, not a schedule or evidence of reception in Australia.",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6950 kHz AM",
+        "summary": "Listeners in Ontario, Ohio and Massachusetts reported Radio Free Euphonia on 6950 kHz AM on 10 December. The Ontario log begins at 2120 UTC (8:20 am Sydney on 11 December) and records a station ID at 2124 UTC, with Bob Marley and later Crowded House among the music. These are past North American reception reports, not a listening schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174182.msg527736.html"
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174246.0.html"
       },
       {
         "id": "warm-shortwave-gold-weekend-20261208",
@@ -84,6 +68,22 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174144.0.html"
       },
       {
+        "id": "arirang-unidentified-relay-9090-20261208",
+        "date": "2026-12-08",
+        "headline": "UNUSUAL SIGNAL • Arirang programming reported on 9090 kHz",
+        "summary": "Ron Howard reported hearing Arirang Radio programming in English on 9090 kHz from 0557–0559 UTC on 8 December (4:57–4:59 pm Sydney), using a receiver in Oita, Japan. A Hard-Core-DX discussion posted on 10 December quotes his report. No station identification was heard, and neither the relay operator nor the mode is confirmed. This is a past Japanese-receiver log, not evidence of Australian reception or a new schedule.",
+        "sourceLabel": "Hard-Core-DX · Ron Howard reception report and follow-up",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68362.html"
+      },
+      {
+        "id": "e11-12385-usb-20261208",
+        "date": "2026-12-08",
+        "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB through Twente",
+        "summary": "HF Underground contributor Kris logged E11 on 12385 kHz USB at 0645 UTC on 8 December (5:45 pm Sydney), using the University of Twente receiver and reporting an S7 signal. The dated entry also notes a recording-server error. This is a past overseas reception log, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
+      },
+      {
         "id": "ret-world-service-wrmi-dec2026",
         "date": "2026-12-07",
         "headline": "ON AIR • RET World Service schedules December radio documentaries on WRMI",
@@ -92,12 +92,12 @@
         "sourceUrl": "https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/"
       },
       {
-        "id": "bangalore-poacher-6930-20261206",
-        "date": "2026-12-06",
-        "headline": "NUMBERS-STYLE PIRATE • Bangalore Poacher logged on 6930 kHz USB",
-        "summary": "A Maryland listener logged the sign-on at 21:49 UTC on 6 December (8:49 am Sydney on 7 December). Listeners in Ontario and Ohio heard spoken number groups, a tune associated with the Lincolnshire Poacher and brief Morse. This was logged as a North American pirate broadcast, not as a confirmed clandestine service or a Sydney reception.",
-        "sourceLabel": "HF Underground · first-hand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174050.0.html"
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · JRX dated listening report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
