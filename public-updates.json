@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-11T01:01:53.012Z",
+    "checkedAt": "2026-12-11T03:57:44.252Z",
     "entries": [
       {
         "id": "copycat-6965-usb-20261211",
@@ -10,6 +10,14 @@
         "summary": "A listener in British Columbia logged Copycat Radio starting on 6960 kHz at 00:00 UTC on 11 December (11 am Sydney) and moving to 6965 kHz during a song. Another listener using a Utah receiver reported Morse and spoken station IDs. These were North American reception reports, not an Australian catch or future schedule.",
         "sourceLabel": "HF Underground · firsthand listener reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174251.msg527880.html"
+      },
+      {
+        "id": "liquid-radio-6955-am-20261210",
+        "date": "2026-12-10",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
+        "summary": "A Maryland listener tuned in at 22:55 UTC on 10 December (9:55 am Sydney on 11 December) and heard the station identify two minutes later. An Ohio listener heard another ID and then Orbital’s Last Thing at 01:13 UTC. This was separate from the earlier 6925 kHz log. Both reports were from North America, not Australia.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174247.0.html"
       },
       {
         "id": "unidentified-6935-am-20261210",
@@ -90,20 +98,20 @@
         "summary": "A Maryland listener logged the sign-on at 21:49 UTC on 6 December (8:49 am Sydney on 7 December). Listeners in Ontario and Ohio heard spoken number groups, a tune associated with the Lincolnshire Poacher and brief Morse. This was logged as a North American pirate broadcast, not as a confirmed clandestine service or a Sydney reception.",
         "sourceLabel": "HF Underground · first-hand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174050.0.html"
-      },
-      {
-        "id": "e11-7850-usb-20261206",
-        "date": "2026-12-06",
-        "headline": "NUMBERS LOG • E11 reported on 7850 kHz USB through a Twente receiver",
-        "summary": "HF Underground contributor Kris reported receiving E11 on 7850 kHz USB at 0600 UTC on 6 December (5 pm Sydney), using the University of Twente receiver. The dated log records an S7 signal. This is a past overseas reception report, not a fresh transmission announcement, a listening schedule or evidence that the signal reached Australia.",
-        "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-10T18:59:34.133Z",
+    "checkedAt": "2026-12-11T03:57:44.252Z",
     "entries": [
+      {
+        "id": "melbourne-airport-international-summer-qatar-20261210",
+        "date": "2026-12-10",
+        "headline": "MELBOURNE AIRPORT • Qatar adds flights as international travel grows",
+        "summary": "Melbourne Airport says Qatar Airways is adding a third daily Doha flight and a daily Melbourne–Auckland return service this week. The airport forecasts more than 2.8 million international travellers across December and January, up 7% on last year, with more than 50,000 expected on Friday 8 January.",
+        "sourceLabel": "Melbourne Airport · 10 December announcement",
+        "sourceUrl": "https://melbourneairport.com.au/corporate/melbourne-airport-set-for-busiest-international-summer-on-record"
+      },
       {
         "id": "accc-australian-domestic-airfares-december-report-20261210",
         "date": "2026-12-10",
@@ -191,14 +199,6 @@
         "summary": "The ATSB’s final report on the 31 March accident at Yorke Island (Masig) says the helicopter struck the ground during an emergency landing shortly after take-off. Investigators could not determine why the engine lost power. They also found that the emergency beacon’s mounting prevented it from activating automatically, and urged operators to check their installations.",
         "sourceLabel": "ATSB · final investigation summary",
         "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-collision-terrain-after-power-loss-take"
-      },
-      {
-        "id": "qantas-flight-credit-settlement-approved-20261207",
-        "date": "2026-12-07",
-        "headline": "QANTAS • Court approves flight-credit settlement",
-        "summary": "The Federal Court approved the $105 million settlement on 7 December, without an admission of liability. Echo Law says eligible registered members will receive an estimate by 22 January 2027, with payments expected in early 2027. Registration has closed.",
-        "sourceLabel": "Echo Law settlement update",
-        "sourceUrl": "https://www.echolaw.com.au/qantas/"
       }
     ]
   }
