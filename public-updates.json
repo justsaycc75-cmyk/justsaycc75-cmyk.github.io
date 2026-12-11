@@ -102,8 +102,16 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-11T03:57:44.252Z",
+    "checkedAt": "2026-12-11T13:02:03Z",
     "entries": [
+      {
+        "id": "iasc-qantas-cathay-korea-codeshare-2026-12-11",
+        "date": "2026-12-11",
+        "headline": "QANTAS • Bid to expand Cathay Pacific codeshare to Seoul",
+        "summary": "Qantas has applied for 300 seats a week in each direction to expand its codeshare on Cathay Pacific flights between Hong Kong and Seoul Incheon. The application is still under consideration. It does not add a new nonstop flight from Australia.",
+        "sourceLabel": "International Air Services Commission",
+        "sourceUrl": "https://www.iasc.gov.au/cases/2026-dec/korea-11-december-2026"
+      },
       {
         "id": "melbourne-airport-international-summer-qatar-20261210",
         "date": "2026-12-10",
@@ -191,14 +199,6 @@
         "summary": "Flightradar24 recorded Qatar Airways’ 25th-anniversary retro Boeing 777, A7-BAC, landing at Kingsford Smith at 6:10 pm Sydney time on 8 December as VA4 from Doha. Qatar operates the extra daily service for Virgin Australia, bringing the two airlines’ combined Sydney–Doha schedule to three flights a day. Virgin lists the extra service through 28 March 2027.",
         "sourceLabel": "Flightradar24 · A7-BAC flight history",
         "sourceUrl": "https://www.flightradar24.com/data/aircraft/a7-bac"
-      },
-      {
-        "id": "atsb-masig-r44-final-20261208",
-        "date": "2026-12-08",
-        "headline": "ATSB FINAL REPORT • R44 lost engine power after take-off at Masig",
-        "summary": "The ATSB’s final report on the 31 March accident at Yorke Island (Masig) says the helicopter struck the ground during an emergency landing shortly after take-off. Investigators could not determine why the engine lost power. They also found that the emergency beacon’s mounting prevented it from activating automatically, and urged operators to check their installations.",
-        "sourceLabel": "ATSB · final investigation summary",
-        "sourceUrl": "https://www.atsb.gov.au/news/2026/r44-collision-terrain-after-power-loss-take"
       }
     ]
   }
