@@ -1,20 +1,24 @@
 {
-  "updatedAt": "2026-12-11T07:04:16.463Z",
-  "headline": "ASX 200 falls 2.4% as the Wall Street sell-off reaches Australia",
+  "updatedAt": "2026-12-12T06:00:07+11:00",
+  "headline": "Wall Street rebounds as oil tumbles, after ASX closes 2.4% lower",
   "paragraphs": [
-    "Australian shares followed Wall Street lower on Friday. The ASX 200 closed down 221.7 points, or about 2.4%, at 8,874.8. The major banks fell between 2.8% and 3.4%, so the selling went well beyond technology stocks.",
-    "In the Thursday US session, the S&P 500 fell 2.9%, the Dow 3.1% and the tech-heavy Nasdaq Composite 3.0%. November inflation eased to 3.7% but remained above the Fed’s goal. With the Fed having raised its target range to 4–4.25% the day before, investors had little reason to expect an early end to rate rises.",
-    "The US dollar strengthened as investors cut exposure to shares. The RBA’s Friday reference rate put the Australian dollar at 64.94 US cents, down from 65.91 on Thursday. A stronger US dollar and expectations of higher US rates also weighed on gold: Reuters put spot gold at US$3,650.53 a troy ounce, down 0.8% at 3:54 pm Sydney time.",
-    "Oil fell for a different reason. Reuters said political developments in Washington and Israel reduced some of the premium traders had been paying against supply disruptions. Brent futures were down 2.0% at US$88.38 a barrel at 2:36 pm Sydney time, with WTI down 2.16% at US$80.15. Those were trading quotes, not settlements."
+    "Australian shares took the full hit from Thursday’s Wall Street sell-off. The ASX 200 closed Friday down 221.7 points, or 2.4%, at 8,874.8, with the major banks falling alongside other sectors. Sydney had already closed by the time US shares started to recover.",
+    "On Friday in New York, the S&P 500 was up 0.74% and the Dow 0.48% at 11:53 am local time. The Nasdaq-100 was up 1.7% by early afternoon, according to the Financial Times, as chipmakers including Broadcom and Micron rebounded. Those are intraday readings, not closing results. November US inflation was still 3.7% and the Fed had just raised its target range to 4–4.25%, so the rebound did not erase the week’s rate worries.",
+    "The Australian dollar was worth 64.94 US cents at the RBA’s Friday reference rate, down from 65.91 on Thursday. Later in New York the US dollar gave back some of its gains and Treasury yields fell. Reuters reported spot gold recovering to US$3,712.45 a troy ounce at 3:37 am Saturday Sydney time, up 0.8% at that point after trading as low as US$3,641 earlier.",
+    "Oil moved the other way. The Wall Street Journal reported Brent futures down 5.7% to US$85 a barrel and US WTI down 5.8% to US$77.15 in its 5:50 am Saturday Sydney update. Reuters linked the fall in part to a US House vote on the Iran war and a change of government in Israel, which eased some fears of supply disruption. Cheaper crude helped US airlines but weighed on energy shares."
   ],
   "sources": [
     {
       "label": "The Australian: Friday ASX close",
-      "url": "https://www.theaustralian.com.au/business/asx-falls-most-since-march-as-wall-street-rout-spreads/news-story/5b8c7f5ab62ae93e9b729529b346c0d3"
+      "url": "https://www.theaustralian.com.au/business/markets/woolworths-in-restocking-drive-amid-cyberattack-asx-to-fall-after-dows-1400point-slump/live-coverage/c6b447a9f660f6d004604e21a07d813d"
     },
     {
-      "label": "AP: Thursday US share market closes",
-      "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+      "label": "Reuters: Friday Wall Street intraday",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
+      "label": "Financial Times: Nasdaq-100 rebound",
+      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf"
     },
     {
       "label": "US Bureau of Labor Statistics: November CPI",
@@ -25,20 +29,16 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "label": "RBA: Friday AUD exchange rate",
+      "label": "RBA: Friday AUD reference rate",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
-    },
-    {
-      "label": "Reuters: US dollar and AUD",
-      "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/"
     },
     {
       "label": "Reuters: Friday spot gold",
       "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/"
     },
     {
-      "label": "Reuters: Friday Brent and WTI futures",
-      "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+      "label": "The Wall Street Journal: Friday Brent and WTI futures",
+      "url": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0"
     }
   ]
 }
