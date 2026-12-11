@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-10T22:00:03.462Z",
+    "checkedAt": "2026-12-11T01:01:53.012Z",
     "entries": [
+      {
+        "id": "copycat-6965-usb-20261211",
+        "date": "2026-12-11",
+        "headline": "PIRATE LOG • Copycat Radio shifts to 6965 kHz USB",
+        "summary": "A listener in British Columbia logged Copycat Radio starting on 6960 kHz at 00:00 UTC on 11 December (11 am Sydney) and moving to 6965 kHz during a song. Another listener using a Utah receiver reported Morse and spoken station IDs. These were North American reception reports, not an Australian catch or future schedule.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174251.msg527880.html"
+      },
       {
         "id": "unidentified-6935-am-20261210",
         "date": "2026-12-10",
@@ -90,14 +98,6 @@
         "summary": "HF Underground contributor Kris reported receiving E11 on 7850 kHz USB at 0600 UTC on 6 December (5 pm Sydney), using the University of Twente receiver. The dated log records an S7 signal. This is a past overseas reception report, not a fresh transmission announcement, a listening schedule or evidence that the signal reached Australia.",
         "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
-      },
-      {
-        "id": "hamsci-geminids-listening-20261203",
-        "date": "2026-12-03",
-        "headline": "LISTENING EVENT • Try meteor scatter during the Geminids",
-        "summary": "HamSCI welcomes receive-only listeners from 11 am Sunday 13 December to 10:59 am Wednesday 16 December Sydney time (13 December 00:00 to 15 December 23:59 UTC). A meteor trail can briefly reflect a distant radio signal. The event uses MSK144 digital signals around 28.145 and 50.260 MHz. Those are frequencies to try, not a guarantee of reception in Sydney.",
-        "sourceLabel": "ARRL 3 December bulletin · links to HamSCI’s event guide",
-        "sourceUrl": "https://www.arrl.org/arrlletterissue?issue=2026-12-03"
       }
     ]
   },
