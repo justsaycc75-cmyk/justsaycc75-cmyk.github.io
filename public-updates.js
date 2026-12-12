@@ -27,7 +27,7 @@
   const photoFrame = document.querySelector('#aviation-updates [data-aviation-lead-photo]');
   const photoCredit = document.querySelector('#aviation-updates [data-aviation-photo-credit]');
   const photoImage = photoFrame?.querySelector('img');
-  let photoSignature;
+  let photoSignature, photoTries = 0, photoRetry = false;
   const allowlistedUrl = (value, hosts, path) => {
     const safe = safeUrl(value);
     if (!safe) return '';
@@ -38,8 +38,14 @@
     if (!photoFrame || !photoImage || !photoCredit) return;
     const photo = lead.photo;
     const signature = JSON.stringify([lead.id, photo]);
-    if (signature === photoSignature) return;
-    photoSignature = signature;
+    if (signature !== photoSignature) {
+      photoSignature = signature;
+      photoTries = 0;
+      photoRetry = true;
+      photoImage.onerror = null;
+    }
+    if (!photoRetry || photoTries >= 3) return;
+    photoRetry = false;
     photoFrame.hidden = photoCredit.hidden = true; // No stale photo on a new headline.
     const valid = photo && str(photo.alt, 180) && str(photo.caption, 220) &&
       str(photo.credit, 100) && str(photo.license, 60);
@@ -48,7 +54,9 @@
     const credit = allowlistedUrl(photo.sourceUrl, ['commons.wikimedia.org'], '/wiki/File:');
     const license = allowlistedUrl(photo.licenseUrl, ['creativecommons.org'], '/licenses/');
     if (!src || !credit || !license) return;
+    photoTries++;
     const loaded = new Image();
+    loaded.onerror = () => { if (signature === photoSignature) photoRetry = true; };
     loaded.onload = () => {
       if (signature !== photoSignature || loaded.naturalWidth < 720 || loaded.naturalHeight < 360) return;
       const link = (href, label) => {
@@ -60,13 +68,17 @@
         return a;
       };
       photoImage.alt = photo.alt;
+      photoImage.onerror = () => {
+        if (signature !== photoSignature) return;
+        photoFrame.hidden = photoCredit.hidden = true;
+        photoRetry = true;
+      };
       photoImage.src = src;
       photoCredit.replaceChildren(photo.caption + ' · ', link(credit, photo.credit), ' · ', link(license, photo.license));
       photoFrame.hidden = photoCredit.hidden = false;
     };
     loaded.src = src;
   }
-  photoImage?.addEventListener('error', () => { photoFrame.hidden = photoCredit.hidden = true; });
   function update(view, panel) {
     if (!panel || !Array.isArray(panel.entries)) return;
     const stamp = Date.parse(panel.checkedAt);

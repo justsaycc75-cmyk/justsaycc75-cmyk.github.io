@@ -574,8 +574,8 @@
       </ol>
     </article>
     <aside class="intel-visual" style="align-self:start" aria-label="More aviation sources">
-      <div class="intel-image-frame" data-aviation-lead-photo style="flex:0 0 auto"><img src="assets/live-now/qantas-747-sydney.webp" alt="Qantas Boeing 747-400 climbing away from Sydney Airport" width="1200" height="600" loading="lazy" decoding="async" style="height:auto;aspect-ratio:2 / 1;object-fit:contain"></div>
-      <div class="intel-visual-caption"><small data-aviation-photo-credit>Archive photo: <a href="https://commons.wikimedia.org/wiki/File:Qantas_Boeing_747-400_(VH-OEG)_climbs_after_take_off_at_Sydney_Airport.jpg" target="_blank" rel="noopener noreferrer">Damien Aiello</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · cropped</small><strong>AVIATION SOURCES</strong><p>Official aviation news, published reports and a separate live map for public flight tracking.</p>
+      <div class="intel-image-frame" data-aviation-lead-photo hidden style="flex:0 0 auto"><img alt="" width="1200" height="600" loading="lazy" decoding="async" style="height:auto;aspect-ratio:2 / 1;object-fit:contain"></div>
+      <div class="intel-visual-caption"><small data-aviation-photo-credit hidden></small><strong>AVIATION SOURCES</strong><p>Official aviation news, published reports and a separate live map for public flight tracking.</p>
       <p><a href="https://www.atsb.gov.au/atsb-news" target="_blank" rel="noopener noreferrer">ATSB news and safety reports ↗</a></p>
       <p><a href="https://engage.airservicesaustralia.com/western-sydney-airport" target="_blank" rel="noopener noreferrer">Western Sydney Airport flight paths ↗</a></p>
       <p><a href="https://www.flightradar24.com/" target="_blank" rel="noopener noreferrer">Live flight map ↗</a></p></div>
@@ -852,7 +852,7 @@
   </div>
 </div></section>
 
-</main><footer class="footer"><div class="wrap footer-grid"><span>© My Retirement Page</span><span>Music, travel, wine, sport, radio — and time to enjoy it.</span></div> <a href="privacy.html" style="font-size:.78em;opacity:.8">Visitor privacy</a></footer><script src="script.js?v=20261007-artist-cycle-244"></script><script src="front.js?v=20261209-travel-albums"></script><script src="public-updates.js?v=20261212-aviation-photo"></script><script src="live-now.js?v=iss-sydney-local-20261125"></script><script src="sports-rounds.js?v=20261204-finish-time"></script><script src="live-today-extras.js?v=20261204-final-window"></script>
+</main><footer class="footer"><div class="wrap footer-grid"><span>© My Retirement Page</span><span>Music, travel, wine, sport, radio — and time to enjoy it.</span></div> <a href="privacy.html" style="font-size:.78em;opacity:.8">Visitor privacy</a></footer><script src="script.js?v=20261007-artist-cycle-244"></script><script src="front.js?v=20261209-travel-albums"></script><script src="public-updates.js?v=20261212-photo-retry"></script><script src="live-now.js?v=iss-sydney-local-20261125"></script><script src="sports-rounds.js?v=20261204-finish-time"></script><script src="live-today-extras.js?v=20261204-final-window"></script>
 <script>
 (()=>{
  'use strict';
@@ -1066,8 +1066,16 @@
         (allowed.golf.test(url.hostname) || extra.test(url.hostname)) ? url : null;
     } catch { return null; }
   };
+  let golfPhotoVersion, golfPhotoTries = 0, golfPhotoRetry = false;
   function setGolfStoryPhoto(photo, block, version) {
     if (!golfPanel) return;
+    if (version !== golfPhotoVersion) {
+      golfPhotoVersion = version;
+      golfPhotoTries = 0;
+      golfPhotoRetry = true;
+    }
+    if (!golfPhotoRetry || golfPhotoTries >= 3) return;
+    golfPhotoRetry = false;
     const resetPhoto = () => {
       golfPanel.querySelectorAll('[data-golf-story-photo]').forEach(node => node.remove());
       if (venuePhoto) venuePhoto.hidden = false;
@@ -1076,7 +1084,9 @@
     if (!photo || !['alt','caption','credit'].every(key => typeof photo[key] === 'string' && photo[key].trim())) return;
     const src = safePhotoUrl(photo.url, photoHosts), creditUrl = safePhotoUrl(photo.sourceUrl, photoPages);
     if (!src || !creditUrl) return;
+    golfPhotoTries++;
     const probe = new Image();
+    probe.onerror = () => { if (block.dataset.storyVersion === version) golfPhotoRetry = true; };
     probe.onload = () => {
       if (block.dataset.storyVersion !== version || probe.naturalWidth < 720 || probe.naturalHeight < 360) return;
       const slots = golfPanel.querySelectorAll('[data-feature-current] .golf-panel-head, [data-feature-next].golf-panel-head');
@@ -1091,7 +1101,10 @@
         img.height = 540;
         img.decoding = 'async';
         img.addEventListener('error', () => {
-          if (block.dataset.storyVersion === version) resetPhoto();
+          if (block.dataset.storyVersion === version) {
+            resetPhoto();
+            golfPhotoRetry = true;
+          }
         }, { once:true });
         img.src = src.href;
         credit.href = creditUrl.href;
@@ -1123,7 +1136,11 @@
         if (url.protocol !== 'https:' || url.username || url.password || !allowed[key]?.test(url.hostname)) continue;
         if (!/^\d{4}-\d{2}-\d{2}$/.test(item.publishedDate)) continue;
         const day = new Date(item.publishedDate + 'T00:00:00Z'), updated = Date.parse(item.updatedAt);
-        if (!Number.isFinite(+day) || day.toISOString().slice(0,10) !== item.publishedDate || !Number.isFinite(updated) || updated <= (Number(block.dataset.storyVersion) || 0)) continue;
+        if (!Number.isFinite(+day) || day.toISOString().slice(0,10) !== item.publishedDate || !Number.isFinite(updated) || updated < (Number(block.dataset.storyVersion) || 0)) continue;
+        if (updated === Number(block.dataset.storyVersion)) {
+          if (key === 'golf') setGolfStoryPhoto(item.photo, block, String(updated));
+          continue;
+        }
         block.querySelector('h3').textContent = item.headline;
         block.querySelector('[data-desk-story-summary]').textContent = item.summary;
         const time = block.querySelector('time'), link = block.querySelector('a');
