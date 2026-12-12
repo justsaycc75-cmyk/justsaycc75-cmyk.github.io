@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-12T18:00:39+11:00",
-  "headline": "Brent falls 6% as US tech rebounds and the Dow slips",
+  "updatedAt": "2026-12-12T19:05:59Z",
+  "headline": "Nasdaq-100 reshuffle follows Friday’s rebound; Brent stays below US$85",
   "paragraphs": [
-    "The weekend edition reflects Friday’s final share-market results, not a new Saturday session. The ASX 200 finished down 2.44% at 8,874.8 after Thursday’s US sell-off. Sydney was already closed when US technology shares started to recover.",
-    "In New York, the S&P 500 closed up 0.3% at 7,066.17 and the Nasdaq Composite rose 1.1% to 23,587.96 as tech selling eased. The Dow reversed its earlier gain and finished down 0.3% at 48,993.88. The S&P 500 still lost 3.2% for the week, and Reuters reported that talk of further Fed rate increases helped take the edge off Friday’s rebound.",
-    "The Reserve Bank’s Friday reference rate put the Australian dollar at 64.94 US cents, down from 65.91 on Thursday. Later, the US dollar and Treasury yields eased. Reuters put spot gold at US$3,726.90 per troy ounce at 2:03 pm New York time, up 1.2% at that point after an earlier dip to US$3,641. That was a spot quote, not a settlement.",
-    "Brent futures settled 6% lower at US$84.77 a barrel and US WTI fell 5.75% to US$77.20. Reuters linked the drop to easing concerns about Middle East oil supply. Cheaper crude helped airline shares as the broader US market finished mixed."
+    "Markets are shut for the weekend. These are the latest available figures from Friday 11 December, not fresh Sunday prices. The ASX 200 fell 2.44% to 8,874.8 after Thursday’s US sell-off; Sydney had closed before US tech shares recovered on Friday.",
+    "The Nasdaq-100 rebounded 1.28% to 26,312.85. The broader S&P 500 gained 0.3% to 7,066.17, while the Dow slipped 0.3% to 48,993.88. After Friday’s close, Nasdaq announced five additions and five removals for 21 December. AI company Anthropic is among those joining, while CoreWeave will leave. The reshuffle was announced after trading and does not explain Friday’s rebound.",
+    "The Reserve Bank’s Friday reference rate put the Australian dollar at 64.94 US cents, down from 65.91 the day before. The US dollar and Treasury yields eased later in New York, and Reuters put spot gold at US$3,726.90 an ounce at 2:03 pm local time, up 1.2% at that point. That was a spot quote, not a settlement.",
+    "Brent futures settled near 6% lower at US$84.77 a barrel and WTI fell 5.75% to US$77.20. Reuters linked the slide to rising inventories, weaker demand concerns and hopes of easing tensions over Iran. The price drop helped US airlines, but it did not confirm a return to normal oil flows."
   ],
   "sources": [
     {
-      "label": "ASX: Friday Australian market close",
-      "url": "https://www.asx.com.au/?s=t&t=uniforms"
+      "label": "Friday ASX 200 close and weekly figures",
+      "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026"
     },
     {
       "label": "Associated Press: Friday Wall Street closes",
@@ -31,6 +31,14 @@
     {
       "label": "Reuters: Brent and WTI settlements",
       "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+    },
+    {
+      "label": "Friday Nasdaq-100 close (Nasdaq via FRED)",
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+    },
+    {
+      "label": "Nasdaq: 21 December index changes",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
     }
   ]
 }
