@@ -1,13 +1,14 @@
 {
   "version": 1,
   "golf": {
-    "headline": "Florimo, McDade and Rankin share Victorian PGA lead",
-    "summary": "Will Florimo shot 65, Connor McDade 66 and Brett Rankin 66 to reach 10 under after Friday’s second round at Moonah Links. Defending champion Marc Leishman was three strokes back after a 67.",
-    "source": "Golf Australia",
-    "sourceUrl": "https://golf.com.au/news/three-way-lead-after-low-scoring-day-at-vic-pga",
+    "headline": "Guillamoundeguy takes a two-shot lead in Mauritius",
+    "summary": "Oihan Guillamoundeguy birdied the last for a second-round 66 to reach 15 under at Mont Choisy. Julien Sale and George Coetzee were two strokes back.",
+    "source": "DP World Tour",
+    "sourceUrl": "https://app.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/",
     "publishedDate": "2026-12-11",
-    "updatedAt": "2026-12-11T19:05:14Z",
+    "updatedAt": "2026-12-12T07:00:02Z",
     "recentUrls": [
+      "https://app.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/",
       "https://golf.com.au/news/three-way-lead-after-low-scoring-day-at-vic-pga",
       "https://legacy.europeantour.com/dpworld-tour/news/articles/detail/afraasia-bank-mauritius-open-2027-day-one-digest/",
       "https://golf.com.au/news/birdie-barrage-earns-barbieri-warren-vic-pga-lead",
@@ -17,21 +18,22 @@
       "https://golf.com.au/news/emerging-us-talent-added-to-vic-pga-field"
     ],
     "photo": {
-      "url": "https://static.golf.com.au/clubs/1000/uploads/news/2026_vic_pga_fri_4201.jpg",
-      "alt": "A golfer watches his shot after swinging at the Victorian PGA Championship",
-      "caption": "Victorian PGA Championship, Round 2 at Moonah Links",
-      "credit": "Golf Australia",
-      "sourceUrl": "https://golf.com.au/news/three-way-lead-after-low-scoring-day-at-vic-pga"
+      "url": "https://www.europeantour.com/api/images/image/upload/t_et__card_news_600x312-2x/prod/k1xme1gk5fhcbs6yik8f",
+      "alt": "A golfer watches his ball after a shot",
+      "caption": "Photo from the DP World Tour’s second-round Mauritius Open report",
+      "credit": "DP World Tour",
+      "sourceUrl": "https://app.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/"
     }
   },
   "supercars": {
-    "headline": "Alice Buckley lands a new Commodore for Super2",
-    "summary": "Buckley will race the last Gen2 chassis built by Triple Eight in the 2027 Dunlop Super2 Series. She finished 14th in her rookie season and is due to start her second campaign in Sydney in February.",
+    "headline": "Dick Johnson Racing appoints Stephen Dutton as CEO",
+    "summary": "Dutton will replace Megan Foster in January 2027. He already knows the team through its long-running partnership with Pirtek.",
     "source": "Supercars",
-    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-super2-alice-buckley-brand-new-triple-eight-chassis-holden-commodore-zb-2027",
+    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-dick-johnson-racing-names-new-ceo-stephen-dutton-announcement-pirtek",
     "publishedDate": "2026-12-11",
-    "updatedAt": "2026-12-11T19:05:14Z",
+    "updatedAt": "2026-12-12T07:00:02Z",
     "recentUrls": [
+      "https://www.supercars.com/news/supercars-news-2026-dick-johnson-racing-names-new-ceo-stephen-dutton-announcement-pirtek",
       "https://www.supercars.com/news/supercars-news-2026-super2-alice-buckley-brand-new-triple-eight-chassis-holden-commodore-zb-2027",
       "https://speedcafe.com/supercars-news-2026-british-touring-car-championship-btcc-ricky-collard-walkinshaw-twg-racing-toyota-test/",
       "https://www.supercars.com/news/supercars-news-2026-team-18-driver-evaluation-helio-meza-chevrolet-explained-winton-anton-de-pasquale",
