@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-12T00:56:15Z",
+    "checkedAt": "2026-12-12T03:58:53Z",
     "entries": [
       {
         "id": "vexis-radio-6930-usb-20261212",
@@ -10,6 +10,14 @@
         "summary": "North American listeners reported a fresh Vexis broadcast on 6930 kHz USB from 00:18 UTC on 12 December (11:18 am Sydney). Two listeners heard the station identify at 00:22 UTC, and a Wisconsin receiver later picked up weak music. This is a separate broadcast from the 11 December log, not a schedule or an Australian reception report.",
         "sourceLabel": "HF Underground · firsthand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174316.0.html"
+      },
+      {
+        "id": "radio-mushroom-6935-20261211",
+        "date": "2026-12-11",
+        "headline": "PIRATE LOG • Radio Mushroom heard on 6935 kHz USB",
+        "summary": "Listeners in North Carolina and Ontario logged Radio Mushroom on 6935 kHz USB from 23:36 UTC on 11 December (10:36 am Sydney on 12 December). Both heard a station identification at 23:41 UTC. Further logs placed the sign-off at 00:23 UTC on 12 December. These were North American reception reports, not a schedule or an Australian catch.",
+        "sourceLabel": "HF Underground · firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174314.msg528058.html"
       },
       {
         "id": "unidentified-6970-usb-20261211",
@@ -90,14 +98,6 @@
         "summary": "Ron Howard reported hearing Arirang Radio programming in English on 9090 kHz from 0557–0559 UTC on 8 December (4:57–4:59 pm Sydney), using a receiver in Oita, Japan. A Hard-Core-DX discussion posted on 10 December quotes his report. No station identification was heard, and neither the relay operator nor the mode is confirmed. This is a past Japanese-receiver log, not evidence of Australian reception or a new schedule.",
         "sourceLabel": "Hard-Core-DX · Ron Howard reception report and follow-up",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68362.html"
-      },
-      {
-        "id": "e11-12385-usb-20261208",
-        "date": "2026-12-08",
-        "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB through Twente",
-        "summary": "HF Underground contributor Kris logged E11 on 12385 kHz USB at 0645 UTC on 8 December (5:45 pm Sydney), using the University of Twente receiver and reporting an S7 signal. The dated entry also notes a recording-server error. This is a past overseas reception log, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris’s dated E11 listening log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.30.html"
       }
     ]
   },
