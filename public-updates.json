@@ -110,7 +110,16 @@
         "headline": "QANTAS • Bid to expand Cathay Pacific codeshare to Seoul",
         "summary": "Qantas has applied for 300 seats a week in each direction to expand its codeshare on Cathay Pacific flights between Hong Kong and Seoul Incheon. The application is still under consideration. It does not add a new nonstop flight from Australia.",
         "sourceLabel": "International Air Services Commission",
-        "sourceUrl": "https://www.iasc.gov.au/cases/2026-dec/korea-11-december-2026"
+        "sourceUrl": "https://www.iasc.gov.au/cases/2026-dec/korea-11-december-2026",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20251024_Airbus_A350-941_of_Cathay_Pacific_%28B-LRJ%29_on_final_approach_at_HKG.jpg/960px-20251024_Airbus_A350-941_of_Cathay_Pacific_%28B-LRJ%29_on_final_approach_at_HKG.jpg",
+          "alt": "Cathay Pacific Airbus A350 on final approach to Hong Kong International Airport",
+          "caption": "Cathay Pacific A350 approaching Hong Kong, October 2025 archive",
+          "credit": "Windmemories",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251024_Airbus_A350-941_of_Cathay_Pacific_(B-LRJ)_on_final_approach_at_HKG.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
       },
       {
         "id": "brisbane-airport-rohlig-logistics-20261211",

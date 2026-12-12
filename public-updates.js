@@ -24,6 +24,49 @@
       return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
     } catch { return ''; }
   }
+  const photoFrame = document.querySelector('#aviation-updates [data-aviation-lead-photo]');
+  const photoCredit = document.querySelector('#aviation-updates [data-aviation-photo-credit]');
+  const photoImage = photoFrame?.querySelector('img');
+  let photoSignature;
+  const allowlistedUrl = (value, hosts, path) => {
+    const safe = safeUrl(value);
+    if (!safe) return '';
+    const url = new URL(safe);
+    return !url.port && hosts.includes(url.hostname) && url.pathname.startsWith(path) ? url.href : '';
+  };
+  function showAviationPhoto(lead) {
+    if (!photoFrame || !photoImage || !photoCredit) return;
+    const photo = lead.photo;
+    const signature = JSON.stringify([lead.id, photo]);
+    if (signature === photoSignature) return;
+    photoSignature = signature;
+    photoFrame.hidden = photoCredit.hidden = true; // No stale photo on a new headline.
+    const valid = photo && str(photo.alt, 180) && str(photo.caption, 220) &&
+      str(photo.credit, 100) && str(photo.license, 60);
+    if (!valid) return;
+    const src = allowlistedUrl(photo.url, ['upload.wikimedia.org', 'thumb.wikimedia.org'], '/wikipedia/commons/');
+    const credit = allowlistedUrl(photo.sourceUrl, ['commons.wikimedia.org'], '/wiki/File:');
+    const license = allowlistedUrl(photo.licenseUrl, ['creativecommons.org'], '/licenses/');
+    if (!src || !credit || !license) return;
+    const loaded = new Image();
+    loaded.onload = () => {
+      if (signature !== photoSignature || loaded.naturalWidth < 720 || loaded.naturalHeight < 360) return;
+      const link = (href, label) => {
+        const a = document.createElement('a');
+        a.href = href;
+        a.textContent = label;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        return a;
+      };
+      photoImage.alt = photo.alt;
+      photoImage.src = src;
+      photoCredit.replaceChildren(photo.caption + ' · ', link(credit, photo.credit), ' · ', link(license, photo.license));
+      photoFrame.hidden = photoCredit.hidden = false;
+    };
+    loaded.src = src;
+  }
+  photoImage?.addEventListener('error', () => { photoFrame.hidden = photoCredit.hidden = true; });
   function update(view, panel) {
     if (!panel || !Array.isArray(panel.entries)) return;
     const stamp = Date.parse(panel.checkedAt);
@@ -64,6 +107,7 @@
       }));
       view.signature = signature;
     }
+    if (view.key === 'aviation') showAviationPhoto(entries[0]);
     view.note.dataset.checkedAt = panel.checkedAt;
     view.note.textContent = note(stamp, entries[0].date);
   }
