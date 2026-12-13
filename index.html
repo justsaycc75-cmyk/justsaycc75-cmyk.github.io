@@ -1203,7 +1203,15 @@ function rank(card,now) {
  }
  const active=card.querySelector('[data-feature-current]:not([hidden]),[data-feature-next]:not([hidden])');
  const finish=Date.parse(active?.dataset.featureFinalAt||'');
- if (Number.isFinite(finish)&&now>=finish) return now-finish<hours12?[3,-finish]:unknown;
+ if (Number.isFinite(finish)&&now>=finish) {
+  if (now-finish>=hours12) return unknown;
+  // Keep the final visible, but rank Golf by its confirmed next fixture.
+  if (card.id==='golf-tournament') {
+   const [nextStart]=eventDates(card.querySelector('[data-feature-next] .golf-details')?.textContent||'');
+   if (Number.isFinite(nextStart)&&nextStart>=now) return nextRank(nextStart,now);
+  }
+  return [3,-finish];
+ }
  const [from,to]=eventDates(active?.querySelector('.golf-details')?.innerText||'');
  if (!Number.isFinite(from)||!Number.isFinite(to)) return unknown;
  const today=localDay(now);
