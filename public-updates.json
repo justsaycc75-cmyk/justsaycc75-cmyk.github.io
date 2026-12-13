@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-12T22:01:37Z",
+    "checkedAt": "2026-12-13T04:03:43Z",
     "entries": [
+      {
+        "id": "band-aid-radio-6945-usb-20261213",
+        "date": "2026-12-13",
+        "headline": "PIRATE LOG • Band Aid Radio heard on 6945 kHz USB",
+        "summary": "North American listeners logged music on 6945 kHz USB from 0101 UTC on 13 December (12:01 pm Sunday in Sydney). Listeners reported Dire Straits and Blondie, and one heard the Band Aid Radio identification at 0115 UTC. This is a reception log, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174407.0.html"
+      },
+      {
+        "id": "wolverine-radio-6960-usb-20261213",
+        "date": "2026-12-13",
+        "headline": "PIRATE LOG • Wolverine Radio heard on 6960 kHz USB",
+        "summary": "North American listeners heard Wolverine Radio from 0057 UTC on 13 December (11:57 am Sunday in Sydney). A listener in Hamilton, Ontario heard the identification at 0108 UTC. The show played songs with “stop” in the title and ended with a slow-scan TV image shortly before sign-off at 0157 UTC. Australian reception was not confirmed.",
+        "sourceLabel": "HF Underground · firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174406.0.html"
+      },
       {
         "id": "unidentified-6969-am-20261212",
         "date": "2026-12-12",
@@ -82,22 +98,6 @@
         "summary": "A Marine Corps public photo report posted on 10 December shows antenna installation on a Joint Light Tactical Vehicle in the Middle East on 7 December. The caption says the work supports long-distance HF communications. The precise location, operating frequencies and modes are not given. This documents completed equipment work, not a transmission announcement or listening report.",
         "sourceLabel": "DVIDS · U.S. Marine Corps Forces Central Command",
         "sourceUrl": "https://www.dvidshub.net/image/10148536/us-marines-install-antenna-jltv"
-      },
-      {
-        "id": "warm-shortwave-gold-weekend-20261208",
-        "date": "2026-12-08",
-        "headline": "ON AIR • WARM announces festive weekend broadcasts",
-        "summary": "Imaginary Stations’ 8 December notice lists WARM via Shortwave Gold on 3975 and 6160 kHz at 1200 UTC Saturday 12 December (11 pm Sydney). Sunday’s 6160 kHz slots are 1000 and 1400 UTC (9 pm Sunday and 1 am Monday Sydney); 3975 kHz follows at 1900 UTC (6 am Monday Sydney). The notice does not specify the mode. These are announced broadcasts, not confirmed reception in Australia.",
-        "sourceLabel": "The SWLing Post · Imaginary Stations programme notice",
-        "sourceUrl": "https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/"
-      },
-      {
-        "id": "arirang-unidentified-relay-9090-20261208",
-        "date": "2026-12-08",
-        "headline": "UNUSUAL SIGNAL • Arirang programming reported on 9090 kHz",
-        "summary": "Ron Howard reported hearing Arirang Radio programming in English on 9090 kHz from 0557–0559 UTC on 8 December (4:57–4:59 pm Sydney), using a receiver in Oita, Japan. A Hard-Core-DX discussion posted on 10 December quotes his report. No station identification was heard, and neither the relay operator nor the mode is confirmed. This is a past Japanese-receiver log, not evidence of Australian reception or a new schedule.",
-        "sourceLabel": "Hard-Core-DX · Ron Howard reception report and follow-up",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68362.html"
       }
     ]
   },
