@@ -1,13 +1,14 @@
 {
   "version": 1,
   "golf": {
-    "headline": "Potgieter one shot back on DP World Tour debut",
-    "summary": "Malan Potgieter shot a bogey-free 66 to share second with Oihan Guillamoundeguy at 16 under. Grant Forrest birdied the 18th to lead the Mauritius Open by one heading into Sunday.",
-    "source": "DP World Tour",
-    "sourceUrl": "https://www.europeantour.com/dpworld-tour/news/articles/detail/malan-potgieter-s-dream-debut-continues-in-mauritius/",
-    "publishedDate": "2026-12-12",
-    "updatedAt": "2026-12-12T19:02:59Z",
+    "headline": "Florimo wins Victorian PGA by one shot",
+    "summary": "Will Florimo saved par from trouble on the final hole at Moonah Links to finish at 20 under. Nathan Barbieri and Ben Eccles shared second at 19 under.",
+    "source": "Golf Australia",
+    "sourceUrl": "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga",
+    "publishedDate": "2026-12-13",
+    "updatedAt": "2026-12-13T19:03:35.940Z",
     "recentUrls": [
+      "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga",
       "https://www.europeantour.com/dpworld-tour/news/articles/detail/malan-potgieter-s-dream-debut-continues-in-mauritius/",
       "https://app.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/",
       "https://golf.com.au/news/three-way-lead-after-low-scoring-day-at-vic-pga",
@@ -19,21 +20,22 @@
       "https://golf.com.au/news/emerging-us-talent-added-to-vic-pga-field"
     ],
     "photo": {
-      "url": "https://www.europeantour.com/api/images/image/upload/t_et__news_993x558-1x/v1797086002/prod/vtkavpmlo70s6azwx3lf",
-      "alt": "Malan Potgieter in a white cap and pale blue shirt",
-      "caption": "Malan Potgieter, pictured in the DP World Tour’s third-round Mauritius Open report",
-      "credit": "DP World Tour",
-      "sourceUrl": "https://www.europeantour.com/dpworld-tour/news/articles/detail/malan-potgieter-s-dream-debut-continues-in-mauritius/"
+      "url": "https://static.golf.com.au/clubs/1000/uploads/news/2026_vic_pga_sun_6146.jpg",
+      "alt": "Will Florimo holding the Jack Harris Trophy at Moonah Links",
+      "caption": "Will Florimo with the Victorian PGA Championship trophy.",
+      "credit": "Golf Australia",
+      "sourceUrl": "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga"
     }
   },
   "supercars": {
-    "headline": "DJR wants Kostecki’s input on its long-term plans",
-    "summary": "Dick Johnson Racing co-owner Ryan Story says he wants Brodie Kostecki involved in discussions about the team’s long-term direction. The Bathurst winner already has a contract to drive for DJR through 2030.",
+    "headline": "Supercars opens the door to Gen3 testing for Super2 drivers",
+    "summary": "Existing Super2 teams will be able to apply for up to six Gen3 test days in 2027, with other applicants subject to approval. The change gives drivers seat time before Gen3 cars enter Super2 in 2028.",
     "source": "Speedcafe",
-    "sourceUrl": "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/",
+    "sourceUrl": "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
     "publishedDate": "2026-12-13",
-    "updatedAt": "2026-12-13T06:58:59Z",
+    "updatedAt": "2026-12-13T19:03:35.940Z",
     "recentUrls": [
+      "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/",
       "https://speedcafe.com/supercars-news-2026-tom-bewley-winton-test-grove-racing-ford-mustang-comments-exclusive-interview/",
       "https://www.supercars.com/news/supercars-news-2026-dick-johnson-racing-names-new-ceo-stephen-dutton-announcement-pirtek",
