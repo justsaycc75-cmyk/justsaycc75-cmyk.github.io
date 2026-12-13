@@ -1,44 +1,48 @@
 {
-  "updatedAt": "2026-12-12T19:05:59Z",
-  "headline": "Nasdaq-100 reshuffle follows Friday’s rebound; Brent stays below US$85",
+  "updatedAt": "2026-12-13T19:05:36.792Z",
+  "headline": "Hormuz reports put oil in focus before markets reopen",
   "paragraphs": [
-    "Markets are shut for the weekend. These are the latest available figures from Friday 11 December, not fresh Sunday prices. The ASX 200 fell 2.44% to 8,874.8 after Thursday’s US sell-off; Sydney had closed before US tech shares recovered on Friday.",
-    "The Nasdaq-100 rebounded 1.28% to 26,312.85. The broader S&P 500 gained 0.3% to 7,066.17, while the Dow slipped 0.3% to 48,993.88. After Friday’s close, Nasdaq announced five additions and five removals for 21 December. AI company Anthropic is among those joining, while CoreWeave will leave. The reshuffle was announced after trading and does not explain Friday’s rebound.",
-    "The Reserve Bank’s Friday reference rate put the Australian dollar at 64.94 US cents, down from 65.91 the day before. The US dollar and Treasury yields eased later in New York, and Reuters put spot gold at US$3,726.90 an ounce at 2:03 pm local time, up 1.2% at that point. That was a spot quote, not a settlement.",
-    "Brent futures settled near 6% lower at US$84.77 a barrel and WTI fell 5.75% to US$77.20. Reuters linked the slide to rising inventories, weaker demand concerns and hopes of easing tensions over Iran. The price drop helped US airlines, but it did not confirm a return to normal oil flows."
+    "Friday 11 December is still the latest completed session. The ASX 200 closed down 2.44% at 8,874.8 after Thursday’s US sell-off. Wall Street later steadied: the S&P 500 gained 0.28% to 7,066.17 and the Nasdaq-100 rose 1.28% to 26,312.85, while the Dow slipped 0.32% to 48,993.88. Sydney had finished trading before that US tech rebound.",
+    "The Australian dollar was at 64.94 US cents at the RBA’s Friday reference rate, down from 65.91 the previous day. Reuters reported spot gold up 1.2% at US$3,726.90 an ounce at 2:03 pm in New York on Friday as the US dollar and Treasury yields eased. That is an intraday quote, not a gold settlement or a Monday price.",
+    "Brent futures settled 6.0% lower at US$84.77 a barrel on Friday and WTI lost 5.75% to US$77.20. That fall came as traders weighed signs of easing tensions over Iran. On Sunday Iran’s Revolutionary Guards said five tankers were damaged in the Strait of Hormuz. Reuters could not independently verify the claim. It came after Friday’s settlement, so there is no Monday oil move to attribute to it yet.",
+    "Trade is another risk to watch at this week’s G20 in Miami. US trade representative Jamieson Greer defended tighter controls on access to advanced AI chips on Sunday, ahead of the planned Trump–Xi meeting. Those comments came after Friday’s rebound, and there was no new US–China trade agreement in this reporting window."
   ],
   "sources": [
     {
-      "label": "Friday ASX 200 close and weekly figures",
-      "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026"
+      "label": "ASX 200: Friday close",
+      "url": "https://hotcopper.com.au/news/market-summary/156476/market-close-asx-slides-2-44-as-selling-spreads-across-the-market/"
     },
     {
-      "label": "Associated Press: Friday Wall Street closes",
+      "label": "Associated Press: Friday US closes",
       "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
     },
     {
-      "label": "Reuters: Friday US market wrap",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
-    },
-    {
-      "label": "RBA: Friday AUD reference rate",
-      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
-    },
-    {
-      "label": "Reuters: Friday spot gold",
-      "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/"
-    },
-    {
-      "label": "Reuters: Brent and WTI settlements",
-      "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
-    },
-    {
-      "label": "Friday Nasdaq-100 close (Nasdaq via FRED)",
+      "label": "FRED: Nasdaq-100 closes",
       "url": "https://fred.stlouisfed.org/series/NASDAQ100"
     },
     {
-      "label": "Nasdaq: 21 December index changes",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+      "label": "RBA: AUD exchange rates",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+    },
+    {
+      "label": "Reuters: Friday gold quote",
+      "url": "https://www.marketscreener.com/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-ce7850d8d08af220"
+    },
+    {
+      "label": "Reuters: Friday crude settlements",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "label": "Reuters: Sunday Hormuz report",
+      "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+    },
+    {
+      "label": "ABC News: trade interview",
+      "url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731"
+    },
+    {
+      "label": "Reuters: G20 preview",
+      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
     }
   ]
 }
