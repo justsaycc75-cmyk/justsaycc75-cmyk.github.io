@@ -1,13 +1,13 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-14T04:04:32.236Z",
+    "checkedAt": "2026-12-14T07:10:55Z",
     "entries": [
       {
         "id": "liquid-radio-6955-am-20261214-0158",
         "date": "2026-12-14",
         "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
-        "summary": "A listener using a Wisconsin receiver logged electronic music from 01:58 UTC on 14 December (12:58 pm Sydney time). A Portland listener also heard the station identify itself. These are North American logs, not reports of reception in Australia.",
+        "summary": "A listener using a receiver in Presque Isle, Wisconsin, logged electronic music on 6955 kHz AM from 0158 UTC on 14 December (12:58 pm Monday in Sydney), with a Liquid Radio identification at 0213 UTC. This is a past US-receiver observation, not a transmission schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174486.0.html"
       },
@@ -15,7 +15,7 @@
         "id": "mitch-ryder-radio-6945-usb-20261214-0150",
         "date": "2026-12-14",
         "headline": "PIRATE LOG • Mitch Ryder tribute heard on 6945 kHz USB",
-        "summary": "An Ontario listener logged a set of Mitch Ryder & The Detroit Wheels tracks from 01:50 UTC on 14 December (12:50 pm Sydney time). The broadcaster identified itself between songs. The log does not establish reception in Australia.",
+        "summary": "A Hamilton, Ontario listener logged Mitch Ryder & The Detroit Wheels tracks on 6945 kHz USB from 0150 UTC on 14 December (12:50 pm Monday in Sydney). The report records a Mitch Ryder & The Detroit Wheels Radio identification at 0153 UTC and later IDs. This is past Canadian reception, not an announced schedule or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174485.0.html"
       },
@@ -60,14 +60,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174450.0.html"
       },
       {
-        "id": "liquid-radio-6925-am-20261213-1312",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
-        "summary": "Listeners using receivers in Maryland, Michigan and Missouri reported Liquid Radio on 6925 kHz AM on 13 December. A listener using the Empire, Michigan receiver heard an ID at 1327 UTC (12:27 am Monday in Sydney). The reports describe pop music. These are past reception logs from US receivers, not a live transmission notice or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174449.0.html"
-      },
-      {
         "id": "unidentified-chinese-music-5005-20261213",
         "date": "2026-12-13",
         "headline": "UNIDENTIFIED SIGNAL • Chinese music reported on 5005 kHz",
@@ -84,20 +76,28 @@
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
       },
       {
-        "id": "band-aid-radio-6945-usb-20261213",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Band Aid Radio heard on 6945 kHz USB",
-        "summary": "North American listeners logged music on 6945 kHz USB from 0101 UTC on 13 December (12:01 pm Sunday in Sydney). Listeners reported Dire Straits and Blondie, and one heard the Band Aid Radio identification at 0115 UTC. This is a reception log, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174407.0.html"
+        "id": "e11-5371-usb-20261212",
+        "date": "2026-12-12",
+        "headline": "NUMBERS LOG • E11 logged on 5371 kHz USB through Twente",
+        "summary": "HF Underground contributor Kris recorded E11 on 5371 kHz USB at 0700 UTC on 12 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. His dated post records an S9+ signal and the group 497/00. This is a past European-receiver observation, not a transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris’s 12 December E11 log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528285.html"
       },
       {
-        "id": "wolverine-radio-6960-usb-20261213",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Wolverine Radio heard on 6960 kHz USB",
-        "summary": "North American listeners heard Wolverine Radio from 0057 UTC on 13 December (11:57 am Sunday in Sydney). A listener in Hamilton, Ontario heard the identification at 0108 UTC. The show played songs with “stop” in the title and ended with a slow-scan TV image shortly before sign-off at 0157 UTC. Australian reception was not confirmed.",
-        "sourceLabel": "HF Underground · firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174406.0.html"
+        "id": "steel-knight-prc160-hf-20261211",
+        "date": "2026-12-11",
+        "headline": "MILITARY HF • Marines set up an AN/PRC-160 during Steel Knight",
+        "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
+        "sourceLabel": "DVIDS · 1st Marine Division public photo report",
+        "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
+      },
+      {
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
