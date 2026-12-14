@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-14T00:56:14Z",
+    "checkedAt": "2026-12-14T04:04:32.236Z",
     "entries": [
+      {
+        "id": "liquid-radio-6955-am-20261214-0158",
+        "date": "2026-12-14",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
+        "summary": "A listener using a Wisconsin receiver logged electronic music from 01:58 UTC on 14 December (12:58 pm Sydney time). A Portland listener also heard the station identify itself. These are North American logs, not reports of reception in Australia.",
+        "sourceLabel": "HF Underground listener logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174486.0.html"
+      },
+      {
+        "id": "mitch-ryder-radio-6945-usb-20261214-0150",
+        "date": "2026-12-14",
+        "headline": "PIRATE LOG • Mitch Ryder tribute heard on 6945 kHz USB",
+        "summary": "An Ontario listener logged a set of Mitch Ryder & The Detroit Wheels tracks from 01:50 UTC on 14 December (12:50 pm Sydney time). The broadcaster identified itself between songs. The log does not establish reception in Australia.",
+        "sourceLabel": "HF Underground listener logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174485.0.html"
+      },
       {
         "id": "copycat-radio-6965-usb-20261213-2327",
         "date": "2026-12-13",
@@ -82,22 +98,6 @@
         "summary": "North American listeners heard Wolverine Radio from 0057 UTC on 13 December (11:57 am Sunday in Sydney). A listener in Hamilton, Ontario heard the identification at 0108 UTC. The show played songs with “stop” in the title and ended with a slow-scan TV image shortly before sign-off at 0157 UTC. Australian reception was not confirmed.",
         "sourceLabel": "HF Underground · firsthand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174406.0.html"
-      },
-      {
-        "id": "e11-5371-usb-20261212",
-        "date": "2026-12-12",
-        "headline": "NUMBERS LOG • E11 logged on 5371 kHz USB through Twente",
-        "summary": "HF Underground contributor Kris recorded E11 on 5371 kHz USB at 0700 UTC on 12 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. His dated post records an S9+ signal and the group 497/00. This is a past European-receiver observation, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris’s 12 December E11 log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528285.html"
-      },
-      {
-        "id": "ndr-gruss-an-bord-20261212",
-        "date": "2026-12-12",
-        "headline": "MARITIME NOTICE • NDR lists Christmas greetings on shortwave",
-        "summary": "The SWLing Post’s 12 December report lists NDR’s Christmas Eve shortwave window as 1800–2100 UTC on 24 December (5–8 am Christmas Day in Sydney). Among the announced channels are 9490 kHz towards the Indian Ocean and 11650 kHz towards the Atlantic, Indian Ocean and southern Africa. The post does not specify the mode. This is advance programme information, not confirmed reception in Australia.",
-        "sourceLabel": "The SWLing Post · dated NDR programme notice",
-        "sourceUrl": "https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/"
       }
     ]
   },
