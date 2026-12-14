@@ -190,6 +190,12 @@
       const daysUntil = trip => (Date.parse(trip.start) - Date.parse(day)) / 86400000;
       const featured = current[0] || future.find(trip => daysUntil(trip) <= 7);
       const onTrip = current.includes(featured);
+      const cruiseShortcut = byId('home-featured-cruise-link');
+      if (cruiseShortcut) {
+        cruiseShortcut.hidden = !featured;
+        cruiseShortcut.href = featured === christmas ? '#christmas-cruise-feature' : '#current-cruise-feature';
+        cruiseShortcut.textContent = onTrip ? 'Current Cruise →' : 'Featured Cruise →';
+      }
       christmasFeature.hidden = featured !== christmas;
       byId('christmas-cruise-status').textContent = onTrip && featured === christmas ? 'Current Trip · Royal Princess' : 'Sails Friday 18 December';
       const worldPreview = document.querySelector('.world-cruise-teaser');
