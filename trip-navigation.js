@@ -186,25 +186,32 @@
     const done = trips.filter(t => phase(t,day) === 'past').reverse();
     const christmasFeature = byId('christmas-cruise-feature');
     if (christmasFeature) {
-      christmasFeature.hidden = phase(christmas,day) === 'past';
-      byId('christmas-cruise-status').textContent = current.includes(christmas) ? 'Current Trip · Royal Princess' : 'Sails Friday 18 December';
-      const oldChristmasMention = document.querySelector('#fresh a[href="journeys.html#trip-eden-new-zealand"]')?.closest('li');
-      if (oldChristmasMention) oldChristmasMention.hidden = christmasFeature.hidden;
+      // Compare Sydney calendar dates, not elapsed hours across daylight-saving changes.
+      const daysUntil = trip => (Date.parse(trip.start) - Date.parse(day)) / 86400000;
+      const featured = current[0] || future.find(trip => daysUntil(trip) <= 7);
+      const onTrip = current.includes(featured);
+      christmasFeature.hidden = featured !== christmas;
+      byId('christmas-cruise-status').textContent = onTrip && featured === christmas ? 'Current Trip · Royal Princess' : 'Sails Friday 18 December';
       const worldPreview = document.querySelector('.world-cruise-teaser');
       const world = trips.find(t => t.id === 'trip-grand-world-odyssey');
-      if (worldPreview && world) worldPreview.style.display = phase(world,day) === 'upcoming' ? '' : 'none';
-      const entry = current.find(t => t !== christmas);
+      if (worldPreview && world) worldPreview.style.display = phase(world,day) === 'upcoming' && featured !== world ? '' : 'none';
       const feature = byId('current-cruise-feature');
+      const entry = featured && featured !== christmas ? featured : null;
       feature.hidden = !entry;
       if (entry) {
+        const localDate = new Intl.DateTimeFormat('en-AU',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long'}).format(new Date(entry.start+'T12:00:00Z'));
+        const badge = feature.querySelector('[data-featured-trip-status]');
+        if (badge) badge.textContent = onTrip ? 'Current Trip' : 'Sails '+localDate;
         byId('current-cruise-title').textContent = entry.title;
         feature.querySelector('[data-current-trip-detail]').textContent = entry.date+' · '+entry.meta;
-        feature.querySelector('[data-current-trip-link]').href = entry.file;
+        const link = feature.querySelector('[data-current-trip-link]');
+        link.href = entry.file;
+        link.textContent = onTrip ? 'Open the cruise journal →' : 'See the cruise itinerary →';
         const img = feature.querySelector('[data-current-trip-image]');
         img.src = entry.img.src; img.alt = entry.img.alt; img.dataset.map = entry.img.map;
       }
       const list = byId('home-upcoming-cruises');
-      const next = future.filter(t => t !== christmas).slice(0,2);
+      const next = future.filter(t => t !== featured).slice(0,2);
       const ul = make('ul');
       next.forEach(t => {
         const item = make('li');
