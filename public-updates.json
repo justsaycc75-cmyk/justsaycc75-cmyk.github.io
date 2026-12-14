@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-14T07:10:55Z",
+    "checkedAt": "2026-12-14T21:04:10Z",
     "entries": [
       {
         "id": "liquid-radio-6955-am-20261214-0158",
@@ -76,12 +76,12 @@
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
       },
       {
-        "id": "e11-5371-usb-20261212",
-        "date": "2026-12-12",
-        "headline": "NUMBERS LOG • E11 logged on 5371 kHz USB through Twente",
-        "summary": "HF Underground contributor Kris recorded E11 on 5371 kHz USB at 0700 UTC on 12 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. His dated post records an S9+ signal and the group 497/00. This is a past European-receiver observation, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris’s 12 December E11 log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528285.html"
+        "id": "e11-7850-usb-20261213",
+        "date": "2026-12-13",
+        "headline": "NUMBERS LOG • E11 logged on 7850 kHz USB through Twente",
+        "summary": "HF Underground contributor Kris logged E11 on 7850 kHz USB at 0600 UTC on 13 December (5 pm Sunday in Sydney), using the University of Twente receiver in the Netherlands. The dated post records an S6 signal, the group 352/33 and an audio link. This is a past European-receiver observation, not a transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris’s 13 December E11 log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528501.html"
       },
       {
         "id": "steel-knight-prc160-hf-20261211",
