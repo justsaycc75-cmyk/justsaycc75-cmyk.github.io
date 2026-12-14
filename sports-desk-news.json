@@ -1,13 +1,14 @@
 {
   "version": 1,
   "golf": {
-    "headline": "Florimo wins Victorian PGA by one shot",
-    "summary": "Will Florimo saved par from trouble on the final hole at Moonah Links to finish at 20 under. Nathan Barbieri and Ben Eccles shared second at 19 under.",
-    "source": "Golf Australia",
-    "sourceUrl": "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga",
+    "headline": "Bautista finishes one shot short in Mauritius",
+    "summary": "Australia’s Austin Bautista finished alone in second at 19 under after Julien Sale eagled the final hole to claim his first DP World Tour title. Bautista needed a birdie at the last to force a playoff but made par.",
+    "source": "DP World Tour",
+    "sourceUrl": "https://www.europeantour.com/dpworld-tour/news/articles/detail/julien-sale-ends-the-year-in-style-with-maiden-dp-world-tour-title-in-mauritius/",
     "publishedDate": "2026-12-13",
-    "updatedAt": "2026-12-13T19:03:35.940Z",
+    "updatedAt": "2026-12-14T06:58:29.595Z",
     "recentUrls": [
+      "https://www.europeantour.com/dpworld-tour/news/articles/detail/julien-sale-ends-the-year-in-style-with-maiden-dp-world-tour-title-in-mauritius/",
       "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga",
       "https://www.europeantour.com/dpworld-tour/news/articles/detail/malan-potgieter-s-dream-debut-continues-in-mauritius/",
       "https://app.europeantour.com/dpworld-tour/news/articles/detail/oihan-guillamoundeguy-excited-to-be-in-new-position-as-he-takes-two-shot-lead-into-mauritius-weekend/",
@@ -20,21 +21,22 @@
       "https://golf.com.au/news/emerging-us-talent-added-to-vic-pga-field"
     ],
     "photo": {
-      "url": "https://static.golf.com.au/clubs/1000/uploads/news/2026_vic_pga_sun_6146.jpg",
-      "alt": "Will Florimo holding the Jack Harris Trophy at Moonah Links",
-      "caption": "Will Florimo with the Victorian PGA Championship trophy.",
-      "credit": "Golf Australia",
-      "sourceUrl": "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga"
+      "url": "https://www.europeantour.com/api/images/image/upload/t_et__card_news_600x312-2x/v1797168026/prod/uyjoccfkys2ovvqxscsa",
+      "alt": "Julien Sale holding the Mauritius Open trophy at the presentation",
+      "caption": "Winner Julien Sale at the Mauritius Open trophy presentation.",
+      "credit": "DP World Tour",
+      "sourceUrl": "https://www.europeantour.com/dpworld-tour/news/articles/detail/julien-sale-ends-the-year-in-style-with-maiden-dp-world-tour-title-in-mauritius/"
     }
   },
   "supercars": {
-    "headline": "Supercars opens the door to Gen3 testing for Super2 drivers",
-    "summary": "Existing Super2 teams will be able to apply for up to six Gen3 test days in 2027, with other applicants subject to approval. The change gives drivers seat time before Gen3 cars enter Super2 in 2028.",
-    "source": "Speedcafe",
-    "sourceUrl": "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
-    "publishedDate": "2026-12-13",
-    "updatedAt": "2026-12-13T19:03:35.940Z",
+    "headline": "Oli Wickham to make Supercars debut in Tasmania",
+    "summary": "Garry Rogers Motorsport will enter 17-year-old Tasmanian Oli Wickham as a wildcard at Symmons Plains on 12–14 March 2027. The Triple Eight development driver will race the team’s No. 34 Chevrolet Camaro.",
+    "source": "Supercars",
+    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight",
+    "publishedDate": "2026-12-14",
+    "updatedAt": "2026-12-14T06:58:29.595Z",
     "recentUrls": [
+      "https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight",
       "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/",
       "https://speedcafe.com/supercars-news-2026-tom-bewley-winton-test-grove-racing-ford-mustang-comments-exclusive-interview/",
