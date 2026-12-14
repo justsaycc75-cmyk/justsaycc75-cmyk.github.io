@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-13T21:00:01Z",
+    "checkedAt": "2026-12-14T00:56:14Z",
     "entries": [
+      {
+        "id": "copycat-radio-6965-usb-20261213-2327",
+        "date": "2026-12-13",
+        "headline": "PIRATE LOG • CopyCat Radio heard on 6965 kHz USB",
+        "summary": "A listener on Washington’s Olympic Peninsula heard a CopyCat Radio identification at 2327 UTC on 13 December (10:27 am Monday in Sydney), followed by the Beatles. A listener in Hope, British Columbia, heard Van Morrison a few minutes later. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174484.0.html"
+      },
+      {
+        "id": "seven-percent-radio-cloudsplitter-6935-usb-20261213",
+        "date": "2026-12-13",
+        "headline": "PIRATE LOG • Seven Percent Radio heard via Cloudsplitter on 6935 kHz USB",
+        "summary": "North American listeners reported instrumental music from 2103 UTC on 13 December (8:03 am Monday in Sydney). Several heard a Seven Percent Radio identification around 2110 UTC, and later announcements named Cloudsplitter. This is a past reception report, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · dated firsthand listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174479.0.html"
+      },
       {
         "id": "pirate-radio-boston-6935-am-20261213",
         "date": "2026-12-13",
@@ -82,22 +98,6 @@
         "summary": "The SWLing Post’s 12 December report lists NDR’s Christmas Eve shortwave window as 1800–2100 UTC on 24 December (5–8 am Christmas Day in Sydney). Among the announced channels are 9490 kHz towards the Indian Ocean and 11650 kHz towards the Atlantic, Indian Ocean and southern Africa. The post does not specify the mode. This is advance programme information, not confirmed reception in Australia.",
         "sourceLabel": "The SWLing Post · dated NDR programme notice",
         "sourceUrl": "https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/"
-      },
-      {
-        "id": "marines-jltv-hf-antenna-20261210",
-        "date": "2026-12-10",
-        "headline": "MILITARY HF • Marines fit a vehicle antenna for long-distance radio",
-        "summary": "A Marine Corps public photo report posted on 10 December shows antenna installation on a Joint Light Tactical Vehicle in the Middle East on 7 December. The caption says the work supports long-distance HF communications. The precise location, operating frequencies and modes are not given. This documents completed equipment work, not a transmission announcement or listening report.",
-        "sourceLabel": "DVIDS · U.S. Marine Corps Forces Central Command",
-        "sourceUrl": "https://www.dvidshub.net/image/10148536/us-marines-install-antenna-jltv"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
