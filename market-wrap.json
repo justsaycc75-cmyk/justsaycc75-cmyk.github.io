@@ -1,32 +1,28 @@
 {
-  "updatedAt": "2026-12-14T06:57:18.577Z",
-  "headline": "ASX edges lower as Brent rebounds and gold slips",
+  "updatedAt": "2026-12-14T19:00:18.282Z",
+  "headline": "Wall Street reverses early gains as bank shares slip",
   "paragraphs": [
-    "The ASX 200 closed down 0.10% at 8,865.7 on Monday 14 December. Tech and healthcare held up, but Woolworths fell 4.72% as the fallout from its cyberattack continued, and energy shares came under pressure after Friday’s sharp oil sell-off. The small index move followed Friday’s 2.44% slide.",
-    "The US regular session had not opened at 6 pm Sydney time. At the latest completed close, Friday 11 December in New York, the S&P 500 gained 0.28% to 7,066.17 and the Nasdaq-100 rose 1.28% to 26,312.85. Chip stocks helped lead the rebound, but it didn’t erase the week’s losses.",
-    "The Australian dollar recovered to 65.15 US cents at Monday’s Reserve Bank reference rate, up from 64.94 on Friday. Spot gold went the other way: the ABC’s 4:46 pm Sydney snapshot put it down 0.67% at about US$3,705 a troy ounce. Reuters reported that traders were watching upcoming US inflation data for clues about interest rates.",
-    "Brent futures regained some ground, trading about 1.1% higher at US$85.72 a barrel in the same late-afternoon snapshot. That clawed back only a fraction of Friday’s 6% fall. The ABC reported renewed concern about Middle East oil supplies; the Monday price was an intraday reading, not a settlement."
+    "The ASX 200 closed down 0.10% at 8,865.7 on Monday 14 December. Tech and healthcare held up, but weakness in energy and Woolworths left the broader index slightly lower.",
+    "Monday’s US session was still open at 6 am Sydney time. At 12:45 pm in New York, the S&P 500 and Dow were each down 0.7% and the Nasdaq Composite was down 0.6%. The Associated Press reported that weakness in bank stocks helped erase early gains, even as some chip shares traded higher.",
+    "The Australian dollar rose to 65.15 US cents at Monday’s Reserve Bank reference rate, from 64.94 on Friday. In the ABC’s late-Sydney snapshot, spot gold was down 0.67% at about US$3,705 a troy ounce. That is a dated trading quote, not the US close.",
+    "Brent futures rebounded from Friday’s lows. Reuters quoted US$85.89 a barrel, up 1.3%, in its Monday US-session report; that was an intraday price, not a settlement. Investors were also looking ahead to central-bank decisions later in the week."
   ],
   "sources": [
     {
-      "label": "ABC News: Monday ASX close and late quotes",
+      "label": "ABC News: Monday ASX close and spot gold",
       "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
     },
     {
-      "label": "Reuters: Friday Wall Street close",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      "label": "Associated Press: Monday Wall Street intraday",
+      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
     },
     {
-      "label": "FRED: Nasdaq-100 closes",
-      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
-    },
-    {
-      "label": "Reserve Bank: AUD reference rates",
+      "label": "Reserve Bank: AUD reference rate",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Monday gold trading",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
+      "label": "Reuters: Monday Brent futures and central-bank outlook",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-rise-euro-extends-decline-as-g20-summit-gets-under-way-oftt4vnxobyuset.html"
     }
   ]
 }
