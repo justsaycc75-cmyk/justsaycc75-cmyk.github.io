@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-14T22:11:29.288Z",
+    "checkedAt": "2026-12-15T01:02:36.179Z",
     "entries": [
+      {
+        "id": "atsb-jandakot-runway-incursion-final-20261215",
+        "date": "2026-12-15",
+        "headline": "JANDAKOT AIRPORT • ATSB releases final report on runway near collision",
+        "summary": "The ATSB found that two controllers had different understandings of whether a safety vehicle would cross the runway or stay on it. A Cessna 402 had been cleared to take off and passed over the vehicle on 3 March 2026. Airservices Australia has since issued a directive on tracking when runways are occupied.",
+        "sourceLabel": "Australian Transport Safety Bureau · final report summary",
+        "sourceUrl": "https://www.atsb.gov.au/news/2026/conflicting-mental-models-prior-jandakot-runway-near-collision",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jandakot_Airport%2C_August_2023_02.jpg/960px-Jandakot_Airport%2C_August_2023_02.jpg",
+          "alt": "Small aircraft parked at Jandakot Airport, Western Australia",
+          "caption": "Jandakot Airport from the public viewing area in August 2023. Archive photo, not the incident.",
+          "credit": "Calistemon / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jandakot_Airport,_August_2023_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "casa-wsi-fire-staffing-review-20261213",
         "date": "2026-12-13",
@@ -209,14 +226,6 @@
         "summary": "The Pacific Airshow returns to Surfers Paradise from Friday 20 to Sunday 22 August 2027. The Queensland Government announced the dates on 8 December and said tickets were on sale. The announcement did not list the aircraft or flying times.",
         "sourceLabel": "Queensland Government · 8 December announcement",
         "sourceUrl": "https://statements.qld.gov.au/statements/106579"
-      },
-      {
-        "id": "qantaslink-a220-pilot-dispute-20261207",
-        "date": "2026-12-08",
-        "headline": "QANTASLINK • Union details pilot work bans from Friday",
-        "summary": "The Transport Workers’ Union says National Jet Systems pilots plan to start work bans on Friday 11 December. The bans cover working on days off or while on leave, and taking duties outside rostered hours. National Jet Systems operates QantasLink’s A220s. The union notice does not name any cancelled flights.",
-        "sourceLabel": "Transport Workers’ Union · 8 December notice",
-        "sourceUrl": "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/"
       }
     ]
   }
