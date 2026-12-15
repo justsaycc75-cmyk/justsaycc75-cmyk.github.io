@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-14T21:04:10Z",
+    "checkedAt": "2026-12-15T04:03:47.560Z",
     "entries": [
+      {
+        "id": "4185-usb-holiday-log-77ljs-wtpk-20261215-0057",
+        "date": "2026-12-15",
+        "headline": "PIRATE LOG • Holiday jazz heard on 4185 kHz USB",
+        "summary": "A Syracuse, New York listener heard Diana Krall on 4185 kHz USB from 0057 UTC on 15 December (11:57 am Tuesday in Sydney) and reported a 77LJS identification. A listener in Hamilton, Ontario reported a WTPK identification later in the same thread. These are past North American reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174524.0.html"
+      },
       {
         "id": "liquid-radio-6955-am-20261214-0158",
         "date": "2026-12-14",
@@ -90,14 +98,6 @@
         "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
         "sourceLabel": "DVIDS · 1st Marine Division public photo report",
         "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
