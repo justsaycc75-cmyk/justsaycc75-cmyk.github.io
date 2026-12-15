@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-15T07:11:01Z",
+    "checkedAt": "2026-12-15T20:56:06Z",
     "entries": [
       {
         "id": "4185-usb-holiday-log-77ljs-wtpk-20261215-0057",
@@ -34,6 +34,14 @@
         "summary": "A Hamilton, Ontario listener logged Mitch Ryder & The Detroit Wheels tracks on 6945 kHz USB from 0150 UTC on 14 December (12:50 pm Monday in Sydney). The report records a Mitch Ryder & The Detroit Wheels Radio identification at 0153 UTC and later IDs. This is past Canadian reception, not an announced schedule or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174485.0.html"
+      },
+      {
+        "id": "e11-29286-usb-20261214",
+        "date": "2026-12-14",
+        "headline": "NUMBERS LOG • E11 reported on 29286 kHz USB",
+        "summary": "HF Underground contributor Kris, based in northern Poland, recorded E11 on 29286 kHz USB at 0600 UTC on 14 December (5 pm Monday in Sydney), marking the reception as direct on his Kiwi receiver. His dated log records an S9 signal and the group 948/00. This is a past overseas observation, not a transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris’s dated 14 December E11 reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528571.html"
       },
       {
         "id": "seven-percent-radio-cloudsplitter-6935-usb-20261213",
@@ -74,14 +82,6 @@
         "summary": "Glenn Hauser in Oklahoma logged Trenton Military on 6754 kHz USB at 0228 UTC on 13 December (1:28 pm Sunday in Sydney). He reported that its spoken time was 63 minutes slow. This is his dated reception observation, not an official fault notice, an exercise announcement or confirmation of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
-      },
-      {
-        "id": "e11-7850-usb-20261213",
-        "date": "2026-12-13",
-        "headline": "NUMBERS LOG • E11 logged on 7850 kHz USB through Twente",
-        "summary": "HF Underground contributor Kris logged E11 on 7850 kHz USB at 0600 UTC on 13 December (5 pm Sunday in Sydney), using the University of Twente receiver in the Netherlands. The dated post records an S6 signal, the group 352/33 and an audio link. This is a past European-receiver observation, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris’s 13 December E11 log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528501.html"
       },
       {
         "id": "steel-knight-prc160-hf-20261211",
