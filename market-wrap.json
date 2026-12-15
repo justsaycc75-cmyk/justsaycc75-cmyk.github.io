@@ -1,28 +1,36 @@
 {
-  "updatedAt": "2026-12-14T19:00:18.282Z",
-  "headline": "Wall Street reverses early gains as bank shares slip",
+  "updatedAt": "2026-12-15T07:04:50.896+00:00",
+  "headline": "Banks pull the ASX lower as the Aussie falls below 65 US cents",
   "paragraphs": [
-    "The ASX 200 closed down 0.10% at 8,865.7 on Monday 14 December. Tech and healthcare held up, but weakness in energy and Woolworths left the broader index slightly lower.",
-    "Monday’s US session was still open at 6 am Sydney time. At 12:45 pm in New York, the S&P 500 and Dow were each down 0.7% and the Nasdaq Composite was down 0.6%. The Associated Press reported that weakness in bank stocks helped erase early gains, even as some chip shares traded higher.",
-    "The Australian dollar rose to 65.15 US cents at Monday’s Reserve Bank reference rate, from 64.94 on Friday. In the ABC’s late-Sydney snapshot, spot gold was down 0.67% at about US$3,705 a troy ounce. That is a dated trading quote, not the US close.",
-    "Brent futures rebounded from Friday’s lows. Reuters quoted US$85.89 a barrel, up 1.3%, in its Monday US-session report; that was an intraday price, not a settlement. Investors were also looking ahead to central-bank decisions later in the week."
+    "Australian shares extended their slide on Tuesday 15 December. The ASX 200 closed 0.31% lower at 8,838.30. Financials and utilities weighed on the index, outweighing gains in property and consumer staples.",
+    "Wall Street had already closed lower on Monday 14 December in New York. The S&P 500 fell 1.15% to 6,984.58 and the Nasdaq-100 lost 1.37% to 25,951.63. An early rally faded as banks came under pressure and several shares linked to artificial intelligence gave up gains.",
+    "The Reserve Bank’s Tuesday reference rate put the Australian dollar at 64.45 US cents, down from 65.15 on Monday. The ABC reported a late-afternoon trade around 64.40 US cents. Commonwealth Bank’s currency team pointed to a stronger US dollar and weaker US shares.",
+    "Spot gold recovered some of Monday’s losses, up 0.8% at US$3,695.36 a troy ounce at 5:27 pm Sydney time, ahead of US producer-price data. Brent crude futures were down 0.2% at US$84.61 a barrel at 2:53 pm Sydney time. Reuters reported that expectations of extra global supply outweighed Saudi production cuts. Both commodity figures are trading quotes, not closing prices."
   ],
   "sources": [
     {
-      "label": "ABC News: Monday ASX close and spot gold",
-      "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+      "label": "ABC News: ASX close, sectors and Australian dollar",
+      "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
     },
     {
-      "label": "Associated Press: Monday Wall Street intraday",
-      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+      "label": "Associated Press: Monday Wall Street close",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
     },
     {
-      "label": "Reserve Bank: AUD reference rate",
+      "label": "Nasdaq: Nasdaq-100 historical index",
+      "url": "https://indexes.nasdaqomx.com/index/History/NDX"
+    },
+    {
+      "label": "Reserve Bank: AUD reference rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Monday Brent futures and central-bank outlook",
-      "url": "https://www.lse.co.uk/news/global-markets-stocks-rise-euro-extends-decline-as-g20-summit-gets-under-way-oftt4vnxobyuset.html"
+      "label": "Reuters: Tuesday spot gold",
+      "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/"
+    },
+    {
+      "label": "Reuters: Tuesday Brent crude futures",
+      "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
     }
   ]
 }
