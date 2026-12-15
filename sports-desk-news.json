@@ -1,13 +1,14 @@
 {
   "version": 1,
   "golf": {
-    "headline": "Woad and Fitzpatrick win mixed-team Invitational",
-    "summary": "England’s Lottie Woad and Alex Fitzpatrick closed with a 7-under 65 at Tiburón to win the Grant Thornton Invitational by two shots. The event pairs LPGA and PGA Tour players.",
-    "source": "LPGA",
-    "sourceUrl": "https://prod.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational",
+    "headline": "Sigg clinches final PGA Tour card with closing birdie",
+    "summary": "Greyson Sigg birdied the 18th at TPC Sawgrass to take the last of five PGA Tour cards available at qualifying school. Rico Hoey topped the field.",
+    "source": "PGA Tour",
+    "sourceUrl": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/13/round-4-q-school-dyes-valley-storylines-greyson-sigg-rico-hoey-thomas-ponder",
     "publishedDate": "2026-12-13",
-    "updatedAt": "2026-12-14T18:56:57.148Z",
+    "updatedAt": "2026-12-15T07:06:27.294Z",
     "recentUrls": [
+      "https://www.pgatour.com/article/news/daily-wrapup/2026/12/13/round-4-q-school-dyes-valley-storylines-greyson-sigg-rico-hoey-thomas-ponder",
       "https://prod.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational",
       "https://www.europeantour.com/dpworld-tour/news/articles/detail/julien-sale-ends-the-year-in-style-with-maiden-dp-world-tour-title-in-mauritius/",
       "https://golf.com.au/news/florimo-holds-nerve-in-dramatic-finish-to-win-vic-pga",
@@ -18,25 +19,18 @@
       "https://golf.com.au/news/birdie-barrage-earns-barbieri-warren-vic-pga-lead",
       "https://golf.com.au/news/live-blog-victorian-pga-championship",
       "https://golf.com.au/news/wtgl-run-delays-lees-decision-on-immediate-future",
-      "https://golf.com.au/news/australian-celebrities-set-to-take-on-moonah-links",
-      "https://golf.com.au/news/emerging-us-talent-added-to-vic-pga-field"
-    ],
-    "photo": {
-      "url": "https://prod.lpga.com/-/media/images/lpga/tournaments/grant-thornton-invitational/2026/rd3/woadlfitzpatricka-2309730862-2000x1125.jpg",
-      "alt": "Lottie Woad and Alex Fitzpatrick pose with the Grant Thornton Invitational trophy",
-      "caption": "Lottie Woad and Alex Fitzpatrick with the trophy at Tiburón Golf Club.",
-      "credit": "LPGA / Getty Images",
-      "sourceUrl": "https://prod.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational"
-    }
+      "https://golf.com.au/news/australian-celebrities-set-to-take-on-moonah-links"
+    ]
   },
   "supercars": {
-    "headline": "Oli Wickham to make Supercars debut in Tasmania",
-    "summary": "Garry Rogers Motorsport will enter 17-year-old Tasmanian Oli Wickham as a wildcard at Symmons Plains on 12–14 March 2027. The Triple Eight development driver will race the team’s No. 34 Chevrolet Camaro.",
+    "headline": "Hazelwood and Kostecki stay together at Dick Johnson Racing",
+    "summary": "Todd Hazelwood has signed a multi-year extension to remain Brodie Kostecki’s endurance co-driver until at least 2030. The pair won Bathurst together in 2024 and 2026.",
     "source": "Supercars",
-    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight",
-    "publishedDate": "2026-12-14",
-    "updatedAt": "2026-12-14T06:58:29.595Z",
+    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-todd-hazelwood-enduro-contract-extension-dick-johnson-racing-brodie-kostecki-2030",
+    "publishedDate": "2026-12-15",
+    "updatedAt": "2026-12-15T07:06:27.294Z",
     "recentUrls": [
+      "https://www.supercars.com/news/supercars-news-2026-todd-hazelwood-enduro-contract-extension-dick-johnson-racing-brodie-kostecki-2030",
       "https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight",
       "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/",
