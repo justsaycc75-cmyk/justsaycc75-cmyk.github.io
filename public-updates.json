@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-15T04:03:47.560Z",
+    "checkedAt": "2026-12-15T07:11:01Z",
     "entries": [
       {
         "id": "4185-usb-holiday-log-77ljs-wtpk-20261215-0057",
@@ -10,6 +10,14 @@
         "summary": "A Syracuse, New York listener heard Diana Krall on 4185 kHz USB from 0057 UTC on 15 December (11:57 am Tuesday in Sydney) and reported a 77LJS identification. A listener in Hamilton, Ontario reported a WTPK identification later in the same thread. These are past North American reception reports, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground · dated firsthand listener reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174524.0.html"
+      },
+      {
+        "id": "copycat-radio-6955-usb-20261215",
+        "date": "2026-12-15",
+        "headline": "PIRATE LOG • CopyCat Radio identified on 6955 kHz USB",
+        "summary": "Tony Pavick in Hope, British Columbia, logged the Monkees and a CopyCat Radio identification around 0014 UTC on 15 December (11:14 am Tuesday in Sydney). Other listeners reported 1960s music on 6955 kHz USB, with reception varying across North America. These are past overseas listening reports, not an announced schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · 15 December firsthand listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174522.0.html"
       },
       {
         "id": "liquid-radio-6955-am-20261214-0158",
@@ -26,14 +34,6 @@
         "summary": "A Hamilton, Ontario listener logged Mitch Ryder & The Detroit Wheels tracks on 6945 kHz USB from 0150 UTC on 14 December (12:50 pm Monday in Sydney). The report records a Mitch Ryder & The Detroit Wheels Radio identification at 0153 UTC and later IDs. This is past Canadian reception, not an announced schedule or confirmation of reception in Australia.",
         "sourceLabel": "HF Underground listener logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174485.0.html"
-      },
-      {
-        "id": "copycat-radio-6965-usb-20261213-2327",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • CopyCat Radio heard on 6965 kHz USB",
-        "summary": "A listener on Washington’s Olympic Peninsula heard a CopyCat Radio identification at 2327 UTC on 13 December (10:27 am Monday in Sydney), followed by the Beatles. A listener in Hope, British Columbia, heard Van Morrison a few minutes later. These are past North American reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174484.0.html"
       },
       {
         "id": "seven-percent-radio-cloudsplitter-6935-usb-20261213",
@@ -58,14 +58,6 @@
         "summary": "Chris Smolinski in Maryland logged Hour of Propagation from 1751 to 1857 UTC on 13 December (4:51–5:57 am Monday in Sydney). Other listeners described organ music, a comic sermon and reception reports read on air. These are past North American reception logs, not an announced schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · dated firsthand listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174463.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6950-am-20261213",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Radio Free Euphonia identified on 6950 kHz AM",
-        "summary": "A Maryland listener logged sign-on at 1314 UTC on 13 December (12:14 am Monday in Sydney) and station identifications at 1317 UTC. An Ontario listener also heard repeated IDs during a programme of 1960s music. Reports put sign-off around 1408–1409 UTC. These are past North American logs, not a schedule or proof of reception in Australia.",
-        "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174450.0.html"
       },
       {
         "id": "unidentified-chinese-music-5005-20261213",
@@ -98,6 +90,14 @@
         "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
         "sourceLabel": "DVIDS · 1st Marine Division public photo report",
         "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
+      },
+      {
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
