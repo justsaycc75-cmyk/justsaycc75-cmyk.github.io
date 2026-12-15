@@ -1058,7 +1058,8 @@
     try {
       const url = new URL(raw);
       return url.protocol === 'https:' && !url.username && !url.password && !url.port &&
-        (allowed.golf.test(url.hostname) || extra.test(url.hostname)) ? url : null;
+        (allowed.golf.test(url.hostname) || extra.test(url.hostname) ||
+         (extra === photoHosts && url.hostname === 'res.cloudinary.com' && /^\/pgatour-prod\/image\/fetch\/h_900,w_1600,c_fit\/https:\/\/cf-images\.us-east-1\.prod\.boltdns\.net\/v1\/static\/6082840763001\/[a-f0-9-]{36}\/[a-f0-9-]{36}\/1600x900\/match\/image\.jpg$/.test(url.pathname) && !url.search && !url.hash)) ? url : null;
     } catch { return null; }
   };
   let golfPhotoVersion, golfPhotoTries = 0, golfPhotoRetry = false;
