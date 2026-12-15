@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-15T01:02:36.179Z",
+    "checkedAt": "2026-12-15T09:56:14Z",
     "entries": [
+      {
+        "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
+        "date": "2026-12-15",
+        "headline": "SYDNEY AIRPORT • First nonstop Air Tahiti Nui flight from Papeete lands",
+        "summary": "Air Tahiti Nui flight TN301 landed in Sydney at 5:56 pm on 15 December, according to AirNav Radar. Sydney Airport says the new nonstop service will run twice a week using Boeing 787-9 Dreamliners, giving travellers a direct option instead of connecting through Auckland.",
+        "sourceLabel": "AirNav Radar · recorded flight arrival",
+        "sourceUrl": "https://www.airnavradar.com/data/flights/TN301",
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Air_Tahiti_Nui%2C_F-OVAA%2C_Boeing_787-9_Dreamliner_%2854008739180%29.jpg",
+          "alt": "Air Tahiti Nui Boeing 787-9 Dreamliner in blue and white livery",
+          "caption": "Air Tahiti Nui Boeing 787-9 in August 2024. Archive photo, not the inaugural flight.",
+          "credit": "Anna Zvereva / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Tahiti_Nui,_F-OVAA,_Boeing_787-9_Dreamliner_(54008739180).jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      },
       {
         "id": "atsb-jandakot-runway-incursion-final-20261215",
         "date": "2026-12-15",
@@ -218,14 +235,6 @@
         "summary": "Qatar Airways’ Boeing 777 landed at Canberra Airport on Wednesday 9 December, confirming the return of the daily Doha service. Flights stop in Melbourne, but passengers stay on the same aircraft. Canberra Airport’s chief executive says travellers clear customs in Canberra.",
         "sourceLabel": "Region Canberra · 9 December arrival report",
         "sourceUrl": "https://region.com.au/qatar-airways-brings-the-world-back-to-canberra-and-bargains-to-take-you-there/1022381/"
-      },
-      {
-        "id": "gold-coast-pacific-airshow-dates-20261208",
-        "date": "2026-12-08",
-        "headline": "PACIFIC AIRSHOW • Gold Coast dates confirmed for August 2027",
-        "summary": "The Pacific Airshow returns to Surfers Paradise from Friday 20 to Sunday 22 August 2027. The Queensland Government announced the dates on 8 December and said tickets were on sale. The announcement did not list the aircraft or flying times.",
-        "sourceLabel": "Queensland Government · 8 December announcement",
-        "sourceUrl": "https://statements.qld.gov.au/statements/106579"
       }
     ]
   }
