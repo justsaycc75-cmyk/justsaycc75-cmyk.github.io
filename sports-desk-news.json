@@ -1,13 +1,14 @@
 {
   "version": 1,
   "golf": {
-    "headline": "Sigg clinches final PGA Tour card with closing birdie",
-    "summary": "Greyson Sigg birdied the 18th at TPC Sawgrass to take the last of five PGA Tour cards available at qualifying school. Rico Hoey topped the field.",
-    "source": "PGA Tour",
-    "sourceUrl": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/13/round-4-q-school-dyes-valley-storylines-greyson-sigg-rico-hoey-thomas-ponder",
-    "publishedDate": "2026-12-13",
-    "updatedAt": "2026-12-15T07:06:27.294Z",
+    "headline": "Annika Rathbone earns full WPGA Tour status for 2027",
+    "summary": "The New South Wales professional finished three under at qualifying school in Bendigo, one of four players tied for the best score. New Zealand’s Munchin Keh took first place on countback.",
+    "source": "Golf Australia",
+    "sourceUrl": "https://golf.com.au/news/pro-career-boost-for-rathbone-at-wpga-q-school",
+    "publishedDate": "2026-12-15",
+    "updatedAt": "2026-12-15T19:04:18Z",
     "recentUrls": [
+      "https://golf.com.au/news/pro-career-boost-for-rathbone-at-wpga-q-school",
       "https://www.pgatour.com/article/news/daily-wrapup/2026/12/13/round-4-q-school-dyes-valley-storylines-greyson-sigg-rico-hoey-thomas-ponder",
       "https://prod.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational",
       "https://www.europeantour.com/dpworld-tour/news/articles/detail/julien-sale-ends-the-year-in-style-with-maiden-dp-world-tour-title-in-mauritius/",
@@ -18,25 +19,25 @@
       "https://legacy.europeantour.com/dpworld-tour/news/articles/detail/afraasia-bank-mauritius-open-2027-day-one-digest/",
       "https://golf.com.au/news/birdie-barrage-earns-barbieri-warren-vic-pga-lead",
       "https://golf.com.au/news/live-blog-victorian-pga-championship",
-      "https://golf.com.au/news/wtgl-run-delays-lees-decision-on-immediate-future",
-      "https://golf.com.au/news/australian-celebrities-set-to-take-on-moonah-links"
+      "https://golf.com.au/news/wtgl-run-delays-lees-decision-on-immediate-future"
     ],
     "photo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/TPC_at_Sawgrass_%283424743150%29.jpg/960px-TPC_at_Sawgrass_%283424743150%29.jpg",
-      "alt": "A fairway, water hazard and sand bunker at TPC Sawgrass in Florida",
-      "caption": "TPC Sawgrass, Florida, in April 2009. Archive venue photo, not the qualifying round.",
-      "credit": "Philip Larson / Wikimedia Commons · CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TPC_at_Sawgrass_(3424743150).jpg"
+      "url": "https://static.golf.com.au/clubs/1000/uploads/news/wpga%20q%20school%202026.png",
+      "alt": "Four golfers hold their WPGA Tour qualifying school graduate placards",
+      "caption": "WPGA Tour qualifying school graduates at Neangar Park in Bendigo.",
+      "credit": "Golf Australia",
+      "sourceUrl": "https://golf.com.au/news/pro-career-boost-for-rathbone-at-wpga-q-school"
     }
   },
   "supercars": {
-    "headline": "Hazelwood and Kostecki stay together at Dick Johnson Racing",
-    "summary": "Todd Hazelwood has signed a multi-year extension to remain Brodie Kostecki’s endurance co-driver until at least 2030. The pair won Bathurst together in 2024 and 2026.",
+    "headline": "David Reynolds joins Dick Johnson Racing for 2027",
+    "summary": "The 2017 Bathurst winner returns to a full-time Supercars seat in the number 38 Ford Mustang. He replaces Rylan Gray and will race alongside Brodie Kostecki.",
     "source": "Supercars",
-    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-todd-hazelwood-enduro-contract-extension-dick-johnson-racing-brodie-kostecki-2030",
+    "sourceUrl": "https://www.supercars.com/news/supercars-news-2026-djr-david-reynolds-rylan-gray-silly-season-shock-shell-vpower-contract-confirms-dick-johnson",
     "publishedDate": "2026-12-15",
-    "updatedAt": "2026-12-15T07:06:27.294Z",
+    "updatedAt": "2026-12-15T19:04:18Z",
     "recentUrls": [
+      "https://www.supercars.com/news/supercars-news-2026-djr-david-reynolds-rylan-gray-silly-season-shock-shell-vpower-contract-confirms-dick-johnson",
       "https://www.supercars.com/news/supercars-news-2026-todd-hazelwood-enduro-contract-extension-dick-johnson-racing-brodie-kostecki-2030",
       "https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight",
       "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/",
