@@ -1,15 +1,18 @@
 {
-  "updatedAt": "2026-12-16T07:04:54.606Z",
-  "headline": "Banks drag the ASX lower as the Australian dollar slips",
+  "updatedAt": "2026-12-16T19:05:08.314Z",
+  "headline": "Wall Street steadies as oil rebounds and gold slides",
   "paragraphs": [
-    "Australian shares followed Wall Street down on Wednesday 16 December. The ASX 200 closed 1.32% lower at 8,721.80. Banks led the selling: Westpac fell 5.3% after warning that more borrowers were likely to come under pressure and bad-debt charges could rise. Commonwealth Bank lost 4.5%, and mining shares also weakened.",
-    "In New York’s Tuesday 15 December session, the S&P 500 closed down 1.30% at 6,893.46 and the Nasdaq-100 fell 0.86% to 25,728.48. Oracle’s earnings lifted its shares, but losses in other large technology companies outweighed that gain. US producer prices fell 0.1% in November as energy got cheaper, while service prices rose 0.5%, offering little reassurance that inflation was easing across the board.",
-    "The Reserve Bank’s Wednesday reference rate put the Australian dollar at 64.25 US cents, down from 64.45 on Tuesday. The Aussie fell alongside local shares; the reference figure is not an evening trading quote.",
-    "Oil rebounded while gold slipped. Brent futures were up 0.8% at US$83.82 a barrel around 4:20 pm Sydney time, after a US industry report pointed to a surprise drop in crude stocks. Reuters put spot gold down 0.7% at US$3,678.94 a troy ounce at 5:30 pm Sydney, as expectations of further US rate rises weighed on bullion. Both are trading snapshots, not closing prices."
+    "Wall Street regained some ground in Wednesday’s session, which was still open at the Sydney morning check. At 11:55 am New York time on 16 December, the S&P 500 was up 0.53% at 6,929.84 and the Nasdaq Composite was up 0.56% at 23,236.61. Chip shares gave back some of their early gains. US retail sales were flat in November, and December’s early business survey pointed to slower growth.",
+    "Australian shares had already closed lower on Wednesday 16 December. The ASX 200 fell 1.32% to 8,721.80, with Westpac down 5.3% and Commonwealth Bank down 4.5%. The Reserve Bank’s latest reference put the Australian dollar at 64.25 US cents, down from 64.45 on Tuesday. That is a Wednesday reference rate, not an overnight trading quote.",
+    "Oil and gold went in opposite directions. Brent futures climbed 3.7% to US$86.23 a barrel at 12:55 pm New York time after a larger-than-expected draw in US crude stocks. December Comex gold futures settled 2.65% lower at US$3,617.80 a troy ounce as expectations of further US rate rises weighed on the metal. That is a futures settlement, not a spot gold quote."
   ],
   "sources": [
     {
-      "label": "ABC News: Australian shares, banks and afternoon Brent quote",
+      "label": "Reuters: intraday S&P 500, Nasdaq and US economic data",
+      "url": "https://uk.marketscreener.com/news/wall-st-inches-up-in-choppy-trade-as-ai-rebound-wobbles-fed-hike-bets-linger-ce7850dcda8ef52c"
+    },
+    {
+      "label": "ABC News: Australian shares and the dollar",
       "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
     },
     {
@@ -17,28 +20,16 @@
       "url": "https://www.theaustralian.com.au/business/markets/westpac-agm-focus-on-housing-challenges-kpmg-decision-dow-falls-erase-2026-gains/live-coverage/83aece2ec99ccb83bd29c5446cc3926d"
     },
     {
-      "label": "Associated Press: Wall Street closing figures",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
-    },
-    {
-      "label": "Nasdaq: Nasdaq-100 index history",
-      "url": "https://indexes.nasdaq.com/index/History/NDX"
-    },
-    {
-      "label": "US Bureau of Labor Statistics: November producer prices",
-      "url": "https://www.bls.gov/news.release/ppi.htm"
-    },
-    {
       "label": "Reserve Bank: Australian dollar reference rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Brent and US oil inventories",
+      "label": "Reuters: Brent futures and US oil inventories",
       "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
     },
     {
-      "label": "Reuters: spot gold",
-      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/"
+      "label": "Wall Street Journal: December Comex gold settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2"
     }
   ]
 }
