@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-16T18:56:25.786Z",
+    "checkedAt": "2026-12-16T21:56:14.008Z",
     "entries": [
       {
         "id": "atsb-r44-east-arnhem-forced-landing-20261216",
@@ -128,6 +128,14 @@
         "summary": "Airservices Australia scheduled two overnight closures of all aircraft movement areas, from 11 pm to 5:30 am Queensland time on the nights of 16 and 17 December. The work covers pavement repairs and taxiway lighting. These are scheduled overnight closures, not a daytime airport shutdown.",
         "sourceLabel": "Airservices Australia · aeronautical circular H60/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
+      },
+      {
+        "id": "austrian-airlines-perth-vienna-perth-airport-20261216",
+        "date": "2026-12-16",
+        "headline": "PERTH AIRPORT • Austrian Airlines plans nonstop Vienna flights",
+        "summary": "Perth Airport says Austrian Airlines will fly nonstop between Perth and Vienna three times a week on a Boeing 787-9. The airline says the first Vienna departure is scheduled for 2 December 2027, with the initial season running through February 2028. Vienna would be Perth’s fourth nonstop European destination after London, Paris and Rome.",
+        "sourceLabel": "Perth Airport · 16 December announcement",
+        "sourceUrl": "https://www.perthairport.com.au/home/corporate/articles/2026/12/16/03/55/perth-to-vienna-service-to-take-off-with-austrian-airlines"
       },
       {
         "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
@@ -236,14 +244,6 @@
         "summary": "Virgin Australia’s Perth–Doha service resumed on 9 December, with Qatar Airways operating four flights a week on its behalf. The WA Government says Virgin’s service is due to go daily from 23 June 2027, taking the combined Perth–Doha schedule to two flights a day.",
         "sourceLabel": "WA Government · 9 December announcement",
         "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Virgin-Australia%27s-Doha-service-returns-to-strengthen-WA%27s-global-connectivity-20261209"
-      },
-      {
-        "id": "sydney-airport-summer-peak-t2-20261209",
-        "date": "2026-12-09",
-        "headline": "SYDNEY AIRPORT • T2 upgrades ahead of summer peak",
-        "summary": "Sydney Airport forecasts 5.94 million passengers from 11 December to 26 January, with Friday 18 December expected to be its busiest day. Seven new security lanes and eight automated bag drops are open at T2. If flying with checked bags, the airport recommends allowing two hours for domestic departures and three for international unless your airline advises otherwise. A 120-metre koala painted beside Runway 34 Left marks its partnership with Taronga.",
-        "sourceLabel": "Sydney Airport · 9 December 2026 announcement",
-        "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/gday-summer-giant-airfield-koala-welcomes-almost-six-million-passengers-to-sydney-airport"
       }
     ]
   }
