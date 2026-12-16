@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-16T10:00:47Z",
+    "checkedAt": "2026-12-16T18:55:55.735Z",
     "entries": [
+      {
+        "id": "liquid-radio-6925-am-20261216",
+        "date": "2026-12-16",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
+        "summary": "A listener near Masset, British Columbia, reported electronic music on 6925 kHz AM at about 0225 UTC on 16 December (1:25 pm Wednesday in Sydney). Listeners in Ohio and using a Wisconsin receiver separately logged clear Liquid Radio identifications later in the broadcast. These are North American reception reports, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174553.0.html"
+      },
       {
         "id": "spacebar-radio-6915-usb-20261216-0030",
         "date": "2026-12-16",
@@ -90,14 +98,6 @@
         "summary": "Glenn Hauser in Oklahoma logged Trenton Military on 6754 kHz USB at 0228 UTC on 13 December (1:28 pm Sunday in Sydney). He reported that its spoken time was 63 minutes slow. This is his dated reception observation, not an official fault notice, an exercise announcement or confirmation of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
-      },
-      {
-        "id": "steel-knight-prc160-hf-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • Marines set up an AN/PRC-160 during Steel Knight",
-        "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
-        "sourceLabel": "DVIDS · 1st Marine Division public photo report",
-        "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
       }
     ]
   },
