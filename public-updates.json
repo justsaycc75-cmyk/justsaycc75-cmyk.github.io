@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-15T20:56:06Z",
+    "checkedAt": "2026-12-16T01:00:00Z",
     "entries": [
+      {
+        "id": "zeppelin-radio-6925-am-20261215-1928",
+        "date": "2026-12-15",
+        "headline": "PIRATE LOG • Zeppelin Radio reported near 6925 kHz",
+        "summary": "Shortwave listeners reported music on 6924.87 kHz AM from 1928 UTC on 15 December (6:28 am Wednesday in Sydney). The thread attributed the signal to Zeppelin Radio; a second listener reported weak music later that evening. This was a reception report, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174541.0.html"
+      },
+      {
+        "id": "radio-dead-6280-am-20261215-1629",
+        "date": "2026-12-15",
+        "headline": "PIRATE LOG • Radio Dead reported on 6280 kHz AM",
+        "summary": "A listener reported hearing Radio Dead just above 6280 kHz from 1629 UTC on 15 December (3:29 am Wednesday in Sydney). The log records a station identification, a mix of music and sign-off at 1658 UTC. It does not establish reception in Australia.",
+        "sourceLabel": "HF Underground · dated firsthand listener log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174537.0.html"
+      },
       {
         "id": "4185-usb-holiday-log-77ljs-wtpk-20261215-0057",
         "date": "2026-12-15",
@@ -82,22 +98,6 @@
         "summary": "Glenn Hauser in Oklahoma logged Trenton Military on 6754 kHz USB at 0228 UTC on 13 December (1:28 pm Sunday in Sydney). He reported that its spoken time was 63 minutes slow. This is his dated reception observation, not an official fault notice, an exercise announcement or confirmation of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
-      },
-      {
-        "id": "steel-knight-prc160-hf-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • Marines set up an AN/PRC-160 during Steel Knight",
-        "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
-        "sourceLabel": "DVIDS · 1st Marine Division public photo report",
-        "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
