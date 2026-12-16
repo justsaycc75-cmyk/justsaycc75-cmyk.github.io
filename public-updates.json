@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-16T06:59:29Z",
+    "checkedAt": "2026-12-16T10:00:47Z",
     "entries": [
+      {
+        "id": "spacebar-radio-6915-usb-20261216-0030",
+        "date": "2026-12-16",
+        "headline": "PIRATE LOG • Spacebar Radio reported on 6915 kHz USB",
+        "summary": "A listener in British Columbia logged Spacebar Radio around 0030 UTC on 16 December (11:30 am Wednesday in Sydney), with station IDs drawn in the signal display followed by speech. A listener in Portland also reported seeing the image. This was North American reception, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174551.0.html"
+      },
       {
         "id": "zeppelin-radio-6925-am-20261215-1928",
         "date": "2026-12-15",
@@ -90,20 +98,29 @@
         "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
         "sourceLabel": "DVIDS · 1st Marine Division public photo report",
         "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-15T21:59:35Z",
+    "checkedAt": "2026-12-16T10:00:47Z",
     "entries": [
+      {
+        "id": "atsb-r44-east-arnhem-forced-landing-20261216",
+        "date": "2026-12-16",
+        "headline": "EAST ARNHEM LAND • ATSB brief describes helicopter forced landing",
+        "summary": "In a brief released on 16 December, the ATSB described a Robinson R44 that lost rotor speed after take-off during fire-control work on 5 November. It landed in a clearing and rolled over. The pilot and two passengers were unhurt. The brief summarises reported facts and is not a formal investigation finding.",
+        "sourceLabel": "Australian Transport Safety Bureau · occurrence brief",
+        "sourceUrl": "https://www.atsb.gov.au/occurrence-briefs/ab-2026-059",
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/R44_Robinson_helicopter_at_Bankstown_Airport.jpg",
+          "alt": "A Robinson R44 helicopter in flight over Bankstown Airport",
+          "caption": "Robinson R44 approaching Bankstown Airport in 2021. Archive photo, not the helicopter involved.",
+          "credit": "Daniel Zador / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:R44_Robinson_helicopter_at_Bankstown_Airport.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
         "date": "2026-12-15",
@@ -227,14 +244,6 @@
         "summary": "Airservices Australia lists runway 09/27 closed from 10 am to 4 pm Melbourne time on Wednesday 9 December and overnight from 10 pm to 6 am through Saturday morning. Flights use the alternate runway during the works. This is a planned runway closure, not an airport shutdown.",
         "sourceLabel": "Airservices Australia · temporary operating changes",
         "sourceUrl": "https://www.airservicesaustralia.com/community/environment/aircraft-noise/about-making-a-complaint/"
-      },
-      {
-        "id": "qatar-canberra-doha-daily-resumption-20261208",
-        "date": "2026-12-09",
-        "headline": "CANBERRA AIRPORT • Qatar Airways returns with daily Doha flights",
-        "summary": "Qatar Airways’ Boeing 777 landed at Canberra Airport on Wednesday 9 December, confirming the return of the daily Doha service. Flights stop in Melbourne, but passengers stay on the same aircraft. Canberra Airport’s chief executive says travellers clear customs in Canberra.",
-        "sourceLabel": "Region Canberra · 9 December arrival report",
-        "sourceUrl": "https://region.com.au/qatar-airways-brings-the-world-back-to-canberra-and-bargains-to-take-you-there/1022381/"
       }
     ]
   }
