@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-16T10:00:47Z",
+    "checkedAt": "2026-12-16T16:04:25.254Z",
     "entries": [
       {
         "id": "atsb-r44-east-arnhem-forced-landing-20261216",
@@ -120,6 +120,14 @@
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
+      },
+      {
+        "id": "airservices-gold-coast-pavement-closures-20261216",
+        "date": "2026-12-16",
+        "headline": "GOLD COAST AIRPORT • Overnight closures for pavement works",
+        "summary": "Airservices Australia scheduled two overnight closures of all aircraft movement areas, from 11 pm to 5:30 am Queensland time on the nights of 16 and 17 December. The work covers pavement repairs and taxiway lighting. These are scheduled overnight closures, not a daytime airport shutdown.",
+        "sourceLabel": "Airservices Australia · aeronautical circular H60/26",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
       },
       {
         "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
@@ -236,14 +244,6 @@
         "summary": "Sydney Airport forecasts 5.94 million passengers from 11 December to 26 January, with Friday 18 December expected to be its busiest day. Seven new security lanes and eight automated bag drops are open at T2. If flying with checked bags, the airport recommends allowing two hours for domestic departures and three for international unless your airline advises otherwise. A 120-metre koala painted beside Runway 34 Left marks its partnership with Taronga.",
         "sourceLabel": "Sydney Airport · 9 December 2026 announcement",
         "sourceUrl": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/gday-summer-giant-airfield-koala-welcomes-almost-six-million-passengers-to-sydney-airport"
-      },
-      {
-        "id": "melbourne-east-west-runway-works-20261209",
-        "date": "2026-12-09",
-        "headline": "MELBOURNE AIRPORT • East–west runway closes for works",
-        "summary": "Airservices Australia lists runway 09/27 closed from 10 am to 4 pm Melbourne time on Wednesday 9 December and overnight from 10 pm to 6 am through Saturday morning. Flights use the alternate runway during the works. This is a planned runway closure, not an airport shutdown.",
-        "sourceLabel": "Airservices Australia · temporary operating changes",
-        "sourceUrl": "https://www.airservicesaustralia.com/community/environment/aircraft-noise/about-making-a-complaint/"
       }
     ]
   }
