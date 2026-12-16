@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-16T01:00:00Z",
+    "checkedAt": "2026-12-16T06:59:29Z",
     "entries": [
       {
         "id": "zeppelin-radio-6925-am-20261215-1928",
@@ -68,22 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174479.0.html"
       },
       {
-        "id": "pirate-radio-boston-6935-am-20261213",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Pirate Radio Boston’s holiday show on 6935 kHz AM",
-        "summary": "A Hamilton, Ontario listener logged Christmas music from 2009 UTC on 13 December (7:09 am Monday in Sydney), with Pirate Radio Boston identifications at 2013 and 2030 UTC. The report places sign-off at 2057 UTC. This is a past Canadian reception report, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174477.0.html"
-      },
-      {
-        "id": "hour-of-propagation-6930-usb-20261213",
-        "date": "2026-12-13",
-        "headline": "PIRATE LOG • Hour of Propagation returns on 6930 kHz USB",
-        "summary": "Chris Smolinski in Maryland logged Hour of Propagation from 1751 to 1857 UTC on 13 December (4:51–5:57 am Monday in Sydney). Other listeners described organ music, a comic sermon and reception reports read on air. These are past North American reception logs, not an announced schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174463.0.html"
-      },
-      {
         "id": "unidentified-chinese-music-5005-20261213",
         "date": "2026-12-13",
         "headline": "UNIDENTIFIED SIGNAL • Chinese music reported on 5005 kHz",
@@ -98,6 +82,22 @@
         "summary": "Glenn Hauser in Oklahoma logged Trenton Military on 6754 kHz USB at 0228 UTC on 13 December (1:28 pm Sunday in Sydney). He reported that its spoken time was 63 minutes slow. This is his dated reception observation, not an official fault notice, an exercise announcement or confirmation of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68373.html"
+      },
+      {
+        "id": "steel-knight-prc160-hf-20261211",
+        "date": "2026-12-11",
+        "headline": "MILITARY HF • Marines set up an AN/PRC-160 during Steel Knight",
+        "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
+        "sourceLabel": "DVIDS · 1st Marine Division public photo report",
+        "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
+      },
+      {
+        "id": "free-north-korea-radio-7610-20261202",
+        "date": "2026-12-02",
+        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
+        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
