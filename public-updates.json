@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-16T16:04:25.254Z",
+    "checkedAt": "2026-12-16T18:56:25.786Z",
     "entries": [
       {
         "id": "atsb-r44-east-arnhem-forced-landing-20261216",
@@ -224,10 +224,10 @@
       {
         "id": "gold-coast-airport-overnight-works-h59-20261210",
         "date": "2026-12-10",
-        "headline": "GOLD COAST AIRPORT • Three overnight closures for pavement works",
-        "summary": "Airservices has scheduled the airfield to close to aircraft from 10:30 pm to 5:30 am Queensland time on the nights of 15, 16 and 17 December. Both runways and all taxiways will be unavailable during those windows. The notice is for overnight maintenance, not an all-day closure.",
-        "sourceLabel": "Airservices Australia · AIC H59/26 (PDF)",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h59.pdf"
+        "headline": "GOLD COAST AIRPORT • Original pavement works notice superseded",
+        "summary": "Airservices Australia replaced this 10 December notice (H59/26) with H60/26 on 16 December. Use the revised notice above for the current dates and hours.",
+        "sourceLabel": "Airservices Australia · replacement circular H60/26",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
       },
       {
         "id": "aviation-perth-doha-virgin-returns-20261209",
