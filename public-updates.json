@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-16T21:04:53Z",
+    "checkedAt": "2026-12-17T03:58:43.838Z",
     "entries": [
+      {
+        "id": "liquid-radio-6925-am-20261217",
+        "date": "2026-12-17",
+        "headline": "PIRATE LOG • Liquid Radio returns on 6925 kHz AM",
+        "summary": "A listener in northeast Ohio logged electronic music from 0222 UTC on 17 December (1:22 pm Thursday in Sydney) and heard Liquid Radio identify at 0235 UTC. An Ontario listener logged more music, and a Wisconsin receiver picked up the signal shortly before sign-off. This was a separate broadcast from the 16 December log, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174582.0.html"
+      },
+      {
+        "id": "radio-free-euphonia-6950-am-20261216",
+        "date": "2026-12-16",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6950 kHz AM",
+        "summary": "An Ontario listener logged Radio Free Euphonia from 2149 UTC on 16 December (8:49 am Thursday in Sydney), with several station identifications, songs by the Kinks and a surf medley by Junior Brown. Listeners in Ohio and Pennsylvania also reported reception. These are North American observations, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · firsthand listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174578.0.html"
+      },
       {
         "id": "liquid-radio-6925-am-20261216",
         "date": "2026-12-16",
@@ -82,22 +98,6 @@
         "summary": "Wojciech Zaremba in Legionowo, Poland, reported continuous Chinese music on 5005 kHz from 1300 UTC on 13 December (midnight Monday in Sydney). He said it differed from the familiar Firedrake music jammer. His report gives no confirmed station identification or mode. It is a past observation in Poland, not an identification of a jammer or evidence of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Wojciech Zaremba’s dated report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68372.html"
-      },
-      {
-        "id": "steel-knight-prc160-hf-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • Marines set up an AN/PRC-160 during Steel Knight",
-        "summary": "A 1st Marine Division photo report posted on 11 December shows an AN/PRC-160 HF radio being set up during Exercise Steel Knight 26 at Camp Pendleton, California, on 9 December. The public caption identifies Fox Company, 2nd Battalion, 1st Marines. No operating frequency or mode is given. This documents past exercise activity, not a transmission announcement or reception report.",
-        "sourceLabel": "DVIDS · 1st Marine Division public photo report",
-        "sourceUrl": "https://www.dvidshub.net/image/10153277/us-marines-fox-co-2nd-bn-1st-marines-conduct-live-fire-range-during-steel-knight"
-      },
-      {
-        "id": "free-north-korea-radio-7610-20261202",
-        "date": "2026-12-02",
-        "headline": "CLANDESTINE LOG • Free North Korea Radio reported near 7610 kHz",
-        "summary": "José Ronaldo Xavier in Cabedelo, Brazil, reported Free North Korea Radio near 7610 kHz from 2025–2038 UTC on 2 December (7:25–7:38 am Sydney on 3 December). His report, posted on 3 December, describes Korean speech and brief music with poor reception. The mode is not specified. This is past reception in Brazil, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · José Ronaldo Xavier’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68333.html"
       }
     ]
   },
