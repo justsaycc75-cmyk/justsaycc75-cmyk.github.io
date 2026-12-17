@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-17T03:58:43.838Z",
+    "checkedAt": "2026-12-17T07:04:45Z",
     "entries": [
       {
         "id": "liquid-radio-6925-am-20261217",
@@ -10,6 +10,14 @@
         "summary": "A listener in northeast Ohio logged electronic music from 0222 UTC on 17 December (1:22 pm Thursday in Sydney) and heard Liquid Radio identify at 0235 UTC. An Ontario listener logged more music, and a Wisconsin receiver picked up the signal shortly before sign-off. This was a separate broadcast from the 16 December log, not a schedule or evidence of Australian reception.",
         "sourceLabel": "HF Underground · firsthand listener reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174582.0.html"
+      },
+      {
+        "id": "unidentified-6935-20261217",
+        "date": "2026-12-17",
+        "headline": "UNIDENTIFIED SIGNAL • Music and tones reported on 6935 kHz",
+        "summary": "A North Carolina listener logged intermittent music and tones at 0014 UTC on 17 December (11:14 am Thursday in Sydney). The thread lists USB, while an Ontario listener reported AM and suggested AD149; the station identity remains unconfirmed. These are past North American observations, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated firsthand listening thread",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174581.0.html"
       },
       {
         "id": "radio-free-euphonia-6950-am-20261216",
@@ -44,36 +52,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174541.0.html"
       },
       {
-        "id": "radio-dead-6280-am-20261215-1629",
-        "date": "2026-12-15",
-        "headline": "PIRATE LOG • Radio Dead reported on 6280 kHz AM",
-        "summary": "A listener reported hearing Radio Dead just above 6280 kHz from 1629 UTC on 15 December (3:29 am Wednesday in Sydney). The log records a station identification, a mix of music and sign-off at 1658 UTC. It does not establish reception in Australia.",
-        "sourceLabel": "HF Underground · dated firsthand listener log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174537.0.html"
-      },
-      {
-        "id": "4185-usb-holiday-log-77ljs-wtpk-20261215-0057",
-        "date": "2026-12-15",
-        "headline": "PIRATE LOG • Holiday jazz heard on 4185 kHz USB",
-        "summary": "A Syracuse, New York listener heard Diana Krall on 4185 kHz USB from 0057 UTC on 15 December (11:57 am Tuesday in Sydney) and reported a 77LJS identification. A listener in Hamilton, Ontario reported a WTPK identification later in the same thread. These are past North American reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174524.0.html"
-      },
-      {
-        "id": "copycat-radio-6955-usb-20261215",
-        "date": "2026-12-15",
-        "headline": "PIRATE LOG • CopyCat Radio identified on 6955 kHz USB",
-        "summary": "Tony Pavick in Hope, British Columbia, logged the Monkees and a CopyCat Radio identification around 0014 UTC on 15 December (11:14 am Tuesday in Sydney). Other listeners reported 1960s music on 6955 kHz USB, with reception varying across North America. These are past overseas listening reports, not an announced schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · 15 December firsthand listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174522.0.html"
-      },
-      {
         "id": "stooges-radio-6965-usb-20261215",
         "date": "2026-12-15",
         "headline": "PIRATE LOG • Stooges Radio thread records 6965 kHz USB reception",
         "summary": "Tony Pavick in Hope, British Columbia, logged a slow-scan television signal followed by music on 6965 kHz USB at 2359 UTC on 15 December (10:59 am Wednesday in Sydney). The thread labels the station Stooges Radio; other North American listeners also reported old-time music. These are past overseas reception reports, not a schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · dated firsthand listening thread",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174549.0.html"
+      },
+      {
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. JORN uses shortwave signals reflected by the ionosphere for surveillance beyond the horizon. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       },
       {
         "id": "e11-29286-usb-20261214",
@@ -98,6 +90,14 @@
         "summary": "Wojciech Zaremba in Legionowo, Poland, reported continuous Chinese music on 5005 kHz from 1300 UTC on 13 December (midnight Monday in Sydney). He said it differed from the familiar Firedrake music jammer. His report gives no confirmed station identification or mode. It is a past observation in Poland, not an identification of a jammer or evidence of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Wojciech Zaremba’s dated report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68372.html"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
