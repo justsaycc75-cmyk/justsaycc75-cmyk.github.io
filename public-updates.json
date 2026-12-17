@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-16T21:56:14.008Z",
+    "checkedAt": "2026-12-17T00:59:04.029Z",
     "entries": [
+      {
+        "id": "atsb-townsville-a320-preliminary-20261217",
+        "date": "2026-12-17",
+        "headline": "TOWNSVILLE AIRPORT • ATSB releases preliminary report on runway near miss",
+        "summary": "In a preliminary report released on 17 December, the Australian Transport Safety Bureau says a Jetstar Airbus A320 was landing at Townsville on 7 October when a van stopped near the runway edge. Recorded data put the aircraft’s wheels about 6–9 metres above ground as it crossed the runway threshold. The aircraft landed safely and no one was injured. The investigation is continuing; this is not a finding of cause.",
+        "sourceLabel": "Australian Transport Safety Bureau · preliminary report",
+        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2026-100",
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/20230821_Airbus_A320-232_of_Jetstar_%28VH-VGQ%29_at_SYD.jpg",
+          "alt": "Jetstar Airbus A320 VH-VGQ at Sydney Airport",
+          "caption": "Archive photo: the same Jetstar Airbus A320 at Sydney Airport in August 2023, not the Townsville occurrence.",
+          "credit": "Windmemories / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230821_Airbus_A320-232_of_Jetstar_(VH-VGQ)_at_SYD.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "atsb-r44-east-arnhem-forced-landing-20261216",
         "date": "2026-12-16",
@@ -236,14 +253,6 @@
         "summary": "Airservices Australia replaced this 10 December notice (H59/26) with H60/26 on 16 December. Use the revised notice above for the current dates and hours.",
         "sourceLabel": "Airservices Australia · replacement circular H60/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
-      },
-      {
-        "id": "aviation-perth-doha-virgin-returns-20261209",
-        "date": "2026-12-09",
-        "headline": "PERTH AIRPORT • Virgin Australia’s Doha flights return",
-        "summary": "Virgin Australia’s Perth–Doha service resumed on 9 December, with Qatar Airways operating four flights a week on its behalf. The WA Government says Virgin’s service is due to go daily from 23 June 2027, taking the combined Perth–Doha schedule to two flights a day.",
-        "sourceLabel": "WA Government · 9 December announcement",
-        "sourceUrl": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Virgin-Australia%27s-Doha-service-returns-to-strengthen-WA%27s-global-connectivity-20261209"
       }
     ]
   }
