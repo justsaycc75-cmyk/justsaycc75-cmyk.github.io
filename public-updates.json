@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-17T07:04:45Z",
+    "checkedAt": "2026-12-17T18:58:34.664Z",
     "entries": [
+      {
+        "id": "wtpk-77ljs-6930-20261217",
+        "date": "2026-12-17",
+        "headline": "PIRATE LOG • WTPK / 77LJS reported on 6930 kHz USB",
+        "summary": "A Maryland listener logged music at 17:53 UTC on 17 December (4:53 am Friday in Sydney). An Ontario listener later reported a WTPK identification jingle at 18:32 UTC. These were North American reception reports, not an Australian reception report or a broadcast schedule.",
+        "sourceLabel": "HF Underground: firsthand WTPK / 77LJS logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174611.0.html"
+      },
+      {
+        "id": "vexis-6930-20261217",
+        "date": "2026-12-17",
+        "headline": "PIRATE LOG • Vexis Radio heard on 6930 kHz USB",
+        "summary": "Listeners reported a separate broadcast beginning at 13:05 UTC on 17 December (12:05 am Friday in Sydney). An Ontario listener heard a Vexis Radio identification shortly after sign-on. This was North American reception, not a broadcast schedule.",
+        "sourceLabel": "HF Underground: firsthand Vexis Radio logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174597.0.html"
+      },
       {
         "id": "liquid-radio-6925-am-20261217",
         "date": "2026-12-17",
@@ -82,22 +98,6 @@
         "summary": "Glenn Hauser in Oklahoma reported hearing the end of a coded message on 15016 kHz USB at 2316 UTC on 14 December (10:16 am Tuesday in Sydney). He described unusually strong echo and could not make out the tactical callsign. This is a past listener observation, not an official exercise announcement or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68379.html"
-      },
-      {
-        "id": "unidentified-chinese-music-5005-20261213",
-        "date": "2026-12-13",
-        "headline": "UNIDENTIFIED SIGNAL • Chinese music reported on 5005 kHz",
-        "summary": "Wojciech Zaremba in Legionowo, Poland, reported continuous Chinese music on 5005 kHz from 1300 UTC on 13 December (midnight Monday in Sydney). He said it differed from the familiar Firedrake music jammer. His report gives no confirmed station identification or mode. It is a past observation in Poland, not an identification of a jammer or evidence of Australian reception.",
-        "sourceLabel": "Hard-Core-DX · Wojciech Zaremba’s dated report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68372.html"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
