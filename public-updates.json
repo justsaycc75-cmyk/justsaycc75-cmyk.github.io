@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-17T18:58:34.664Z",
+    "checkedAt": "2026-12-17T21:04:20Z",
     "entries": [
       {
         "id": "wtpk-77ljs-6930-20261217",
@@ -60,20 +60,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174550.0.html"
       },
       {
-        "id": "zeppelin-radio-6925-am-20261215-1928",
-        "date": "2026-12-15",
-        "headline": "PIRATE LOG • Zeppelin Radio reported near 6925 kHz",
-        "summary": "Shortwave listeners reported music on 6924.87 kHz AM from 1928 UTC on 15 December (6:28 am Wednesday in Sydney). The thread attributed the signal to Zeppelin Radio; a second listener reported weak music later that evening. This was a reception report, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174541.0.html"
-      },
-      {
-        "id": "stooges-radio-6965-usb-20261215",
-        "date": "2026-12-15",
-        "headline": "PIRATE LOG • Stooges Radio thread records 6965 kHz USB reception",
-        "summary": "Tony Pavick in Hope, British Columbia, logged a slow-scan television signal followed by music on 6965 kHz USB at 2359 UTC on 15 December (10:59 am Wednesday in Sydney). The thread labels the station Stooges Radio; other North American listeners also reported old-time music. These are past overseas reception reports, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · dated firsthand listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174549.0.html"
+        "id": "drm-5980-oklahoma-20261216",
+        "date": "2026-12-16",
+        "headline": "UNUSUAL SIGNAL • DRM signal reported near 5980 kHz outside listed times",
+        "summary": "Glenn Hauser in Oklahoma reported a strong digital radio signal spanning 5975–5985 kHz at 0716 UTC on 16 December (6:16 pm Wednesday in Sydney). He described it as DRM and tentatively attributed it to TDF in France, noting that the schedules he checked listed other times. The transmitter identity was not confirmed. This is a past US observation, not evidence of Australian reception or a current transmission schedule.",
+        "sourceLabel": "Hard-Core-DX · Glenn Hauser’s 16 December reception report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68382.html"
       },
       {
         "id": "jorn-canada-training-defencesa-20261215",
@@ -98,6 +90,14 @@
         "summary": "Glenn Hauser in Oklahoma reported hearing the end of a coded message on 15016 kHz USB at 2316 UTC on 14 December (10:16 am Tuesday in Sydney). He described unusually strong echo and could not make out the tactical callsign. This is a past listener observation, not an official exercise announcement or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68379.html"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
