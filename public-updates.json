@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-18T06:57:28Z",
+    "checkedAt": "2026-12-18T13:04:15.285Z",
     "entries": [
+      {
+        "id": "valley-girl-radio-6930-usb-20261218",
+        "date": "2026-12-18",
+        "headline": "PIRATE RADIO • Valley Girl Radio heard on 6930 kHz USB",
+        "summary": "A listener reported the Christmas special signing on with Frank Zappa's Valley Girl at 12:50 UTC on 18 December (11:50 pm Sydney). Other listeners logged the same programme, including Cyndi Lauper. This was a North American listener report, not confirmed reception in Australia.",
+        "sourceLabel": "HF Underground · listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174643.0.html"
+      },
       {
         "id": "unidentified-6950-usb-20261218",
         "date": "2026-12-18",
@@ -90,14 +98,6 @@
         "summary": "HF Underground contributor Kris, based in northern Poland, recorded E11 on 29286 kHz USB at 0600 UTC on 14 December (5 pm Monday in Sydney), marking the reception as direct on his Kiwi receiver. His dated log records an S9 signal and the group 948/00. This is a past overseas observation, not a transmission schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · Kris’s dated 14 December E11 reception log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528571.html"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
