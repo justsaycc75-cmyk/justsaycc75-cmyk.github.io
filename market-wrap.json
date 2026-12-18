@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T07:04:17.870Z",
-  "headline": "Banks and tech lift the ASX after Wall Street’s chip rally",
+  "updatedAt": "2026-12-18T18:57:05.574Z",
+  "headline": "Wall Street’s rebound broadens as gold falls and Brent nears US$90",
   "paragraphs": [
-    "Australian shares followed Wall Street higher on Friday 18 December. The ASX 200 closed up 0.73% at 8,788.30, with technology stocks and the big banks doing much of the lifting. Commonwealth Bank rose 1.39%, while Woolworths bucked the rally as disruption to its online shopping continued.",
-    "In New York’s Thursday session, the S&P 500 closed up 3.19% at 7,196.60 and the Nasdaq-100 gained 4.28% to 27,406.29. Nvidia and other chipmakers drove a second day of gains. Reuters reported that investors were buying back into tech after a selloff, even as US restrictions on advanced chip exports remained in focus.",
-    "The Australian dollar climbed from 64.03 to 64.66 US cents in the Reserve Bank’s Thursday and Friday reference rates. That’s a dated comparison, not a live quote. Westpac pointed to a softer US dollar and a better-than-expected Australian unemployment reading as support for the Aussie.",
-    "Brent crude futures eased to US$89.49 a barrel at 3:20 pm Sydney time, after settling 4.04% higher at US$89.66 on Thursday. Reuters linked the earlier jump to worries about Middle East supply disruption. Spot gold was down 0.5% at US$3,675.76 per troy ounce at 5:24 pm Sydney time, as expectations of further US rate rises weighed on bullion. Both commodity readings are intraday."
+    "The ASX 200 closed Friday 18 December up 0.73% at 8,788.30 and is now closed for the weekend. Big banks and technology stocks led the Australian gains after Thursday’s strong Wall Street session; Commonwealth Bank rose 1.39%.",
+    "Friday’s New York rally spread beyond chipmakers. At 11:49 am New York time (3:49 am Saturday Sydney), the S&P 500 was up 1.60% at 7,311.86 and the Nasdaq Composite was up 1.54% at 24,795.78. Reuters reported that gains in big tech and financials outweighed a drop in Micron after the chipmaker warned of weaker demand. These are intraday readings, not closing levels.",
+    "The Reserve Bank’s Friday reference rate put the Australian dollar at 64.66 US cents, up from 64.03 on Thursday. Reuters reported it near 64.70 US cents at the New York open. The Aussie’s rise didn’t translate into strength for gold: spot bullion was down 1.2% at US$3,651 a troy ounce at 3:58 am Sydney, with higher US yields and expectations of further rate rises weighing on it.",
+    "Brent futures recovered to US$89.93 a barrel at 12:55 am Saturday Sydney, up about 0.3% from Thursday’s settlement after trading lower earlier. Reuters reported that worries about Middle East supply kept oil on track for a weekly gain. The Brent and gold figures are snapshots from different times, not settlements."
   ],
   "sources": [
     {
@@ -13,20 +13,16 @@
       "url": "https://www.news.com.au/finance/markets/australian-markets/tech-sector-and-big-four-banks-lift-asx-following-strong-wall-street-surge/news-story/3dcde9790ce7147c29e1799df7fe6ca2"
     },
     {
-      "label": "Reuters: Wall Street close",
-      "url": "https://uk.marketscreener.com/news/stocks-surge-nasdaq-leaps-more-than-4-as-tech-powers-rally-ce7850dddc8bfe23"
-    },
-    {
-      "label": "Nasdaq: Nasdaq-100 index close",
-      "url": "https://indexes.nasdaq.com/index/History/NDX"
+      "label": "Reuters: Friday Wall Street session",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
     },
     {
       "label": "Reserve Bank: exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Westpac: 18 December market context",
-      "url": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport18Dec2026.pdf#page=1"
+      "label": "Reuters: Australian dollar in New York",
+      "url": "https://www.efxdata.com/insights/014a3f3c536e6d00cff20e4df7086f26.html"
     },
     {
       "label": "Reuters: Brent futures",
