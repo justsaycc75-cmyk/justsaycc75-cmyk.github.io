@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-18T03:56:23.835Z",
+    "checkedAt": "2026-12-18T06:57:28Z",
     "entries": [
+      {
+        "id": "unidentified-6950-usb-20261218",
+        "date": "2026-12-18",
+        "headline": "UNIDENTIFIED SIGNAL • Music and computer voices on 6950 kHz USB",
+        "summary": "A northeast Ohio listener logged music and a repeated spoken word on 6950 kHz USB at 0124 UTC on 18 December (12:24 pm Friday in Sydney). He reported computer voices before the signal stopped at 0129 UTC. Other listeners reported reception in Wisconsin and through a Texas remote receiver. No station identification was confirmed. These are past US observations, not a schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · dated firsthand and remote-receiver reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174632.0.html"
+      },
       {
         "id": "liquid-radio-6925-am-20261218",
         "date": "2026-12-18",
@@ -60,22 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174578.0.html"
       },
       {
-        "id": "liquid-radio-6925-am-20261216",
-        "date": "2026-12-16",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "A listener near Masset, British Columbia, reported electronic music on 6925 kHz AM at about 0225 UTC on 16 December (1:25 pm Wednesday in Sydney). Listeners in Ohio and using a Wisconsin receiver separately logged clear Liquid Radio identifications later in the broadcast. These are North American reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174553.0.html"
-      },
-      {
-        "id": "spacebar-radio-6915-usb-20261216-0030",
-        "date": "2026-12-16",
-        "headline": "PIRATE LOG • Spacebar Radio moves from 6925 to 6915 kHz USB",
-        "summary": "Tony Pavick in Hope, British Columbia, logged rock music and tones on 6925 kHz USB from 0007 UTC on 16 December (11:07 am Wednesday in Sydney). A Masset listener then followed the signal to 6915 kHz USB and reported Spacebar Radio identifications in the signal display, followed by speech. These are past Canadian reception reports, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174550.0.html"
-      },
-      {
         "id": "drm-5980-oklahoma-20261216",
         "date": "2026-12-16",
         "headline": "UNUSUAL SIGNAL • DRM signal reported near 5980 kHz outside listed times",
@@ -98,6 +90,14 @@
         "summary": "HF Underground contributor Kris, based in northern Poland, recorded E11 on 29286 kHz USB at 0600 UTC on 14 December (5 pm Monday in Sydney), marking the reception as direct on his Kiwi receiver. His dated log records an S9 signal and the group 948/00. This is a past overseas observation, not a transmission schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · Kris’s dated 14 December E11 reception log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528571.html"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
