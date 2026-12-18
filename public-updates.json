@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-18T13:04:15.285Z",
+    "checkedAt": "2026-12-18T16:00:32.596Z",
     "entries": [
+      {
+        "id": "radio-monique-6330-am-20261218",
+        "date": "2026-12-18",
+        "headline": "PIRATE RADIO • Radio Monique International heard on 6330 kHz AM",
+        "summary": "A listener using a UK remote receiver heard music on 6330 kHz AM at 14:19 UTC on 18 December (1:19 am Saturday in Sydney) and logged a Radio Monique jingle seven minutes later. Another listener independently heard the station identification. This is a reception report, not a schedule or confirmation of reception in Australia.",
+        "sourceLabel": "HF Underground · listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174651.0.html"
+      },
       {
         "id": "valley-girl-radio-6930-usb-20261218",
         "date": "2026-12-18",
@@ -90,14 +98,6 @@
         "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. JORN uses shortwave signals reflected by the ionosphere for surveillance beyond the horizon. This is training news, not an announced listening frequency or transmission schedule.",
         "sourceLabel": "Defence SA · 15 December public report",
         "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
-      },
-      {
-        "id": "e11-29286-usb-20261214",
-        "date": "2026-12-14",
-        "headline": "NUMBERS LOG • E11 reported on 29286 kHz USB",
-        "summary": "HF Underground contributor Kris, based in northern Poland, recorded E11 on 29286 kHz USB at 0600 UTC on 14 December (5 pm Monday in Sydney), marking the reception as direct on his Kiwi receiver. His dated log records an S9 signal and the group 948/00. This is a past overseas observation, not a transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris’s dated 14 December E11 reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.msg528571.html"
       }
     ]
   },
