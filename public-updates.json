@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-18T19:01:44.380Z",
+    "checkedAt": "2026-12-18T21:05:37Z",
     "entries": [
+      {
+        "id": "radio-free-euphonia-6955-am-20261218",
+        "date": "2026-12-18",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
+        "summary": "A listener in Westminster, Maryland logged music on 6955 kHz AM at 2056 UTC on 18 December (7:56 am Saturday in Sydney), followed by a station identification at 2102 UTC. This is a dated US reception report, not a broadcast schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · firsthand Maryland listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174661.0.html"
+      },
+      {
+        "id": "frs-holiday-announcement-20261218",
+        "date": "2026-12-18",
+        "headline": "FREE RADIO • FRS announces 20 December holiday broadcast",
+        "summary": "An 18 December announcement lists Free Radio Service Holland's festive broadcast for 0852–1335 UTC on 20 December: 7:52 pm Sunday to 12:35 am Monday in Sydney. Listed frequencies are 7400, 7700, 9300 and 12085 kHz; the announcement does not specify mode. This is a planned broadcast, with reception in Australia unconfirmed. Check the linked notice for details.",
+        "sourceLabel": "Shortwave Central · dated FRS announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/frs-holiday-programming-on-december-20th.html"
+      },
       {
         "id": "weekend-music-radio-3975-am-20261218",
         "date": "2026-12-18",
@@ -44,6 +60,14 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174630.0.html"
       },
       {
+        "id": "e11-12385-usb-20261217",
+        "date": "2026-12-17",
+        "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB",
+        "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Kris's dated E11 listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
+      },
+      {
         "id": "copycat-6955-usb-20261217",
         "date": "2026-12-17",
         "headline": "PIRATE LOG • Copycat Radio heard on 6955 kHz USB",
@@ -52,52 +76,28 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174628.0.html"
       },
       {
-        "id": "wtpk-77ljs-6930-20261217",
-        "date": "2026-12-17",
-        "headline": "PIRATE LOG • WTPK / 77LJS reported on 6930 kHz USB",
-        "summary": "A Maryland listener logged music at 17:53 UTC on 17 December (4:53 am Friday in Sydney). An Ontario listener later reported a WTPK identification jingle at 18:32 UTC. These were North American reception reports, not an Australian reception report or a broadcast schedule.",
-        "sourceLabel": "HF Underground: firsthand WTPK / 77LJS logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174611.0.html"
-      },
-      {
-        "id": "vexis-6930-20261217",
-        "date": "2026-12-17",
-        "headline": "PIRATE LOG • Vexis Radio heard on 6930 kHz USB",
-        "summary": "Listeners reported a separate broadcast beginning at 13:05 UTC on 17 December (12:05 am Friday in Sydney). An Ontario listener heard a Vexis Radio identification shortly after sign-on. This was North American reception, not a broadcast schedule.",
-        "sourceLabel": "HF Underground: firsthand Vexis Radio logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174597.0.html"
-      },
-      {
-        "id": "liquid-radio-6925-am-20261217",
-        "date": "2026-12-17",
-        "headline": "PIRATE LOG • Liquid Radio returns on 6925 kHz AM",
-        "summary": "A listener in northeast Ohio logged electronic music from 0222 UTC on 17 December (1:22 pm Thursday in Sydney) and heard Liquid Radio identify at 0235 UTC. An Ontario listener logged more music, and a Wisconsin receiver picked up the signal shortly before sign-off. This was a separate broadcast from the 16 December log, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174582.0.html"
-      },
-      {
-        "id": "unidentified-6935-20261217",
-        "date": "2026-12-17",
-        "headline": "UNIDENTIFIED SIGNAL • Music and tones reported on 6935 kHz",
-        "summary": "A North Carolina listener logged intermittent music and tones at 0014 UTC on 17 December (11:14 am Thursday in Sydney). The thread lists USB, while an Ontario listener reported AM and suggested AD149; the station identity remains unconfirmed. These are past North American observations, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand listening thread",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174581.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6950-am-20261216",
-        "date": "2026-12-16",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6950 kHz AM",
-        "summary": "An Ontario listener logged Radio Free Euphonia from 2149 UTC on 16 December (8:49 am Thursday in Sydney), with several station identifications, songs by the Kinks and a surf medley by Junior Brown. Listeners in Ohio and Pennsylvania also reported reception. These are North American observations, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · firsthand listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174578.0.html"
-      },
-      {
         "id": "drm-5980-oklahoma-20261216",
         "date": "2026-12-16",
         "headline": "UNUSUAL SIGNAL • DRM signal reported near 5980 kHz outside listed times",
         "summary": "Glenn Hauser in Oklahoma reported a strong digital radio signal spanning 5975–5985 kHz at 0716 UTC on 16 December (6:16 pm Wednesday in Sydney). He described it as DRM and tentatively attributed it to TDF in France, noting that the schedules he checked listed other times. The transmitter identity was not confirmed. This is a past US observation, not evidence of Australian reception or a current transmission schedule.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s 16 December reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68382.html"
+      },
+      {
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. JORN uses HF radar and ionospheric reflection for surveillance beyond the horizon. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
