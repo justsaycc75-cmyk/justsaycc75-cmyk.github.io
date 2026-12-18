@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-18T19:01:44.380Z",
+    "checkedAt": "2026-12-18T21:56:38.121Z",
     "entries": [
+      {
+        "id": "qatar-western-sydney-doha-sales-20261219",
+        "date": "2026-12-19",
+        "headline": "WESTERN SYDNEY AIRPORT • Qatar Airways lists 19 December for Doha ticket sales",
+        "summary": "Qatar Airways lists 19 December as the booking release date for its nonstop Western Sydney–Doha service. The first flight is scheduled to leave Doha on 15 December 2027, with three flights a week in each direction. The route is not flying yet.",
+        "sourceLabel": "Qatar Airways · Western Sydney route and sale dates",
+        "sourceUrl": "https://www.qatarairways.com/en-au/offers/western-sydney.html",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Qatar_Airways_%28A7-BEV%29_Boeing_777-3DZ%28ER%29_at_Sydney_Airport.jpg/1280px-Qatar_Airways_%28A7-BEV%29_Boeing_777-3DZ%28ER%29_at_Sydney_Airport.jpg",
+          "alt": "A Qatar Airways Boeing 777-300ER on approach at Sydney Kingsford Smith Airport",
+          "caption": "Qatar Airways Boeing 777-300ER at Sydney Kingsford Smith, August 2018. Archive photo, not the Western Sydney service; resized and displayed cropped.",
+          "credit": "Bidgee / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_(A7-BEV)_Boeing_777-3DZ(ER)_at_Sydney_Airport.jpg",
+          "license": "CC BY-SA 3.0 AU",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+        }
+      },
       {
         "id": "atsb-qantaslink-a220-low-fuel-townsville-20261218",
         "date": "2026-12-18",
@@ -128,6 +145,14 @@
         "summary": "The ATSB says a Bell 212 helicopter and a Sling 2 training aircraft passed about nine metres apart horizontally and 80 feet vertically at Moorabbin in November 2025. Both crews continued their approaches. The 18 December interim report sets out the evidence so far, not findings about cause.",
         "sourceLabel": "ATSB · Moorabbin interim report",
         "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2025-070"
+      },
+      {
+        "id": "qantaslink-a220-industrial-action-20261218",
+        "date": "2026-12-18",
+        "headline": "QANTASLINK • Airline updates advice on planned A220 pilot action",
+        "summary": "In its 6 pm Sydney update on 18 December, Qantas said National Jet Systems pilots planned industrial action from 20 to 27 December. Airbus A220 flights remain scheduled, but some may face delays, changes or cancellations. Qantas says other aircraft types are not affected and lists flexible options for eligible bookings.",
+        "sourceLabel": "Qantas · travel advice and eligible flight numbers",
+        "sourceUrl": "https://www.qantas.com/en-au/travel-information/updates"
       },
       {
         "id": "atsb-townsville-a320-preliminary-20261217",
@@ -225,40 +250,6 @@
           "caption": "Jandakot Airport from the public viewing area in August 2023. Archive photo, not the incident.",
           "credit": "Calistemon / Wikimedia Commons",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jandakot_Airport,_August_2023_02.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      },
-      {
-        "id": "casa-wsi-fire-staffing-review-20261213",
-        "date": "2026-12-13",
-        "headline": "WESTERN SYDNEY AIRPORT • CASA reviewing firefighting staffing during landing",
-        "summary": "CASA told ABC News it is looking into a temporary reduction in firefighting cover at Western Sydney International during the 4 December arrival of a Singapore Airlines A350. Airservices Australia said cover had returned to its usual category before departure and said it believed no rule was breached. CASA has not announced a finding.",
-        "sourceLabel": "ABC News · 13 December report with CASA and Airservices responses ↗",
-        "sourceUrl": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064",
-        "photo": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Singapore_Airlines_Airbus_a350.jpg",
-          "alt": "A Singapore Airlines Airbus A350 on approach to Sydney Kingsford Smith Airport",
-          "caption": "Archive photo: a Singapore Airlines A350 at Sydney Kingsford Smith in April 2025, not the Western Sydney arrival under review.",
-          "credit": "Random asian wonton 123 / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Airbus_a350.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      },
-      {
-        "id": "iasc-qantas-cathay-korea-codeshare-2026-12-11",
-        "date": "2026-12-11",
-        "headline": "QANTAS • Bid to expand Cathay Pacific codeshare to Seoul",
-        "summary": "Qantas has applied for 300 seats a week in each direction to expand its codeshare on Cathay Pacific flights between Hong Kong and Seoul Incheon. The application is still under consideration. It does not add a new nonstop flight from Australia.",
-        "sourceLabel": "International Air Services Commission",
-        "sourceUrl": "https://www.iasc.gov.au/cases/2026-dec/korea-11-december-2026",
-        "photo": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20251024_Airbus_A350-941_of_Cathay_Pacific_%28B-LRJ%29_on_final_approach_at_HKG.jpg/960px-20251024_Airbus_A350-941_of_Cathay_Pacific_%28B-LRJ%29_on_final_approach_at_HKG.jpg",
-          "alt": "Cathay Pacific Airbus A350 on final approach to Hong Kong International Airport",
-          "caption": "Cathay Pacific A350 approaching Hong Kong, October 2025 archive",
-          "credit": "Windmemories",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251024_Airbus_A350-941_of_Cathay_Pacific_(B-LRJ)_on_final_approach_at_HKG.jpg",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
