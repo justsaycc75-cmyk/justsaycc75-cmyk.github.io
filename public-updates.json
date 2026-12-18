@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-18T03:56:23.835Z",
+    "checkedAt": "2026-12-18T06:59:37.302Z",
     "entries": [
+      {
+        "id": "atsb-qantaslink-a220-low-fuel-townsville-20261218",
+        "date": "2026-12-18",
+        "headline": "TOWNSVILLE AIRPORT • QantasLink A220 landed with reserves intact after fuel emergency",
+        "summary": "The ATSB’s 18 December report says a QantasLink flight from Brisbane missed two approaches in poor visibility on 23 September. The crew declared a fuel emergency on the third approach and landed with about 440 kilograms above the required reserve. The ATSB discontinued its investigation after assessing that the crew responded appropriately.",
+        "sourceLabel": "ATSB · Townsville low-fuel report",
+        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2026-098",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg/1280px-QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg",
+          "alt": "QantasLink Airbus A220-300 VH-X4A climbing out of Canberra",
+          "caption": "Canberra archive, June 2024: the same aircraft, not the Townsville incident. Image resized and displayed cropped.",
+          "credit": "Robert Myers · Wikimedia Commons · QantasLink, operated by National Jet Systems, (VH-X4A) Airbus A220-300 departing Canberra Airport.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg",
+          "license": "CC BY-SA 3.0 AU",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+        }
+      },
       {
         "id": "atsb-townsville-a320-preliminary-20261217",
         "date": "2026-12-17",
@@ -245,14 +262,6 @@
         "summary": "Brisbane Airport says Röhlig Logistics will move into a purpose-built facility in its Airport Industrial Park. The warehouse will cover more than 5,300 square metres, with room for about 25 staff. The airport expects it to be ready in late 2027.",
         "sourceLabel": "Brisbane Airport · 11 December announcement",
         "sourceUrl": "https://newsroom.bne.com.au/global-logistics-operator-chooses-brisbane-airport-for-queensland-expansion/"
-      },
-      {
-        "id": "melbourne-airport-international-summer-qatar-20261210",
-        "date": "2026-12-10",
-        "headline": "MELBOURNE AIRPORT • Qatar adds flights as international travel grows",
-        "summary": "Melbourne Airport says Qatar Airways is adding a third daily Doha flight and a daily Melbourne–Auckland return service this week. The airport forecasts more than 2.8 million international travellers across December and January, up 7% on last year, with more than 50,000 expected on Friday 8 January.",
-        "sourceLabel": "Melbourne Airport · 10 December announcement",
-        "sourceUrl": "https://melbourneairport.com.au/corporate/melbourne-airport-set-for-busiest-international-summer-on-record"
       }
     ]
   }
