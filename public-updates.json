@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-17T21:04:20Z",
+    "checkedAt": "2026-12-18T00:59:56.718Z",
     "entries": [
+      {
+        "id": "copycat-6955-usb-20261217",
+        "date": "2026-12-17",
+        "headline": "PIRATE LOG • Copycat Radio heard on 6955 kHz USB",
+        "summary": "A listener on Washington’s Olympic Peninsula logged music at 23:25 UTC on 17 December (10:25 am Friday in Sydney), followed by a Morse-code identification and a slow-scan television image at 23:32 UTC. A listener in British Columbia also reported reception. These were North American reports, not a broadcast schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground: firsthand Copycat Radio reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174628.0.html"
+      },
       {
         "id": "wtpk-77ljs-6930-20261217",
         "date": "2026-12-17",
@@ -90,14 +98,6 @@
         "summary": "Glenn Hauser in Oklahoma reported hearing the end of a coded message on 15016 kHz USB at 2316 UTC on 14 December (10:16 am Tuesday in Sydney). He described unusually strong echo and could not make out the tactical callsign. This is a past listener observation, not an official exercise announcement or evidence of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s dated reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68379.html"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
