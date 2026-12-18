@@ -1,44 +1,40 @@
 {
-  "updatedAt": "2026-12-17T18:58:49.818Z",
-  "headline": "Chip shares lead a second Wall Street rally as Brent nears US$90",
+  "updatedAt": "2026-12-18T07:04:17.870Z",
+  "headline": "Banks and tech lift the ASX after Wall Street’s chip rally",
   "paragraphs": [
-    "Wall Street’s rebound gathered pace on Thursday 17 December in New York. The S&P 500 was up 2.78% at 7,167.74 at 3:48 am Friday Sydney time. At 5:56 am the Nasdaq-100 was up 4.07% at 27,320.99. Both were intraday readings, not closing figures. Nvidia and other chipmakers led the gains as investors watched a US Senate hearing on chip exports and awaited Micron’s results.",
-    "Australia had already closed before the US rally. The ASX 200 ended Thursday up just 0.03% at 8,724.40. Technology and healthcare helped it snap a four-day losing streak, but most of the early gain faded as unemployment fell to 4.8%, reducing expectations of an early Reserve Bank rate cut.",
-    "The Australian dollar slipped from 64.25 to 64.03 US cents in Thursday’s Reserve Bank reference rates, which are not live quotes. Later, Reuters reported that the US dollar eased against a basket of major currencies. The euro gained after the European Central Bank raised rates by a quarter of a percentage point, while the Bank of England held steady.",
-    "Brent crude futures rose 3.64% to US$89.32 a barrel at 5:17 am Sydney time on Friday. Reuters linked the rise to worries about supply after tanker attacks in the Middle East. Spot gold was up 0.5% to US$3,678.50 a troy ounce at 3:48 am Sydney time. A softer US dollar helped gold recover from Wednesday’s two-week low, although the prospect of further US rate rises limited the bounce."
+    "Australian shares followed Wall Street higher on Friday 18 December. The ASX 200 closed up 0.73% at 8,788.30, with technology stocks and the big banks doing much of the lifting. Commonwealth Bank rose 1.39%, while Woolworths bucked the rally as disruption to its online shopping continued.",
+    "In New York’s Thursday session, the S&P 500 closed up 3.19% at 7,196.60 and the Nasdaq-100 gained 4.28% to 27,406.29. Nvidia and other chipmakers drove a second day of gains. Reuters reported that investors were buying back into tech after a selloff, even as US restrictions on advanced chip exports remained in focus.",
+    "The Australian dollar climbed from 64.03 to 64.66 US cents in the Reserve Bank’s Thursday and Friday reference rates. That’s a dated comparison, not a live quote. Westpac pointed to a softer US dollar and a better-than-expected Australian unemployment reading as support for the Aussie.",
+    "Brent crude futures eased to US$89.49 a barrel at 3:20 pm Sydney time, after settling 4.04% higher at US$89.66 on Thursday. Reuters linked the earlier jump to worries about Middle East supply disruption. Spot gold was down 0.5% at US$3,675.76 per troy ounce at 5:24 pm Sydney time, as expectations of further US rate rises weighed on bullion. Both commodity readings are intraday."
   ],
   "sources": [
     {
-      "label": "Reuters: Wall Street",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
-    },
-    {
-      "label": "DeskTerminal: Nasdaq-100 cash index",
-      "url": "https://deskterminal.com/indices/nasdaq/"
-    },
-    {
       "label": "Australian market close",
-      "url": "https://www.news.com.au/finance/markets/australian-markets/asx-snaps-fourday-losing-streak-as-surprise-jobs-data-trims-rate-cut-hopes/news-story/2349791b763382ff5581f3ca7ccffc2f"
+      "url": "https://www.news.com.au/finance/markets/australian-markets/tech-sector-and-big-four-banks-lift-asx-following-strong-wall-street-surge/news-story/3dcde9790ce7147c29e1799df7fe6ca2"
     },
     {
-      "label": "Australian Bureau of Statistics: November jobs",
-      "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+      "label": "Reuters: Wall Street close",
+      "url": "https://uk.marketscreener.com/news/stocks-surge-nasdaq-leaps-more-than-4-as-tech-powers-rally-ce7850dddc8bfe23"
+    },
+    {
+      "label": "Nasdaq: Nasdaq-100 index close",
+      "url": "https://indexes.nasdaq.com/index/History/NDX"
     },
     {
       "label": "Reserve Bank: exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
+      "label": "Westpac: 18 December market context",
+      "url": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport18Dec2026.pdf#page=1"
+    },
+    {
       "label": "Reuters: Brent futures",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
     },
     {
       "label": "Reuters: spot gold",
-      "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/"
-    },
-    {
-      "label": "Reuters: currencies and central banks",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
+      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/"
     }
   ]
 }
