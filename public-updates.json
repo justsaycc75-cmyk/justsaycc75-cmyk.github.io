@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T07:06:02Z",
+    "checkedAt": "2026-12-19T16:01:24.022Z",
     "entries": [
+      {
+        "id": "valley-girl-radio-6925-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Valley Girl Radio Christmas show heard on 6925 kHz USB",
+        "summary": "Listeners in Maryland and Ontario heard the sign-on at 14:45 UTC on 19 December (1:45 am Sydney on 20 December). The Ontario listener logged a station identification and a Christmas special. This was North American reception, not an Australian reception report or a schedule.",
+        "sourceLabel": "HF Underground · firsthand Maryland and Ontario logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174704.0.html"
+      },
       {
         "id": "bandaid-radio-6950-usb-2026-12-19",
         "date": "2026-12-19",
@@ -90,19 +98,11 @@
         "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
         "sourceLabel": "Defence SA · 15 December public report",
         "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-19T12:56:35.898Z",
+    "checkedAt": "2026-12-19T16:01:24.022Z",
     "entries": [
       {
         "id": "qatar-western-sydney-doha-sales-20261219",
@@ -120,6 +120,14 @@
           "license": "CC BY-SA 3.0 AU",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
         }
+      },
+      {
+        "id": "korean-air-returns-melbourne-20261219",
+        "date": "2026-12-19",
+        "headline": "MELBOURNE AIRPORT • Korean Air returns with nonstop Seoul flights",
+        "summary": "Korean Air's first Melbourne arrival since 2013 touched down on 18 December. The airport says the seasonal nonstop service will run three times a week using Boeing 787-9 aircraft.",
+        "sourceLabel": "Melbourne Airport · route announcement",
+        "sourceUrl": "https://www.melbourneairport.com.au/corporate/melbourne-airport-welcomes-korean-air-in-time-for-holiday-peak"
       },
       {
         "id": "atsb-qantaslink-a220-low-fuel-townsville-20261218",
@@ -227,14 +235,6 @@
         "summary": "Perth Airport says Austrian Airlines will fly nonstop between Perth and Vienna three times a week on a Boeing 787-9. The airline says the first Vienna departure is scheduled for 2 December 2027, with the initial season running through February 2028. Vienna would be Perth’s fourth nonstop European destination after London, Paris and Rome.",
         "sourceLabel": "Perth Airport · 16 December announcement",
         "sourceUrl": "https://www.perthairport.com.au/home/corporate/articles/2026/12/16/03/55/perth-to-vienna-service-to-take-off-with-austrian-airlines"
-      },
-      {
-        "id": "wsi-experience-centre-closure-2026-12-16",
-        "date": "2026-12-16",
-        "headline": "WESTERN SYDNEY AIRPORT • Experience Centre closes after seven years",
-        "summary": "Western Sydney International said on 16 December that its separate Experience Centre at 100 Eaton Road would close permanently on Friday 18 December. The airport now directs visitors to the public passenger terminal at 40 Nancy Drive, Luddenham.",
-        "sourceLabel": "Western Sydney International · official closure announcement",
-        "sourceUrl": "https://www.wsiairport.com.au/corporate/media-releases/western-sydney-international-experience-centre-wraps-airport-takes"
       }
     ]
   }
