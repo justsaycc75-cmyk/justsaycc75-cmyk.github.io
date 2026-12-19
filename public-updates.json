@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-18T21:05:37Z",
+    "checkedAt": "2026-12-19T01:01:19.620Z",
     "entries": [
+      {
+        "id": "hfu-20261219-prb-6855",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Pirate Radio Boston holiday show heard on 6855 kHz USB",
+        "summary": "An Ontario listener logged holiday music from 00:44 UTC on 19 December (11:44 am Sydney) and a station ID at 00:58 UTC. Listeners in New Hampshire and Ohio reported the same broadcast. These are North American reception reports, not an Australian reception or a schedule.",
+        "sourceLabel": "HF Underground reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174672.0.html"
+      },
+      {
+        "id": "hfu-20261218-dave-6942",
+        "date": "2026-12-18",
+        "headline": "PIRATE LOG • Dave Radio heard on 6942 kHz AM",
+        "summary": "An Ontario listener reported music from 23:51 UTC on 18 December (10:51 am Sydney on 19 December). The station ID was heard at 00:22 UTC, over a Crash Test Dummies track. This was a reception report, not a future broadcast schedule.",
+        "sourceLabel": "HF Underground reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174670.0.html"
+      },
       {
         "id": "radio-free-euphonia-6955-am-20261218",
         "date": "2026-12-18",
@@ -82,22 +98,6 @@
         "summary": "Glenn Hauser in Oklahoma reported a strong digital radio signal spanning 5975–5985 kHz at 0716 UTC on 16 December (6:16 pm Wednesday in Sydney). He described it as DRM and tentatively attributed it to TDF in France, noting that the schedules he checked listed other times. The transmitter identity was not confirmed. This is a past US observation, not evidence of Australian reception or a current transmission schedule.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser’s 16 December reception report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68382.html"
-      },
-      {
-        "id": "jorn-canada-training-defencesa-20261215",
-        "date": "2026-12-15",
-        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
-        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. JORN uses HF radar and ionospheric reflection for surveillance beyond the horizon. This is training news, not an announced listening frequency or transmission schedule.",
-        "sourceLabel": "Defence SA · 15 December public report",
-        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
