@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T19:03:07.028Z",
+    "checkedAt": "2026-12-19T20:58:39Z",
     "entries": [
+      {
+        "id": "waterfall-tests-6930-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "UNUSUAL SIGNAL • Waterfall-image tests reported on 6930 kHz USB",
+        "summary": "A Maryland listener logged faint music on 6930 kHz USB at 1622 UTC on 19 December (3:22 am Sunday in Sydney). A Florida listener then described a cricket image, test wording and a Christmas tree in the receiver's waterfall display. The thread identifies the broadcast as Bush Cricket Radio. These are past US observations, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · dated Maryland and Florida listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174720.0.html"
+      },
+      {
+        "id": "trsw-texas-christmas-announcement-20261219",
+        "date": "2026-12-19",
+        "headline": "FREE RADIO • Texas Christmas repeat announced for 20 December",
+        "summary": "A notice published on 19 December lists Texas Radio Shortwave's repeat of its 2025 Christmas programme on 6070 kHz via Channel 292, aimed at Europe, from 1100–1200 UTC on 20 December (10–11 pm Sunday in Sydney). The notice does not specify mode. This is an announced broadcast, not a live reception report or a promise of reception in Australia.",
+        "sourceLabel": "Shortwave Central · dated Texas Radio Shortwave announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/trsw-presents-reprise2025-texas.html"
+      },
       {
         "id": "queer-berlin-underground-6945-usb-20261219",
         "date": "2026-12-19",
@@ -52,14 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174670.0.html"
       },
       {
-        "id": "radio-free-euphonia-6955-am-20261218",
-        "date": "2026-12-18",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
-        "summary": "A listener in Westminster, Maryland logged music on 6955 kHz AM at 2056 UTC on 18 December (7:56 am Saturday in Sydney), followed by a station identification at 2102 UTC. This is a dated US reception report, not a broadcast schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · firsthand Maryland listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174661.0.html"
-      },
-      {
         "id": "frs-holiday-announcement-20261218",
         "date": "2026-12-18",
         "headline": "FREE RADIO • FRS announces 20 December holiday broadcast",
@@ -68,36 +76,28 @@
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/frs-holiday-programming-on-december-20th.html"
       },
       {
-        "id": "weekend-music-radio-3975-am-20261218",
-        "date": "2026-12-18",
-        "headline": "PIRATE RADIO • Weekend Music Radio heard on 3975 kHz AM",
-        "summary": "An HF Underground listener logged music at 17:34 UTC on 18 December (4:34 am Saturday in Sydney) and heard Weekend Music Radio identify itself six minutes later. Reception was weak and the broadcast ended at 17:58 UTC. This is a listener log, not a programme schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · listener log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174659.0.html"
-      },
-      {
-        "id": "radio-monique-6330-am-20261218",
-        "date": "2026-12-18",
-        "headline": "PIRATE RADIO • Radio Monique International heard on 6330 kHz AM",
-        "summary": "A listener using a UK remote receiver heard music on 6330 kHz AM at 14:19 UTC on 18 December (1:19 am Saturday in Sydney) and logged a Radio Monique jingle seven minutes later. Another listener independently heard the station identification. This is a reception report, not a schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174651.0.html"
-      },
-      {
-        "id": "valley-girl-radio-6930-usb-20261218",
-        "date": "2026-12-18",
-        "headline": "PIRATE RADIO • Valley Girl Radio heard on 6930 kHz USB",
-        "summary": "A listener reported the Christmas special signing on with Frank Zappa's Valley Girl at 12:50 UTC on 18 December (11:50 pm Sydney). Other listeners logged the same programme, including Cyndi Lauper. This was a North American listener report, not confirmed reception in Australia.",
-        "sourceLabel": "HF Underground · listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174643.0.html"
-      },
-      {
         "id": "e11-12385-usb-20261217",
         "date": "2026-12-17",
         "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB",
         "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Kris's dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
+      },
+      {
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
