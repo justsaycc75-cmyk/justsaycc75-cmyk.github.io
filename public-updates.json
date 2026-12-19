@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T01:01:19.620Z",
+    "checkedAt": "2026-12-19T04:05:46.307Z",
     "entries": [
+      {
+        "id": "bandaid-radio-6950-usb-2026-12-19",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Bandaid Radio heard on 6950 kHz USB",
+        "summary": "A Southern California listener heard Bandaid Radio identify itself at 03:22 UTC on 19 December (2:22 pm Sydney), followed by Christmas music. This was a North American reception report, not a schedule or confirmed reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand Southern California log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174681.0.html"
+      },
+      {
+        "id": "ballsmacker-radio-6960-4032-2026-12-19",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Ballsmacker Radio heard on two shortwave frequencies",
+        "summary": "Listeners logged Ballsmacker on 6960 kHz AM from 01:58 UTC on 19 December (12:58 pm Sydney) and on 4032 kHz upper sideband from 02:06 UTC (1:06 pm Sydney). The reports describe North American reception, not an Australian reception or a future schedule.",
+        "sourceLabel": "HF Underground · 6960 kHz reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174676.0.html"
+      },
       {
         "id": "hfu-20261219-prb-6855",
         "date": "2026-12-19",
@@ -82,27 +98,11 @@
         "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Kris's dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
-      },
-      {
-        "id": "copycat-6955-usb-20261217",
-        "date": "2026-12-17",
-        "headline": "PIRATE LOG • Copycat Radio heard on 6955 kHz USB",
-        "summary": "A listener on Washington’s Olympic Peninsula logged music at 23:25 UTC on 17 December (10:25 am Friday in Sydney), followed by a Morse-code identification and a slow-scan television image at 23:32 UTC. A listener in British Columbia also reported reception. These were North American reports, not a broadcast schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground: firsthand Copycat Radio reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174628.0.html"
-      },
-      {
-        "id": "drm-5980-oklahoma-20261216",
-        "date": "2026-12-16",
-        "headline": "UNUSUAL SIGNAL • DRM signal reported near 5980 kHz outside listed times",
-        "summary": "Glenn Hauser in Oklahoma reported a strong digital radio signal spanning 5975–5985 kHz at 0716 UTC on 16 December (6:16 pm Wednesday in Sydney). He described it as DRM and tentatively attributed it to TDF in France, noting that the schedules he checked listed other times. The transmitter identity was not confirmed. This is a past US observation, not evidence of Australian reception or a current transmission schedule.",
-        "sourceLabel": "Hard-Core-DX · Glenn Hauser’s 16 December reception report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68382.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-18T21:56:38.121Z",
+    "checkedAt": "2026-12-19T04:05:46.307Z",
     "entries": [
       {
         "id": "qatar-western-sydney-doha-sales-20261219",
@@ -221,6 +221,14 @@
         "sourceUrl": "https://www.perthairport.com.au/home/corporate/articles/2026/12/16/03/55/perth-to-vienna-service-to-take-off-with-austrian-airlines"
       },
       {
+        "id": "wsi-experience-centre-closure-2026-12-16",
+        "date": "2026-12-16",
+        "headline": "WESTERN SYDNEY AIRPORT • Experience Centre closes after seven years",
+        "summary": "Western Sydney International said on 16 December that its separate Experience Centre at 100 Eaton Road would close permanently on Friday 18 December. The airport now directs visitors to the public passenger terminal at 40 Nancy Drive, Luddenham.",
+        "sourceLabel": "Western Sydney International · official closure announcement",
+        "sourceUrl": "https://www.wsiairport.com.au/corporate/media-releases/western-sydney-international-experience-centre-wraps-airport-takes"
+      },
+      {
         "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
         "date": "2026-12-15",
         "headline": "SYDNEY AIRPORT • First nonstop Air Tahiti Nui flight from Papeete lands",
@@ -235,23 +243,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Tahiti_Nui,_F-OVAA,_Boeing_787-9_Dreamliner_(54008739180).jpg",
           "license": "CC BY-SA 2.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
-        }
-      },
-      {
-        "id": "atsb-jandakot-runway-incursion-final-20261215",
-        "date": "2026-12-15",
-        "headline": "JANDAKOT AIRPORT • ATSB releases final report on runway near collision",
-        "summary": "The ATSB found that two controllers had different understandings of whether a safety vehicle would cross the runway or stay on it. A Cessna 402 had been cleared to take off and passed over the vehicle on 3 March 2026. Airservices Australia has since issued a directive on tracking when runways are occupied.",
-        "sourceLabel": "Australian Transport Safety Bureau · final report summary",
-        "sourceUrl": "https://www.atsb.gov.au/news/2026/conflicting-mental-models-prior-jandakot-runway-near-collision",
-        "photo": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jandakot_Airport%2C_August_2023_02.jpg/960px-Jandakot_Airport%2C_August_2023_02.jpg",
-          "alt": "Small aircraft parked at Jandakot Airport, Western Australia",
-          "caption": "Jandakot Airport from the public viewing area in August 2023. Archive photo, not the incident.",
-          "credit": "Calistemon / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jandakot_Airport,_August_2023_02.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
     ]
