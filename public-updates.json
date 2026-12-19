@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T20:58:39Z",
+    "checkedAt": "2026-12-19T21:59:04.152Z",
     "entries": [
+      {
+        "id": "zero-page-radio-6927-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Zero Page Radio heard on 6927 kHz USB",
+        "summary": "A listener in Hamilton, Ontario heard Christmas tunes played as MIDI music from 21:23 UTC on 19 December (8:23 am Sunday in Sydney). The host identified the station two minutes later. This is a Canadian reception report, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand Ontario reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174740.0.html"
+      },
+      {
+        "id": "alpine-symphony-radio-6915-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Alpine Symphony Radio heard on 6915 kHz USB",
+        "summary": "A Maryland listener heard a weak instrumental signal from 21:19 UTC on 19 December (8:19 am Sunday in Sydney). An Ontario listener logged Mozart’s Piano Concerto No. 21 and heard the station identify itself at 21:32 UTC. These are North American reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand Maryland and Ontario reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174739.0.html"
+      },
       {
         "id": "waterfall-tests-6930-usb-20261219",
         "date": "2026-12-19",
@@ -82,22 +98,6 @@
         "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Kris's dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
-      },
-      {
-        "id": "jorn-canada-training-defencesa-20261215",
-        "date": "2026-12-15",
-        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
-        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
-        "sourceLabel": "Defence SA · 15 December public report",
-        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
-      },
-      {
-        "id": "unification-media-group-7235-20261212",
-        "date": "2026-12-12",
-        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
-        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · 12 December firsthand listener report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
