@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T18:57:05.574Z",
-  "headline": "Wall Street’s rebound broadens as gold falls and Brent nears US$90",
+  "updatedAt": "2026-12-19T06:59:22.207Z",
+  "headline": "Wall Street closes higher for a third day as Brent settles above US$90",
   "paragraphs": [
-    "The ASX 200 closed Friday 18 December up 0.73% at 8,788.30 and is now closed for the weekend. Big banks and technology stocks led the Australian gains after Thursday’s strong Wall Street session; Commonwealth Bank rose 1.39%.",
-    "Friday’s New York rally spread beyond chipmakers. At 11:49 am New York time (3:49 am Saturday Sydney), the S&P 500 was up 1.60% at 7,311.86 and the Nasdaq Composite was up 1.54% at 24,795.78. Reuters reported that gains in big tech and financials outweighed a drop in Micron after the chipmaker warned of weaker demand. These are intraday readings, not closing levels.",
-    "The Reserve Bank’s Friday reference rate put the Australian dollar at 64.66 US cents, up from 64.03 on Thursday. Reuters reported it near 64.70 US cents at the New York open. The Aussie’s rise didn’t translate into strength for gold: spot bullion was down 1.2% at US$3,651 a troy ounce at 3:58 am Sydney, with higher US yields and expectations of further rate rises weighing on it.",
-    "Brent futures recovered to US$89.93 a barrel at 12:55 am Saturday Sydney, up about 0.3% from Thursday’s settlement after trading lower earlier. Reuters reported that worries about Middle East supply kept oil on track for a weekly gain. The Brent and gold figures are snapshots from different times, not settlements."
+    "The ASX 200 last traded on Friday 18 December, closing 0.73% higher at 8,788.30. Banks and technology shares led the gains after Thursday’s Wall Street rally, with Commonwealth Bank up 1.39%. The Australian market did not trade on Saturday.",
+    "Friday’s New York session, which ended Saturday morning in Sydney, extended the rebound. The S&P 500 closed up 1.46% at 7,301.33 and the Nasdaq-100 gained 1.53% to 27,826.76. Reuters reported that financials helped carry the wider market even as Micron’s outlook slowed the chip rally.",
+    "The Reserve Bank’s Friday reference rate was 64.66 US cents per Australian dollar, up from 64.03 on Thursday. Later in New York, the US dollar gained against a broader basket, and Treasury yields rose. Spot gold was down 1.05% at US$3,656.01 a troy ounce in Reuters’ late-session snapshot, not a settlement.",
+    "Brent crude futures settled Friday at US$90.02 a barrel, up 36 US cents, as supply concerns in the Middle East supported prices. US benchmark WTI moved the other way, settling 26 US cents lower at US$81.25. These are the latest settlements, not Saturday quotes."
   ],
   "sources": [
     {
@@ -13,24 +13,20 @@
       "url": "https://www.news.com.au/finance/markets/australian-markets/tech-sector-and-big-four-banks-lift-asx-following-strong-wall-street-surge/news-story/3dcde9790ce7147c29e1799df7fe6ca2"
     },
     {
-      "label": "Reuters: Friday Wall Street session",
+      "label": "Reuters: Wall Street closing report",
       "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+    },
+    {
+      "label": "Nasdaq: Nasdaq-100 close",
+      "url": "https://indexes.nasdaqomx.com/index/overview/ndx"
     },
     {
       "label": "Reserve Bank: exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Australian dollar in New York",
-      "url": "https://www.efxdata.com/insights/014a3f3c536e6d00cff20e4df7086f26.html"
-    },
-    {
-      "label": "Reuters: Brent futures",
-      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
-    },
-    {
-      "label": "Reuters: spot gold",
-      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/"
+      "label": "Reuters: currencies, gold and oil settlements",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
     }
   ]
 }
