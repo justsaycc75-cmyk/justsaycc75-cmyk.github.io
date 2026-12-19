@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T04:05:46.307Z",
+    "checkedAt": "2026-12-19T07:06:02Z",
     "entries": [
       {
         "id": "bandaid-radio-6950-usb-2026-12-19",
@@ -76,28 +76,28 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174643.0.html"
       },
       {
-        "id": "unidentified-6950-usb-20261218",
-        "date": "2026-12-18",
-        "headline": "UNIDENTIFIED SIGNAL • Music and computer voices on 6950 kHz USB",
-        "summary": "A northeast Ohio listener logged music and a repeated spoken word on 6950 kHz USB at 0124 UTC on 18 December (12:24 pm Friday in Sydney). He reported computer voices before the signal stopped at 0129 UTC. Other listeners reported reception in Wisconsin and through a Texas remote receiver. No station identification was confirmed. These are past US observations, not a schedule or evidence of Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand and remote-receiver reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174632.0.html"
-      },
-      {
-        "id": "liquid-radio-6925-am-20261218",
-        "date": "2026-12-18",
-        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
-        "summary": "A listener in northeast Ohio logged dance music at 01:02 UTC on 18 December (12:02 pm Friday in Sydney) and heard the Liquid Radio identification a minute later. An Ontario listener also reported music. This is a separate North American reception report, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · firsthand Liquid Radio reports ↗",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174630.0.html"
-      },
-      {
         "id": "e11-12385-usb-20261217",
         "date": "2026-12-17",
         "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB",
         "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Kris's dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
+      },
+      {
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
+      },
+      {
+        "id": "unification-media-group-7235-20261212",
+        "date": "2026-12-12",
+        "headline": "CLANDESTINE LOG • Unification Media Group reported on 7235 kHz",
+        "summary": "A southwest Florida listener reported Korean dialogue on 7235 kHz at 1100 UTC on 12 December (10 pm Saturday in Sydney), identifying it as Unification Media Group via Taiwan to North Korea. The post does not state the reception mode. This is a past overseas listening report, not independent confirmation of the transmitter site, a current schedule or evidence of Australian reception.",
+        "sourceLabel": "HF Underground · 12 December firsthand listener report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174353.msg528145.html"
       }
     ]
   },
