@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T16:01:24.022Z",
+    "checkedAt": "2026-12-19T19:03:07.028Z",
     "entries": [
+      {
+        "id": "queer-berlin-underground-6945-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Queer Berlin Underground heard on 6945 kHz USB",
+        "summary": "A Connecticut listener reported a rockabilly programme from 15:54 UTC on 19 December (2:54 am Sydney on 20 December). Listeners in Ohio and Ontario logged the same broadcast. These are North American reception reports, not a schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · firsthand reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174715.0.html"
+      },
       {
         "id": "valley-girl-radio-6925-usb-20261219",
         "date": "2026-12-19",
@@ -90,14 +98,6 @@
         "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Kris's dated E11 listening report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
-      },
-      {
-        "id": "jorn-canada-training-defencesa-20261215",
-        "date": "2026-12-15",
-        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
-        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
-        "sourceLabel": "Defence SA · 15 December public report",
-        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       }
     ]
   },
