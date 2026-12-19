@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-19T04:05:46.307Z",
+    "checkedAt": "2026-12-19T12:56:35.898Z",
     "entries": [
       {
         "id": "qatar-western-sydney-doha-sales-20261219",
@@ -153,6 +153,14 @@
         "summary": "In its 6 pm Sydney update on 18 December, Qantas said National Jet Systems pilots planned industrial action from 20 to 27 December. Airbus A220 flights remain scheduled, but some may face delays, changes or cancellations. Qantas says other aircraft types are not affected and lists flexible options for eligible bookings.",
         "sourceLabel": "Qantas · travel advice and eligible flight numbers",
         "sourceUrl": "https://www.qantas.com/en-au/travel-information/updates"
+      },
+      {
+        "id": "airservices-townsville-runway-extension-h177-20261218",
+        "date": "2026-12-18",
+        "headline": "TOWNSVILLE AIRPORT • Airservices posts runway works notice",
+        "summary": "Airservices Australia published a notice on 18 December covering operating restrictions during the runway extension at Townsville Airport. The notice takes effect on 23 December and does not list an end date.",
+        "sourceLabel": "Airservices Australia · H177/26 in the 2026 supplement register",
+        "sourceUrl": "https://www.airservicesaustralia.com/aip/aip.asp?pg=50"
       },
       {
         "id": "atsb-townsville-a320-preliminary-20261217",
@@ -227,23 +235,6 @@
         "summary": "Western Sydney International said on 16 December that its separate Experience Centre at 100 Eaton Road would close permanently on Friday 18 December. The airport now directs visitors to the public passenger terminal at 40 Nancy Drive, Luddenham.",
         "sourceLabel": "Western Sydney International · official closure announcement",
         "sourceUrl": "https://www.wsiairport.com.au/corporate/media-releases/western-sydney-international-experience-centre-wraps-airport-takes"
-      },
-      {
-        "id": "air-tahiti-nui-inaugural-papeete-sydney-20261215",
-        "date": "2026-12-15",
-        "headline": "SYDNEY AIRPORT • First nonstop Air Tahiti Nui flight from Papeete lands",
-        "summary": "Air Tahiti Nui flight TN301 landed in Sydney at 5:56 pm on 15 December, according to AirNav Radar. Sydney Airport says the new nonstop service will run twice a week using Boeing 787-9 Dreamliners, giving travellers a direct option instead of connecting through Auckland.",
-        "sourceLabel": "AirNav Radar · recorded flight arrival",
-        "sourceUrl": "https://www.airnavradar.com/data/flights/TN301",
-        "photo": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Air_Tahiti_Nui%2C_F-OVAA%2C_Boeing_787-9_Dreamliner_%2854008739180%29.jpg",
-          "alt": "Air Tahiti Nui Boeing 787-9 Dreamliner in blue and white livery",
-          "caption": "Air Tahiti Nui Boeing 787-9 in August 2024. Archive photo, not the inaugural flight.",
-          "credit": "Anna Zvereva / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Tahiti_Nui,_F-OVAA,_Boeing_787-9_Dreamliner_(54008739180).jpg",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
-        }
       }
     ]
   }
