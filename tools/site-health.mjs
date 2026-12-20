@@ -10,6 +10,8 @@ await fs.mkdir('health-report',{recursive:true});
 const context=await browser.newContext({viewport:{width:1440,height:900},ignoreHTTPSErrors:false});
 const page=await context.newPage();
 let current=base.href;
+const transientImageStatuses=new Set([502,503,504]);
+let transientImages=new Map();
 page.on('pageerror',e=>add('error',current,'JavaScript: '+e.message));
 page.on('requestfailed',r=>{if(!r.failure()?.errorText?.includes('ERR_ABORTED'))add(r.url().startsWith(base.origin)?'error':'warning',current,'Request failed: '+r.url()+' '+r.failure()?.errorText)});
 // A destination without a published story is a normal empty state. Only the
@@ -21,12 +23,57 @@ const emptyStory=(url,status)=>{
   Number.isInteger(day)&&day>=1&&day<=130&&resource.origin===base.origin&&
   resource.pathname===new URL('journal-stories/day-'+String(day).padStart(3,'0')+'.json',base).pathname;
 };
-page.on('response',r=>{imageStatuses.set(r.url(),r.status());if(r.status()>=400&&!emptyStory(r.url(),r.status()))add(r.url().startsWith(base.origin)?'error':'warning',current,'HTTP '+r.status()+': '+r.url())});
+page.on('response',r=>{
+ const url=r.url(),status=r.status(),local=new URL(url).origin===base.origin;
+ imageStatuses.set(url,status);
+ if(local&&transientImageStatuses.has(status)&&r.request().resourceType()==='image'){
+  transientImages.set(url,status);
+  return;
+ }
+ if(status>=400&&!emptyStory(url,status))add(local?'error':'warning',current,'HTTP '+status+': '+url);
+});
+// The retry runs outside the page's response listener. Only verified image
+// bytes from the exact failing URL can downgrade a gateway error to a warning.
+async function retryImage(url){
+ for(const delay of [500,1000]){
+  await page.waitForTimeout(delay);
+  let response;
+  try{
+   response=await page.request.get(url,{timeout:6000,failOnStatusCode:false,headers:{'Cache-Control':'no-cache'}});
+   if(!response.ok()||!(response.headers()['content-type']||'').toLowerCase().startsWith('image/'))continue;
+   const bytes=(await response.body()).toString('base64');
+   const decoded=await page.evaluate(async bytes=>{
+    try{
+     const data=Uint8Array.from(atob(bytes),c=>c.charCodeAt(0));
+     const image=await createImageBitmap(new Blob([data]));
+     const valid=image.width>0&&image.height>0;
+     image.close();
+     return valid;
+    }catch{return false}
+   },bytes);
+   if(decoded)return true;
+  }catch{}finally{if(response)await response.dispose().catch(()=>{});}
+ }
+ return false;
+}
+async function confirmTransientImages(pageUrl,checked=new Set()){
+
+ // Include image responses that arrive while the page settles or is inspected,
+ // but never retry the same failed URL more than twice in a navigation.
+ for(const [url,status] of transientImages){
+  if(checked.has(url))continue;
+  checked.add(url);
+  if(await retryImage(url)){
+   add('warning',pageUrl,'Transient image HTTP '+status+' recovered on retry: '+url);
+  }else add('error',pageUrl,'Image HTTP '+status+' did not recover on retry: '+url);
+ }
+ return checked;
+}
 const clean=u=>{const x=new URL(u);x.hash='';return x.href};
 const eligible=u=>{const x=new URL(u);return x.origin===base.origin&&(/\/$|\.html?$/i.test(x.pathname)||!x.pathname.split('/').pop().includes('.'))};
 try{
 while(queue.length&&seen.size<(mode==='full'?150:1)){
- const url=clean(queue.shift());if(seen.has(url))continue;seen.add(url);current=url;
+ const url=clean(queue.shift());if(seen.has(url))continue;seen.add(url);current=url;transientImages=new Map();
  try{
  const res=await page.goto(url,{waitUntil:'domcontentloaded',timeout:35000});if(!res||res.status()>=400){add('error',url,'Navigation failed');continue}
  await page.waitForTimeout(1500);
@@ -34,10 +81,11 @@ while(queue.length&&seen.size<(mode==='full'?150:1)){
  // Give visible and below-the-fold content images time to settle after eager loading.
  await page.waitForFunction(()=>[...document.images].filter(i=>i.checkVisibility({checkOpacity:true,checkVisibilityCSS:true})&&i.getBoundingClientRect().width>1&&i.getBoundingClientRect().height>1).every(i=>i.complete),null,{timeout:10000}).catch(()=>{});
  const data=await page.evaluate(()=>({title:document.title,links:[...document.querySelectorAll('a[href]')].map(a=>({url:a.href,raw:a.getAttribute('href')})),images:[...document.images].filter(i=>i.checkVisibility({checkOpacity:true,checkVisibilityCSS:true})&&i.getBoundingClientRect().width>1&&i.getBoundingClientRect().height>1).map(i=>({url:i.currentSrc||i.src,ok:i.complete&&i.naturalWidth>0,alt:i.alt})),tour:[...document.querySelectorAll('.tour-photo-strip')].map(s=>({count:s.querySelectorAll('img').length,loaded:[...s.querySelectorAll('img')].filter(i=>i.complete&&i.naturalWidth>0).length})),overflow:document.documentElement.scrollWidth>innerWidth+5,text:document.body.innerText.slice(0,200000),resources:[...document.querySelectorAll('script[src],link[rel=stylesheet][href]')].map(x=>x.src||x.href)}));
+ const checked=await confirmTransientImages(url);
  if(!data.title)add('warning',url,'Missing page title');
  if(data.overflow)add('warning',url,'Desktop horizontal overflow');
  for(const i of data.images){
-  if(!i.ok){
+  if(!i.ok&&!checked.has(i.url)){
    // Remote hosts may reject a CI runner while serving ordinary visitors. Keep
    // these visible in the report without treating an access failure as a 404.
    const local=!i.url||new URL(i.url).origin===base.origin;
@@ -67,6 +115,7 @@ while(queue.length&&seen.size<(mode==='full'?150:1)){
  for(const a of data.resources)if(a.startsWith(base.origin))assets.add(a);
  if(url===base.href||url.includes('world-cruise-journal')){await page.screenshot({path:'health-report/'+(url===base.href?'home':'journal')+'-desktop.png',fullPage:false});if(url===base.href){for(const s of data.text.match(/.{0,65}(?:data unavailable|unable to load|failed to load|feed unavailable|last updated|last verified|stale data).{0,90}/gi)||[])add('warning',url,'Feed status: '+s.trim())}}
  if(mode==='full'){await page.setViewportSize({width:390,height:844});await page.waitForTimeout(300);if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+5))add('warning',url,'Mobile horizontal overflow');if(url===base.href||url.includes('world-cruise-journal'))await page.screenshot({path:'health-report/'+(url===base.href?'home':'journal')+'-mobile.png'});await page.setViewportSize({width:1440,height:900})}
+ await confirmTransientImages(url,checked);
  }catch(e){add('error',url,String(e))}
 }
 if(queue.length&&mode==='full')add('warning',base.href,'Crawl limit reached; additional pages remain');
