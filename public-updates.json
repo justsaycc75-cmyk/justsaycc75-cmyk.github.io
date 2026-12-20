@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-19T21:59:04.152Z",
+    "checkedAt": "2026-12-20T00:57:50.040Z",
     "entries": [
+      {
+        "id": "qapla-radio-6955-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "PIRATE LOG • Qapla’ Radio’s Klingon Christmas heard on 6955 kHz USB",
+        "summary": "Listeners in North Carolina and Ontario logged the broadcast from 22:19 UTC on 19 December (9:19 am Sunday in Sydney). An Ontario listener heard a Klingon-language version of Jingle Bells and the station identify itself at 22:31 UTC. This is a North American reception report, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand North Carolina and Ontario logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174745.0.html"
+      },
       {
         "id": "zero-page-radio-6927-usb-20261219",
         "date": "2026-12-19",
@@ -90,14 +98,6 @@
         "summary": "An 18 December announcement lists Free Radio Service Holland's festive broadcast for 0852–1335 UTC on 20 December: 7:52 pm Sunday to 12:35 am Monday in Sydney. Listed frequencies are 7400, 7700, 9300 and 12085 kHz; the announcement does not specify mode. This is a planned broadcast, with reception in Australia unconfirmed. Check the linked notice for details.",
         "sourceLabel": "Shortwave Central · dated FRS announcement",
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/frs-holiday-programming-on-december-20th.html"
-      },
-      {
-        "id": "e11-12385-usb-20261217",
-        "date": "2026-12-17",
-        "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB",
-        "summary": "HF Underground contributor Kris reported E11 on 12385 kHz USB at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), using the University of Twente receiver in the Netherlands. The log records an S8 signal and the group 515/00. This was overseas remote-receiver listening, not a transmission schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Kris's dated E11 listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
       }
     ]
   },
