@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-20T16:03:58Z",
+    "checkedAt": "2026-12-20T21:02:24Z",
     "entries": [
+      {
+        "id": "wqtr-tentative-usb-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • Tentative WQTR broadcast moves across 43 metres",
+        "summary": "A Maryland listener logged music at 1953 UTC on 20 December (6:53 am Monday in Sydney), tentatively hearing WQTR identify itself. The USB signal moved from 6925 to 6945 kHz at 2032 UTC, then to 6930 kHz at 2034. An Ontario listener reported an identification and sign-off at 2045. The station name remains tentative; these are past North American logs, not Australian reception or a schedule.",
+        "sourceLabel": "HF Underground · dated Maryland and Ontario listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174804.0.html"
+      },
+      {
+        "id": "crystal-ship-6955-am-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • The Crystal Ship heard on 6955 kHz AM",
+        "summary": "A reply explicitly dated 20 December 2026 logs The Crystal Ship on 6955 kHz AM from 2024 UTC (7:24 am Monday in Sydney), with music and station identifications. Another listener reported identifications through a Vermont remote receiver. The thread heading contains an inconsistent year, so this item uses the dated reply. These are past overseas logs, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · dated 20 December 2026 reply and remote logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174803.0.html"
+      },
       {
         "id": "shed-fm-cosmic-carols-2026",
         "date": "2026-12-20",
@@ -52,28 +68,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174745.0.html"
       },
       {
-        "id": "zero-page-radio-6927-usb-20261219",
-        "date": "2026-12-19",
-        "headline": "PIRATE LOG • Zero Page Radio heard on 6927 kHz USB",
-        "summary": "A listener in Hamilton, Ontario heard Christmas tunes played as MIDI music from 21:23 UTC on 19 December (8:23 am Sunday in Sydney). The host identified the station two minutes later. This is a Canadian reception report, not a schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · firsthand Ontario reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174740.0.html"
-      },
-      {
         "id": "waterfall-tests-6930-usb-20261219",
         "date": "2026-12-19",
         "headline": "UNUSUAL SIGNAL • Waterfall-image tests reported on 6930 kHz USB",
         "summary": "A Maryland listener logged faint music on 6930 kHz USB at 1622 UTC on 19 December (3:22 am Sunday in Sydney). A Florida listener then described a cricket image, test wording and a Christmas tree in the receiver's waterfall display. The thread identifies the broadcast as Bush Cricket Radio. These are past US observations, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · dated Maryland and Florida listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174720.0.html"
-      },
-      {
-        "id": "trsw-texas-christmas-announcement-20261219",
-        "date": "2026-12-19",
-        "headline": "FREE RADIO • Texas Christmas repeat announced for 20 December",
-        "summary": "A notice published on 19 December lists Texas Radio Shortwave's repeat of its 2025 Christmas programme on 6070 kHz via Channel 292, aimed at Europe, from 1100–1200 UTC on 20 December (10–11 pm Sunday in Sydney). The notice does not specify mode. This is an announced broadcast, not a live reception report or a promise of reception in Australia.",
-        "sourceLabel": "Shortwave Central · dated Texas Radio Shortwave announcement",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/trsw-presents-reprise2025-texas.html"
       },
       {
         "id": "national-unity-radio-7235-20261219",
@@ -84,20 +84,20 @@
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       },
       {
-        "id": "frs-holiday-announcement-20261218",
-        "date": "2026-12-18",
-        "headline": "FREE RADIO • FRS announces 20 December holiday broadcast",
-        "summary": "An 18 December announcement lists Free Radio Service Holland's festive broadcast for 0852–1335 UTC on 20 December: 7:52 pm Sunday to 12:35 am Monday in Sydney. Listed frequencies are 7400, 7700, 9300 and 12085 kHz; the announcement does not specify mode. This is a planned broadcast, with reception in Australia unconfirmed. Check the linked notice for details.",
-        "sourceLabel": "Shortwave Central · dated FRS announcement",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/frs-holiday-programming-on-december-20th.html"
+        "id": "e11-5371-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "NUMBERS LOG • E11 reported on 5371 kHz USB",
+        "summary": "Kris, a northern Poland listener, reported E11 on 5371 kHz USB at 0700 UTC on 19 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. This is a past European receiver log, not a current transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris's 19 December E11 log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
       },
       {
-        "id": "e11-12385-usb-20261217",
-        "date": "2026-12-17",
-        "headline": "NUMBERS LOG • E11 reported on 12385 kHz USB",
-        "summary": "A northern Poland listener reported E11 at 0645 UTC on 17 December (5:45 pm Thursday in Sydney), listening through the University of Twente receiver in the Netherlands on 12385 kHz USB. This is a past European receiver log, not an Australian reception report or a promise of another transmission.",
-        "sourceLabel": "HF Underground · Kris's dated E11 listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       }
     ]
   },
