@@ -38,7 +38,7 @@
     "end": "2027-04-02",
     "title": "Brisbane, Sydney & Fiji",
     "date": "16 Mar – 2 Apr 2027",
-    "meta": "17 nights · Back-to-back cruise",
+    "meta": "17 nights · Grand Princess · Back-to-back cruise",
     "img": {
       "src": "Fiji%20Cruise%20March%202027.png",
       "alt": "Map of the Fiji leg of the March 2027 back-to-back cruise",
