@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-20T00:57:50.040Z",
+    "checkedAt": "2026-12-20T04:05:18.624Z",
     "entries": [
+      {
+        "id": "77ljs-3375-usb-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • 77LJS airs a stage play on 3375 kHz USB",
+        "summary": "A listener in Syracuse, New York logged 77LJS from 01:25 UTC on 20 December (12:25 pm Sunday in Sydney). The programme was an adaptation of The Time of Your Life, with a station identification heard at 01:35 UTC. A New York City listener also heard music on the frequency. These are North American reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand New York reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174751.0.html"
+      },
+      {
+        "id": "liquid-radio-6925-am-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
+        "summary": "A listener in northeast Ohio logged music from 01:14 UTC on 20 December (12:14 pm Sunday in Sydney) and heard the station identify itself two minutes later. A listener in northeast Kentucky also heard the broadcast. These are North American reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand Ohio and Kentucky reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174750.0.html"
+      },
+      {
+        "id": "ava-shortwave-6960-usb-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • AVA Shortwave heard on 6960 kHz USB",
+        "summary": "A North Carolina listener logged Depeche Mode from 01:01 UTC on 20 December (12:01 pm Sunday in Sydney), followed by a spoken AVA Shortwave identification. A listener in Hamilton, Ontario also heard the identification and logged the sign-off at 01:20 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand North Carolina and Ontario logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174749.0.html"
+      },
       {
         "id": "qapla-radio-6955-usb-20261219",
         "date": "2026-12-19",
@@ -68,30 +92,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174681.0.html"
       },
       {
-        "id": "ballsmacker-radio-6960-4032-2026-12-19",
-        "date": "2026-12-19",
-        "headline": "PIRATE LOG • Ballsmacker Radio heard on two shortwave frequencies",
-        "summary": "Listeners logged Ballsmacker on 6960 kHz AM from 01:58 UTC on 19 December (12:58 pm Sydney) and on 4032 kHz upper sideband from 02:06 UTC (1:06 pm Sydney). The reports describe North American reception, not an Australian reception or a future schedule.",
-        "sourceLabel": "HF Underground · 6960 kHz reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174676.0.html"
-      },
-      {
-        "id": "hfu-20261219-prb-6855",
-        "date": "2026-12-19",
-        "headline": "PIRATE LOG • Pirate Radio Boston holiday show heard on 6855 kHz USB",
-        "summary": "An Ontario listener logged holiday music from 00:44 UTC on 19 December (11:44 am Sydney) and a station ID at 00:58 UTC. Listeners in New Hampshire and Ohio reported the same broadcast. These are North American reception reports, not an Australian reception or a schedule.",
-        "sourceLabel": "HF Underground reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174672.0.html"
-      },
-      {
-        "id": "hfu-20261218-dave-6942",
-        "date": "2026-12-18",
-        "headline": "PIRATE LOG • Dave Radio heard on 6942 kHz AM",
-        "summary": "An Ontario listener reported music from 23:51 UTC on 18 December (10:51 am Sydney on 19 December). The station ID was heard at 00:22 UTC, over a Crash Test Dummies track. This was a reception report, not a future broadcast schedule.",
-        "sourceLabel": "HF Underground reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174670.0.html"
-      },
-      {
         "id": "frs-holiday-announcement-20261218",
         "date": "2026-12-18",
         "headline": "FREE RADIO • FRS announces 20 December holiday broadcast",
@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-19T16:01:24.022Z",
+    "checkedAt": "2026-12-20T04:05:18.624Z",
     "entries": [
       {
         "id": "qatar-western-sydney-doha-sales-20261219",
