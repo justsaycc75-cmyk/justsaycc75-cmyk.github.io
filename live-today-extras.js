@@ -149,7 +149,9 @@
       const perthKey=String(perthResult.id),perth=fixtures.get(perthKey);
       if(recentCricket(perthResult,now)&&(!perth||!recentCricket(perth,now)))fixtures.set(perthKey,perthResult);
       const adelaideKey=String(adelaideResult.id),adelaide=fixtures.get(adelaideKey);
-      if(now>=Date.parse(adelaideResult.completedAt)&&(!adelaide?.isCompleted||!Number.isFinite(finalAt(adelaide,now))))fixtures.set(adelaideKey,adelaideResult);
+      const adelaideOfficial=adelaide?.isCompleted&&rules?.finishTime(
+        [adelaide.actualEndDateTime,adelaide.completedAt,adelaide.completedDateTime,adelaide.resultDateTime],cricketStart(adelaide),now);
+      if(now>=Date.parse(adelaideResult.completedAt)&&!Number.isFinite(adelaideOfficial))fixtures.set(adelaideKey,adelaideResult);
       const all=[...fixtures.values()];
       all.filter(inPlay).forEach(f=>cricketSeenLive.add(String(f.id)));
       const current=all.filter(f=>cricketEligible(f,now)&&!f.isCompleted).sort((a,b)=>Number(inPlay(b))-Number(inPlay(a))||cricketStart(a)-cricketStart(b));
