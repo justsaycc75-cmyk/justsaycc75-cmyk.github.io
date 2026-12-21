@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T07:05:26.238Z",
-  "headline": "ASX rises 1% as banks and tech rally; Brent stays above US$90",
+  "updatedAt": "2026-12-21T19:04:28.394Z",
+  "headline": "Wall Street edges higher after ASX rally; gold slips as yields rise",
   "paragraphs": [
-    "Australian shares started Christmas week higher. The ASX 200 gained about 1% on Monday 21 December, building on Friday’s rebound as technology, the major banks and miners lifted the market.",
-    "Wall Street’s Monday cash session had not opened at this writing. The latest closes are from Friday 18 December: the S&P 500 gained 1.46% to 7,301.33 and the Nasdaq-100 rose 1.53% to 27,826.76. During Monday’s Asian session, Reuters reported S&P 500 futures up 0.2% and Nasdaq futures up 0.5%. Investors are watching this week’s US inflation figures for clues on interest rates.",
-    "The Reserve Bank’s Monday reference rate edged up to 64.74 US cents per Australian dollar from 64.66 on Friday. Spot gold was little changed at US$3,658.59 a troy ounce at 4:53 pm Sydney time, Reuters reported, after falling nearly 2% last week.",
-    "Oil moved higher as concerns about Middle Eastern shipping disruptions persisted. By 3:30 pm Sydney time, Reuters had Brent futures up about 0.6% at US$90.53 a barrel and the more active February West Texas Intermediate contract at US$81.19, also up about 0.6%. Those are intraday prices, not Monday settlements."
+    "Australian shares started Christmas week on a stronger footing. The S&P/ASX 200 finished Monday 21 December about 1% higher, with banks, technology stocks and miners contributing to the gain. The Reserve Bank’s Monday reference rate put the Australian dollar at 64.74 US cents, up from 64.66 on Friday.",
+    "Wall Street’s Monday session was still open at this Sydney morning update. At 12:25 pm New York time (4:25 am Sydney), the Associated Press had the S&P 500 up about 0.3% and the Nasdaq Composite up 0.1%. Technology shares were mixed: Anthropic fell on its first day in the Nasdaq-100. The Composite figure is an intraday reading, not a Nasdaq-100 close.",
+    "Gold fell as US Treasury yields climbed and traders weighed the interest-rate outlook ahead of US inflation data. Reuters put spot gold at US$3,625.57 a troy ounce, down 0.9%, at 11:48 am New York time.",
+    "Brent gave back some earlier gains but remained above US$90. Reuters reported Brent futures at US$90.29 a barrel, up 0.3%, at 1:29 pm New York time (5:29 am Sydney). February West Texas Intermediate was up 68 US cents to US$81.37. Supply concerns supported oil, but both quotes were intraday, not settlements."
   ],
   "sources": [
     {
@@ -13,20 +13,12 @@
       "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
     },
     {
-      "label": "Reuters: Friday Wall Street close",
-      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
-    },
-    {
-      "label": "Nasdaq: Friday Nasdaq-100 close",
-      "url": "https://indexes.nasdaqomx.com/index/overview/ndx"
-    },
-    {
-      "label": "Reuters: Monday markets and US futures",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
-    },
-    {
       "label": "Reserve Bank: reference exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+    },
+    {
+      "label": "Associated Press: Monday Wall Street trading",
+      "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
     },
     {
       "label": "Reuters: Monday spot gold",
