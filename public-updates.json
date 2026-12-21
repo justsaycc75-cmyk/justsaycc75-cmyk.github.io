@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T12:57:41.680Z",
+    "checkedAt": "2026-12-21T16:05:01.696Z",
     "entries": [
+      {
+        "id": "role-model-radio-6955-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • Role Model Radio heard on 6955 kHz USB",
+        "summary": "Listeners in Ontario and Ohio logged a programme of Role Model songs from 12:52 UTC (11:52 pm Sydney time) on 21 December. They heard the station identify itself around 12:57 UTC before Look At That Woman. These were North American reports, not Sydney reception.",
+        "sourceLabel": "HF Underground listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174838.0.html"
+      },
       {
         "id": "ava-shortwave-6960-usb-20261221",
         "date": "2026-12-21",
@@ -90,14 +98,6 @@
         "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 1118 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "e11-5371-usb-20261219",
-        "date": "2026-12-19",
-        "headline": "NUMBERS LOG • E11 reported on 5371 kHz USB",
-        "summary": "Kris, a northern Poland listener, reported E11 on 5371 kHz USB at 0700 UTC on 19 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. This is a past European receiver log, not a current transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris's 19 December E11 log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
       }
     ]
   },
