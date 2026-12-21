@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T01:05:07.005Z",
+    "checkedAt": "2026-12-21T03:56:37.916Z",
     "entries": [
+      {
+        "id": "liquid-radio-6925-am-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
+        "summary": "A listener using a Wisconsin receiver logged electronic music from 02:40 UTC on 21 December (1:40 pm Monday in Sydney). A Kentucky listener heard the station identify itself at 03:32 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Wisconsin receiver and Kentucky listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174826.0.html"
+      },
+      {
+        "id": "bandaid-radio-6940-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • Band Aid Radio’s Christmas mix heard on 6940 kHz USB",
+        "summary": "An Ohio listener logged the broadcast from 01:08 UTC on 21 December (12:08 pm Monday in Sydney), with Nirvana and Christmas tracks including Kevin Bloody Wilson. Another listener heard the station identify itself at 01:19 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand North American listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174822.0.html"
+      },
       {
         "id": "wtf-radio-6955-usb-20261221",
         "date": "2026-12-21",
@@ -82,22 +98,6 @@
         "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 0039 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
-      },
-      {
-        "id": "qapla-radio-6955-usb-20261219",
-        "date": "2026-12-19",
-        "headline": "PIRATE LOG • Qapla’ Radio’s Klingon Christmas heard on 6955 kHz USB",
-        "summary": "Listeners in North Carolina and Ontario logged the broadcast from 22:19 UTC on 19 December (9:19 am Sunday in Sydney). An Ontario listener heard a Klingon-language version of Jingle Bells and the station identify itself at 22:31 UTC. This is a North American reception report, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand North Carolina and Ontario logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174745.0.html"
-      },
-      {
-        "id": "waterfall-tests-6930-usb-20261219",
-        "date": "2026-12-19",
-        "headline": "UNUSUAL SIGNAL • Waterfall-image tests reported on 6930 kHz USB",
-        "summary": "A Maryland listener logged faint music on 6930 kHz USB at 1622 UTC on 19 December (3:22 am Sunday in Sydney). A Florida listener then described a cricket image, test wording and a Christmas tree in the receiver's waterfall display. The thread identifies the broadcast as Bush Cricket Radio. These are past US observations, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated Maryland and Florida listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174720.0.html"
       }
     ]
   },
