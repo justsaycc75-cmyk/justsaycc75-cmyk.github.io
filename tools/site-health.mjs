@@ -119,7 +119,24 @@ while(queue.length&&seen.size<(mode==='full'?150:1)){
  }catch(e){add('error',url,String(e))}
 }
 if(queue.length&&mode==='full')add('warning',base.href,'Crawl limit reached; additional pages remain');
-async function check(u,level){try{let res=await fetch(u,{method:'HEAD',redirect:'follow',signal:AbortSignal.timeout(12000)});if([403,405,429].includes(res.status))res=await fetch(u,{method:'GET',redirect:'follow',signal:AbortSignal.timeout(12000)});if(!res.ok)add(level,u,'Link HTTP '+res.status);await res.body?.cancel()}catch(e){add(level,u,'Link check: '+e.message)}}
+async function check(u,level){
+ try{
+  let res=await fetch(u,{method:'HEAD',redirect:'follow',signal:AbortSignal.timeout(12000)});
+  if([403,405,429].includes(res.status)){
+   await res.body?.cancel();
+   res=await fetch(u,{method:'GET',redirect:'follow',signal:AbortSignal.timeout(12000)});
+  }
+  const {status,ok}=res;
+  await res.body?.cancel();
+  // Full-size photo links may never load into the DOM during the crawl.
+  // Confirm their gateway errors with the same bounded GET + decode check.
+  const url=new URL(u);
+  if(!ok&&transientImageStatuses.has(status)&&url.origin===base.origin&&/\.(?:avif|gif|jpe?g|png|webp)$/i.test(url.pathname)){
+   if(await retryImage(u))add('warning',u,'Transient photo link HTTP '+status+' recovered on retry');
+   else add(level,u,'Photo link HTTP '+status+' did not recover on retry');
+  }else if(!ok)add(level,u,'Link HTTP '+status);
+ }catch(e){add(level,u,'Link check: '+e.message)}
+}
 if(mode==='full'){const jobs=[...Array.from(assets,u=>[u,'error']),...Array.from(external,u=>[u,'warning'])];for(let i=0;i<jobs.length;i+=8)await Promise.all(jobs.slice(i,i+8).map(([u,l])=>check(u,l)))}
 }finally{await browser.close()}
 const unique=[...new Map(findings.map(f=>[JSON.stringify(f),f])).values()];const errors=unique.filter(f=>f.level==='error').length,warnings=unique.length-errors;
