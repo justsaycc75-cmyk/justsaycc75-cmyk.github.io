@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-20T21:02:24Z",
+    "checkedAt": "2026-12-21T01:05:07.005Z",
     "entries": [
+      {
+        "id": "wtf-radio-6955-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • WTF Radio Worldwide heard on 6955 kHz USB",
+        "summary": "Listeners reported Christmas music from 00:03 UTC on 21 December (11:03 am Monday in Sydney). One heard the station identify itself at 00:10 before playing the Pretenders’ 2000 Miles. These are North American reception logs, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand 21 December reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174817.0.html"
+      },
+      {
+        "id": "route-66-radio-6950-usb-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • Route 66 Radio plays country Christmas on 6950 kHz USB",
+        "summary": "A listener in British Columbia logged the programme from 23:00 UTC on 20 December (10:00 am Monday in Sydney). A separate log via a Utah receiver listed Christmas tracks by Glen Campbell, Merle Haggard and Johnny Cash. These are overseas reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · British Columbia and Utah receiver logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174814.0.html"
+      },
+      {
+        "id": "wdog-rem-6970-4890-20261220",
+        "date": "2026-12-20",
+        "headline": "PIRATE LOG • WDOG plays an R.E.M. set on shortwave",
+        "summary": "An Ontario listener heard WDOG identify on 6970 kHz USB at 21:09 UTC on 20 December (8:09 am Monday in Sydney). A second log via a New Jersey receiver picked up the R.E.M. programme on 4890 kHz AM from 21:40 UTC. These are overseas reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ontario and New Jersey receiver logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174809.0.html"
+      },
       {
         "id": "wqtr-tentative-usb-20261220",
         "date": "2026-12-20",
@@ -74,30 +98,6 @@
         "summary": "A Maryland listener logged faint music on 6930 kHz USB at 1622 UTC on 19 December (3:22 am Sunday in Sydney). A Florida listener then described a cricket image, test wording and a Christmas tree in the receiver's waterfall display. The thread identifies the broadcast as Bush Cricket Radio. These are past US observations, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · dated Maryland and Florida listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174720.0.html"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 1118 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "e11-5371-usb-20261219",
-        "date": "2026-12-19",
-        "headline": "NUMBERS LOG • E11 reported on 5371 kHz USB",
-        "summary": "Kris, a northern Poland listener, reported E11 on 5371 kHz USB at 0700 UTC on 19 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. This is a past European receiver log, not a current transmission schedule or evidence of reception in Australia.",
-        "sourceLabel": "HF Underground · Kris's 19 December E11 log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
-      },
-      {
-        "id": "jorn-canada-training-defencesa-20261215",
-        "date": "2026-12-15",
-        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
-        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
-        "sourceLabel": "Defence SA · 15 December public report",
-        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       }
     ]
   },
