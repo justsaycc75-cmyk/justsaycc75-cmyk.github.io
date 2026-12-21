@@ -112,10 +112,23 @@
       {battingTeamId:23,numberOfWicketsFallen:6,runsScored:307,oversBowled:135.1,isDeclared:true}
     ]
   };
+  // ICC confirmed the result; ABC Sport first confirmed the winning wicket at 19:12 AEDT.
+  // This is the time of the published observation, not an official finish-clock timestamp.
+  const adelaideResult={
+    id:40186,name:'2nd Test',startDateTime:'2026-12-17T00:30:00Z',completedAt:'2026-12-21T08:12:00Z',
+    isCompleted:true,resultText:'New Zealand won by 77 runs',venue:{name:'Adelaide Oval'},
+    homeTeam:{id:23,name:'Australia Men',shortName:'AUS'},awayTeam:{id:10,name:'New Zealand Men',shortName:'NZ'},
+    innings:[
+      {battingTeamId:23,numberOfWicketsFallen:10,runsScored:363},
+      {battingTeamId:10,numberOfWicketsFallen:10,runsScored:384},
+      {battingTeamId:10,numberOfWicketsFallen:8,runsScored:329,isDeclared:true},
+      {battingTeamId:23,numberOfWicketsFallen:10,runsScored:273}
+    ]
+  };
   const cricketUrl=f=>'https://www.cricket.com.au/matches/CA:'+encodeURIComponent(f.id);
   function cricketScore(f,t){
     const innings=(f.innings||[]).filter(i=>Number(i.battingTeamId)===Number(t.id));
-    return innings.map(i=>(i.numberOfWicketsFallen===10?'':i.numberOfWicketsFallen+'/')+i.runsScored+(i.isDeclared?'d':'')+' ('+i.oversBowled+')').join(' & ')||'–';
+    return innings.map(i=>(i.numberOfWicketsFallen===10?'':i.numberOfWicketsFallen+'/')+i.runsScored+(i.isDeclared?'d':'')+(Number.isFinite(i.oversBowled)?' ('+i.oversBowled+')':'')).join(' & ')||'–';
   }
   async function updateCricket(){
     if(!cricketTarget||cricketBusy)return;cricketBusy=true;
@@ -135,13 +148,15 @@
       if(cricketLast?.isCompleted&&!fixtures.has(String(cricketLast.id)))fixtures.set(String(cricketLast.id),cricketLast);
       const perthKey=String(perthResult.id),perth=fixtures.get(perthKey);
       if(recentCricket(perthResult,now)&&(!perth||!recentCricket(perth,now)))fixtures.set(perthKey,perthResult);
+      const adelaideKey=String(adelaideResult.id),adelaide=fixtures.get(adelaideKey);
+      if(now>=Date.parse(adelaideResult.completedAt)&&(!adelaide?.isCompleted||!Number.isFinite(finalAt(adelaide,now))))fixtures.set(adelaideKey,adelaideResult);
       const all=[...fixtures.values()];
       all.filter(inPlay).forEach(f=>cricketSeenLive.add(String(f.id)));
       const current=all.filter(f=>cricketEligible(f,now)&&!f.isCompleted).sort((a,b)=>Number(inPlay(b))-Number(inPlay(a))||cricketStart(a)-cricketStart(b));
       const finals=all.filter(f=>validCricket(f)&&recentCricket(f,now)).sort((a,b)=>finalAt(b,now)-finalAt(a,now));
       const fixture=current.find(inPlay)||finals[0]||current[0];
       if(!fixture){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
-      const detail=fixture===perthResult?null:await scorecard(fixture.id).catch(()=>null);
+      const detail=fixture===perthResult||fixture===adelaideResult?null:await scorecard(fixture.id).catch(()=>null);
       const f=detail?.fixture&&String(detail.fixture.id)===String(fixture.id)?detail.fixture:fixture;
       if(!f.homeTeam||!f.awayTeam)throw Error('Invalid cricket scorecard');
       if(!cricketEligible(f,now)){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
@@ -151,7 +166,7 @@
       const state=live?'in':active?'paused':final?'post':'pre';
       const team=t=>({team:{displayName:t.name,abbreviation:t.shortName},score:cricketScore(f,t)});
       const info=active||final?(f.resultText||f.gameStatus||(final?'Final result':'Match in progress')):localDate(f.startDateTime)+' Sydney';
-      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):final?'FINAL':'UPCOMING')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active&&!final)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active&&!final)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">Cricket Australia · checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
+      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):final?'FINAL':'UPCOMING')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active&&!final)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active&&!final)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">'+(f===adelaideResult?'ICC-confirmed result · first reported final 7:12 pm Sydney · ':'Cricket Australia · ')+'checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
     }catch(error){
       if(cricketLast&&cricketEligible(cricketLast,Date.now())){cricketTarget.hidden=false;markStale(cricketTarget,'CRICKET');if(!cricketTarget.querySelector('.live-game-stale'))cricketTarget.insertAdjacentHTML('beforeend','<p class="live-game-stale">Cricket update delayed. Displayed scores are the last successful check, not confirmed current.</p>');}
       else {cricketTarget.hidden=false;cricketTarget.innerHTML='<div class="live-game-badge">AUSTRALIA CRICKET · UPDATE UNAVAILABLE</div><p class="live-game-empty">Current match status could not be checked.</p>'+link(CRICKET_SCHEDULE,'Official cricket fixtures & scores');}
