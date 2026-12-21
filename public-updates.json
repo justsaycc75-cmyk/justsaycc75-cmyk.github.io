@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-20T19:01:17.981Z",
+    "checkedAt": "2026-12-21T10:03:48.937Z",
     "entries": [
+      {
+        "id": "atsb-port-macquarie-near-collision-20261221",
+        "date": "2026-12-21",
+        "headline": "PORT MACQUARIE AIRPORT • ATSB reports on training aircraft near collision",
+        "summary": "The ATSB’s final report says two instructors were unaware of each other’s aircraft when one entered the runway as the other approached to land on 29 April. The approaching aircraft went around and passed 14 feet above the other. Investigators highlighted the limits of seeing and avoiding traffic while also supervising a student.",
+        "sourceLabel": "ATSB final report summary",
+        "sourceUrl": "https://www.atsb.gov.au/news/2026/port-macquarie-near-collision-highlights-see-and-avoid-limitations-instructor-workloads",
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Port_Macquarie_Airport.jpg",
+          "alt": "Cars and palm trees outside the terminal at Port Macquarie Airport",
+          "caption": "Port Macquarie Airport terminal in 2019. Archive photo, not the incident.",
+          "credit": "Pru.mitchell / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Macquarie_Airport.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "qatar-western-sydney-doha-sales-20261219",
         "date": "2026-12-19",
@@ -227,14 +244,6 @@
         "summary": "Airservices Australia scheduled two overnight closures of all aircraft movement areas, from 11 pm to 5:30 am Queensland time on the nights of 16 and 17 December. The work covers pavement repairs and taxiway lighting. These are scheduled overnight closures, not a daytime airport shutdown.",
         "sourceLabel": "Airservices Australia · aeronautical circular H60/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
-      },
-      {
-        "id": "austrian-airlines-perth-vienna-perth-airport-20261216",
-        "date": "2026-12-16",
-        "headline": "PERTH AIRPORT • Austrian Airlines plans nonstop Vienna flights",
-        "summary": "Perth Airport says Austrian Airlines will fly nonstop between Perth and Vienna three times a week on a Boeing 787-9. The airline says the first Vienna departure is scheduled for 2 December 2027, with the initial season running through February 2028. Vienna would be Perth’s fourth nonstop European destination after London, Paris and Rome.",
-        "sourceLabel": "Perth Airport · 16 December announcement",
-        "sourceUrl": "https://www.perthairport.com.au/home/corporate/articles/2026/12/16/03/55/perth-to-vienna-service-to-take-off-with-austrian-airlines"
       }
     ]
   }
