@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T16:05:01.696Z",
+    "checkedAt": "2026-12-21T20:56:46Z",
     "entries": [
+      {
+        "id": "wqtr-6955-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • Weak 6955 kHz USB broadcast attributed to WQTR",
+        "summary": "A Maryland listener logged music from 20:11 UTC on 21 December (7:11 am Tuesday in Sydney), barely hearing an identification at 20:23. The thread names WQTR, while Connecticut listeners could not identify the noisy signal. The attribution remains qualified. These are past North American reports, not a schedule or Australian reception.",
+        "sourceLabel": "HF Underground · Maryland and Connecticut listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174851.0.html"
+      },
       {
         "id": "role-model-radio-6955-usb-20261221",
         "date": "2026-12-21",
@@ -10,6 +18,14 @@
         "summary": "Listeners in Ontario and Ohio logged a programme of Role Model songs from 12:52 UTC (11:52 pm Sydney time) on 21 December. They heard the station identify itself around 12:57 UTC before Look At That Woman. These were North American reports, not Sydney reception.",
         "sourceLabel": "HF Underground listener reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174838.0.html"
+      },
+      {
+        "id": "weird-6930-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • WEIRD mixes ambient audio and waterfall images on 6930 kHz USB",
+        "summary": "A Jacksonville, Florida listener reported ambient audio from 02:29 UTC on 21 December (1:29 pm Monday in Sydney), followed by a whispered WEIRD identification at 02:48. The recording log also notes waterfall images and a 03:31 sign-off. This is a past US reception report, not a schedule or confirmation of Australian reception.",
+        "sourceLabel": "HF Underground · Florida listener's recording log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174845.0.html"
       },
       {
         "id": "ava-shortwave-6960-usb-20261221",
@@ -52,28 +68,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174817.0.html"
       },
       {
-        "id": "route-66-radio-6950-usb-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • Route 66 Radio plays country Christmas on 6950 kHz USB",
-        "summary": "A listener in British Columbia logged the programme from 23:00 UTC on 20 December (10:00 am Monday in Sydney). A separate log via a Utah receiver listed Christmas tracks by Glen Campbell, Merle Haggard and Johnny Cash. These are overseas reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · British Columbia and Utah receiver logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174814.0.html"
-      },
-      {
         "id": "wdog-rem-6970-4890-20261220",
         "date": "2026-12-20",
         "headline": "PIRATE LOG • WDOG plays an R.E.M. set on shortwave",
         "summary": "An Ontario listener heard WDOG identify on 6970 kHz USB at 21:09 UTC on 20 December (8:09 am Monday in Sydney). A second log via a New Jersey receiver picked up the R.E.M. programme on 4890 kHz AM from 21:40 UTC. These are overseas reception reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Ontario and New Jersey receiver logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174809.0.html"
-      },
-      {
-        "id": "wqtr-tentative-usb-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • Tentative WQTR broadcast moves across 43 metres",
-        "summary": "A Maryland listener logged music at 1953 UTC on 20 December (6:53 am Monday in Sydney), tentatively hearing WQTR identify itself. The USB signal moved from 6925 to 6945 kHz at 2032 UTC, then to 6930 kHz at 2034. An Ontario listener reported an identification and sign-off at 2045. The station name remains tentative; these are past North American logs, not Australian reception or a schedule.",
-        "sourceLabel": "HF Underground · dated Maryland and Ontario listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174804.0.html"
       },
       {
         "id": "shed-fm-cosmic-carols-2026",
