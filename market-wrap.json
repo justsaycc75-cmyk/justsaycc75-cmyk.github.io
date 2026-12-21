@@ -1,32 +1,40 @@
 {
-  "updatedAt": "2026-12-19T06:59:22.207Z",
-  "headline": "Wall Street closes higher for a third day as Brent settles above US$90",
+  "updatedAt": "2026-12-21T07:05:26.238Z",
+  "headline": "ASX rises 1% as banks and tech rally; Brent stays above US$90",
   "paragraphs": [
-    "The ASX 200 last traded on Friday 18 December, closing 0.73% higher at 8,788.30. Banks and technology shares led the gains after Thursday’s Wall Street rally, with Commonwealth Bank up 1.39%. The Australian market did not trade on Saturday.",
-    "Friday’s New York session, which ended Saturday morning in Sydney, extended the rebound. The S&P 500 closed up 1.46% at 7,301.33 and the Nasdaq-100 gained 1.53% to 27,826.76. Reuters reported that financials helped carry the wider market even as Micron’s outlook slowed the chip rally.",
-    "The Reserve Bank’s Friday reference rate was 64.66 US cents per Australian dollar, up from 64.03 on Thursday. Later in New York, the US dollar gained against a broader basket, and Treasury yields rose. Spot gold was down 1.05% at US$3,656.01 a troy ounce in Reuters’ late-session snapshot, not a settlement.",
-    "Brent crude futures settled Friday at US$90.02 a barrel, up 36 US cents, as supply concerns in the Middle East supported prices. US benchmark WTI moved the other way, settling 26 US cents lower at US$81.25. These are the latest settlements, not Saturday quotes."
+    "Australian shares started Christmas week higher. The ASX 200 gained about 1% on Monday 21 December, building on Friday’s rebound as technology, the major banks and miners lifted the market.",
+    "Wall Street’s Monday cash session had not opened at this writing. The latest closes are from Friday 18 December: the S&P 500 gained 1.46% to 7,301.33 and the Nasdaq-100 rose 1.53% to 27,826.76. During Monday’s Asian session, Reuters reported S&P 500 futures up 0.2% and Nasdaq futures up 0.5%. Investors are watching this week’s US inflation figures for clues on interest rates.",
+    "The Reserve Bank’s Monday reference rate edged up to 64.74 US cents per Australian dollar from 64.66 on Friday. Spot gold was little changed at US$3,658.59 a troy ounce at 4:53 pm Sydney time, Reuters reported, after falling nearly 2% last week.",
+    "Oil moved higher as concerns about Middle Eastern shipping disruptions persisted. By 3:30 pm Sydney time, Reuters had Brent futures up about 0.6% at US$90.53 a barrel and the more active February West Texas Intermediate contract at US$81.19, also up about 0.6%. Those are intraday prices, not Monday settlements."
   ],
   "sources": [
     {
-      "label": "Australian market close",
-      "url": "https://www.news.com.au/finance/markets/australian-markets/tech-sector-and-big-four-banks-lift-asx-following-strong-wall-street-surge/news-story/3dcde9790ce7147c29e1799df7fe6ca2"
+      "label": "ABC: Monday ASX close",
+      "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
     },
     {
-      "label": "Reuters: Wall Street closing report",
+      "label": "Reuters: Friday Wall Street close",
       "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
     },
     {
-      "label": "Nasdaq: Nasdaq-100 close",
+      "label": "Nasdaq: Friday Nasdaq-100 close",
       "url": "https://indexes.nasdaqomx.com/index/overview/ndx"
     },
     {
-      "label": "Reserve Bank: exchange rates",
+      "label": "Reuters: Monday markets and US futures",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+    },
+    {
+      "label": "Reserve Bank: reference exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: currencies, gold and oil settlements",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      "label": "Reuters: Monday spot gold",
+      "url": "https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/"
+    },
+    {
+      "label": "Reuters: Monday oil futures",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
     }
   ]
 }
