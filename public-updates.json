@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T03:56:37.916Z",
+    "checkedAt": "2026-12-21T06:57:31Z",
     "entries": [
       {
         "id": "liquid-radio-6925-am-20261221",
@@ -18,6 +18,14 @@
         "summary": "An Ohio listener logged the broadcast from 01:08 UTC on 21 December (12:08 pm Monday in Sydney), with Nirvana and Christmas tracks including Kevin Bloody Wilson. Another listener heard the station identify itself at 01:19 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · firsthand North American listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174822.0.html"
+      },
+      {
+        "id": "kdog-6930-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • KDOG music and slow-scan images logged on 6930 kHz USB",
+        "summary": "An Ohio listener logged music from 0101 UTC on 21 December (12:01 pm Monday in Sydney). An Ontario listener later reported a Scottie 2 slow-scan image at 0210 UTC. The thread attributes the broadcast to KDOG, but the written logs do not give a spoken identification. These are past North American observations, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · dated Ohio and Ontario listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174821.0.html"
       },
       {
         "id": "wtf-radio-6955-usb-20261221",
@@ -52,14 +60,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174804.0.html"
       },
       {
-        "id": "crystal-ship-6955-am-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • The Crystal Ship heard on 6955 kHz AM",
-        "summary": "A reply explicitly dated 20 December 2026 logs The Crystal Ship on 6955 kHz AM from 2024 UTC (7:24 am Monday in Sydney), with music and station identifications. Another listener reported identifications through a Vermont remote receiver. The thread heading contains an inconsistent year, so this item uses the dated reply. These are past overseas logs, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated 20 December 2026 reply and remote logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174803.0.html"
-      },
-      {
         "id": "shed-fm-cosmic-carols-2026",
         "date": "2026-12-20",
         "headline": "FREE RADIO • Shed FM announces Cosmic Carols on 3975 kHz",
@@ -68,36 +68,36 @@
         "sourceUrl": "https://swling.com/blog/2026/12/cosmic-carols-the-shed-fm-christmas-special-returns-on-december-21-2026/"
       },
       {
-        "id": "77ljs-3375-usb-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • 77LJS airs a stage play on 3375 kHz USB",
-        "summary": "A listener in Syracuse, New York logged 77LJS from 01:25 UTC on 20 December (12:25 pm Sunday in Sydney). The programme was an adaptation of The Time of Your Life, with a station identification heard at 01:35 UTC. A New York City listener also heard music on the frequency. These are North American reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand New York reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174751.0.html"
-      },
-      {
-        "id": "liquid-radio-6925-am-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "A listener in northeast Ohio logged music from 01:14 UTC on 20 December (12:14 pm Sunday in Sydney) and heard the station identify itself two minutes later. A listener in northeast Kentucky also heard the broadcast. These are North American reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand Ohio and Kentucky reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174750.0.html"
-      },
-      {
-        "id": "ava-shortwave-6960-usb-20261220",
-        "date": "2026-12-20",
-        "headline": "PIRATE LOG • AVA Shortwave heard on 6960 kHz USB",
-        "summary": "A North Carolina listener logged Depeche Mode from 01:01 UTC on 20 December (12:01 pm Sunday in Sydney), followed by a spoken AVA Shortwave identification. A listener in Hamilton, Ontario also heard the identification and logged the sign-off at 01:20 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand North Carolina and Ontario logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174749.0.html"
-      },
-      {
         "id": "unidentified-noise-6000-20261220",
         "date": "2026-12-20",
         "headline": "UNUSUAL SIGNAL • Unidentified noise reported around 6000 kHz",
         "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 0039 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
+      },
+      {
+        "id": "national-unity-radio-7235-20261219",
+        "date": "2026-12-19",
+        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
+        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 1118 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
+      },
+      {
+        "id": "e11-5371-usb-20261219",
+        "date": "2026-12-19",
+        "headline": "NUMBERS LOG • E11 reported on 5371 kHz USB",
+        "summary": "Kris, a northern Poland listener, reported E11 on 5371 kHz USB at 0700 UTC on 19 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. This is a past European receiver log, not a current transmission schedule or evidence of reception in Australia.",
+        "sourceLabel": "HF Underground · Kris's 19 December E11 log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
+      },
+      {
+        "id": "jorn-canada-training-defencesa-20261215",
+        "date": "2026-12-15",
+        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
+        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
+        "sourceLabel": "Defence SA · 15 December public report",
+        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       }
     ]
   },
