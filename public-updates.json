@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T06:57:31Z",
+    "checkedAt": "2026-12-21T12:57:41.680Z",
     "entries": [
+      {
+        "id": "ava-shortwave-6960-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • AVA Shortwave heard on 6960 kHz USB",
+        "summary": "A listener in northeast Kentucky logged music at 01:20 UTC (12:20 pm Sydney time) on 21 December. A listener in Hamilton, Ontario, identified AVA Shortwave. Another reception report noted Metallica’s Trapped Under Ice at 01:55 UTC. These were North American reports, not Sydney reception.",
+        "sourceLabel": "HF Underground listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174824.0.html"
+      },
       {
         "id": "liquid-radio-6925-am-20261221",
         "date": "2026-12-21",
@@ -90,14 +98,6 @@
         "summary": "Kris, a northern Poland listener, reported E11 on 5371 kHz USB at 0700 UTC on 19 December (6 pm Saturday in Sydney), using the University of Twente receiver in the Netherlands. This is a past European receiver log, not a current transmission schedule or evidence of reception in Australia.",
         "sourceLabel": "HF Underground · Kris's 19 December E11 log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,172086.45.html"
-      },
-      {
-        "id": "jorn-canada-training-defencesa-20261215",
-        "date": "2026-12-15",
-        "headline": "MILITARY HF • Canadian personnel complete JORN radar training",
-        "summary": "Defence SA reported on 15 December that eight Canadian personnel had completed Jindalee Operational Radar Network training at RAAF Base Edinburgh. The milestone supports Canada's planned Arctic radar capability. This is training news, not an announced listening frequency or transmission schedule.",
-        "sourceLabel": "Defence SA · 15 December public report",
-        "sourceUrl": "https://defencesa.com/news-events-and-media/news/canadian-defence-personnel-complete-jorn-training-in-south-australia/"
       }
     ]
   },
