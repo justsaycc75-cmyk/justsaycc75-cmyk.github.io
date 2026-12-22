@@ -1,14 +1,38 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-21T20:56:46Z",
+    "checkedAt": "2026-12-22T01:02:02.998Z",
     "entries": [
+      {
+        "id": "stooges-radio-6965-usb-20261222",
+        "date": "2026-12-22",
+        "headline": "PIRATE LOG • Stooges Radio heard on 6965 kHz upper sideband",
+        "summary": "Listeners logged Christmas music from 00:12 UTC on 22 December (11:12 am Tuesday in Sydney). A listener heard the Stooges Radio identification in Morse code at 00:20 UTC over Nat King Cole; an Ohio listener and a New Jersey remote receiver also picked up the broadcast. These are past reception reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174857.0.html"
+      },
+      {
+        "id": "ava-shortwave-6950-usb-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • AVA Shortwave heard on 6950 kHz upper sideband",
+        "summary": "A listener in Hamilton, Ontario logged AVA Shortwave from 23:33 UTC on 21 December (10:33 am Tuesday in Sydney), with the station identifying itself before tracks by Orchestral Manoeuvres in the Dark and Kraftwerk. A listener using a New Jersey receiver heard the same songs. This is a separate broadcast from the earlier 6960 kHz log, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ontario and New Jersey receiver reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174855.0.html"
+      },
+      {
+        "id": "radio-free-euphonia-6955-am-20261221",
+        "date": "2026-12-21",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
+        "summary": "A Maryland listener logged music from 21:11 UTC on 21 December (8:11 am Tuesday in Sydney). A listener in Hamilton, Ontario heard the station name at 21:19 UTC. The Maryland log records a final identification and sign-off at 22:11 UTC. These are past reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Maryland and Ontario reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174852.0.html"
+      },
       {
         "id": "wqtr-6955-usb-20261221",
         "date": "2026-12-21",
-        "headline": "PIRATE LOG • Weak 6955 kHz USB broadcast attributed to WQTR",
-        "summary": "A Maryland listener logged music from 20:11 UTC on 21 December (7:11 am Tuesday in Sydney), barely hearing an identification at 20:23. The thread names WQTR, while Connecticut listeners could not identify the noisy signal. The attribution remains qualified. These are past North American reports, not a schedule or Australian reception.",
-        "sourceLabel": "HF Underground · Maryland and Connecticut listening reports",
+        "headline": "PIRATE LOG • WQTR logged on 6955 and 6925 kHz upper sideband",
+        "summary": "A Maryland listener reported a weak signal first logged at 20:11 UTC on 21 December (7:11 am Tuesday in Sydney) on 6955 kHz. A later report on 6925 kHz heard the spoken Quality Time Radio identification at 21:22 UTC (8:22 am Sydney). These are past listening reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174851.0.html"
       },
       {
@@ -74,36 +98,29 @@
         "summary": "An Ontario listener heard WDOG identify on 6970 kHz USB at 21:09 UTC on 20 December (8:09 am Monday in Sydney). A second log via a New Jersey receiver picked up the R.E.M. programme on 4890 kHz AM from 21:40 UTC. These are overseas reception reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Ontario and New Jersey receiver logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174809.0.html"
-      },
-      {
-        "id": "shed-fm-cosmic-carols-2026",
-        "date": "2026-12-20",
-        "headline": "FREE RADIO • Shed FM announces Cosmic Carols on 3975 kHz",
-        "summary": "In a 20 December announcement shared by The SWLing Post, Shed FM Worldwide scheduled its Christmas special for 20:00 UTC on Monday 21 December (7:00 am Tuesday in Sydney). The programme explores Christmas traditions from Roman times to the present, with music. This is a schedule, not a reception report; Australian reception is unconfirmed.",
-        "sourceLabel": "The SWLing Post · Shed FM announcement",
-        "sourceUrl": "https://swling.com/blog/2026/12/cosmic-carols-the-shed-fm-christmas-special-returns-on-december-21-2026/"
-      },
-      {
-        "id": "unidentified-noise-6000-20261220",
-        "date": "2026-12-20",
-        "headline": "UNUSUAL SIGNAL • Unidentified noise reported around 6000 kHz",
-        "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 0039 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
-        "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 1118 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-21T10:03:48.937Z",
+    "checkedAt": "2026-12-22T01:02:02.998Z",
     "entries": [
+      {
+        "id": "atsb-kalumburu-caravan-engine-shutdown-20261222",
+        "date": "2026-12-22",
+        "headline": "KALUMBURU • ATSB finds why a Grand Caravan had to glide in",
+        "summary": "In a final report released 22 December, the ATSB said an installation error in the engine’s fuel control unit almost certainly caused a Cessna Grand Caravan’s engine to accelerate without command near Kalumburu, Western Australia, in December 2025. The pilot shut down the engine and landed safely with eight passengers aboard. The ATSB recommended that Textron Aviation address the lack of published procedures or training material for this failure.",
+        "sourceLabel": "Australian Transport Safety Bureau · final report announcement",
+        "sourceUrl": "https://www.atsb.gov.au/news/2026/cessna-caravan-glide-landing-after-engine-uncommanded-acceleration",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Macquarie_Air_(VH-OMJ)_Cessna_208B_Grand_Caravan_taxiing_at_Wagga_Wagga_Airport.jpg/960px-Macquarie_Air_(VH-OMJ)_Cessna_208B_Grand_Caravan_taxiing_at_Wagga_Wagga_Airport.jpg",
+          "alt": "A Cessna Grand Caravan taxiing at Wagga Wagga Airport",
+          "caption": "A different Cessna 208B Grand Caravan taxiing at Wagga Wagga Airport in 2023. Archive photo, not the Kalumburu aircraft.",
+          "credit": "Robert Myers (Bidgee)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macquarie_Air_(VH-OMJ)_Cessna_208B_Grand_Caravan_taxiing_at_Wagga_Wagga_Airport.jpg",
+          "license": "CC BY-SA 3.0 AU",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+        }
+      },
       {
         "id": "atsb-port-macquarie-near-collision-20261221",
         "date": "2026-12-21",
@@ -236,14 +253,6 @@
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
-      },
-      {
-        "id": "airservices-gold-coast-pavement-closures-20261216",
-        "date": "2026-12-16",
-        "headline": "GOLD COAST AIRPORT • Overnight closures for pavement works",
-        "summary": "Airservices Australia scheduled two overnight closures of all aircraft movement areas, from 11 pm to 5:30 am Queensland time on the nights of 16 and 17 December. The work covers pavement repairs and taxiway lighting. These are scheduled overnight closures, not a daytime airport shutdown.",
-        "sourceLabel": "Airservices Australia · aeronautical circular H60/26",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/a26-h60.pdf"
       }
     ]
   }
