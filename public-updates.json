@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-22T04:02:55.491Z",
+    "checkedAt": "2026-12-22T21:04:02Z",
     "entries": [
+      {
+        "id": "imaginary-stations-holiday-schedules-20261222",
+        "date": "2026-12-22",
+        "headline": "FREE RADIO • Imaginary Stations announces holiday broadcasts",
+        "summary": "A 22 December announcement schedules WHFM via WRMI on 9395 kHz at 03:00 UTC on 23 December (2 pm Wednesday in Sydney). It also lists a Christmas special in DRM on 6195 kHz from 09:00–14:00 UTC on 27 December (8 pm Sunday to 1 am Monday in Sydney). These are announced schedules, not confirmed transmissions or Australian reception.",
+        "sourceLabel": "The SWLing Post · Imaginary Stations announcement",
+        "sourceUrl": "https://swling.com/blog/2026/12/its-that-time-of-year-again/"
+      },
       {
         "id": "liquid-radio-6925-am-20261222",
         "date": "2026-12-22",
@@ -60,22 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174845.0.html"
       },
       {
-        "id": "ava-shortwave-6960-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • AVA Shortwave heard on 6960 kHz USB",
-        "summary": "A listener in northeast Kentucky logged music at 01:20 UTC (12:20 pm Sydney time) on 21 December. A listener in Hamilton, Ontario, identified AVA Shortwave. Another reception report noted Metallica’s Trapped Under Ice at 01:55 UTC. These were North American reports, not Sydney reception.",
-        "sourceLabel": "HF Underground listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174824.0.html"
-      },
-      {
-        "id": "liquid-radio-6925-am-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "A listener using a Wisconsin receiver logged electronic music from 02:40 UTC on 21 December (1:40 pm Monday in Sydney). A Kentucky listener heard the station identify itself at 03:32 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Wisconsin receiver and Kentucky listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174826.0.html"
-      },
-      {
         "id": "bandaid-radio-6940-usb-20261221",
         "date": "2026-12-21",
         "headline": "PIRATE LOG • Band Aid Radio’s Christmas mix heard on 6940 kHz USB",
@@ -84,20 +76,28 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174822.0.html"
       },
       {
-        "id": "kdog-6930-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • KDOG music and slow-scan images logged on 6930 kHz USB",
-        "summary": "An Ohio listener logged music from 0101 UTC on 21 December (12:01 pm Monday in Sydney). An Ontario listener later reported a Scottie 2 slow-scan image at 0210 UTC. The thread attributes the broadcast to KDOG, but the written logs do not give a spoken identification. These are past North American observations, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated Ohio and Ontario listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174821.0.html"
-      },
-      {
         "id": "wtf-radio-6955-usb-20261221",
         "date": "2026-12-21",
         "headline": "PIRATE LOG • WTF Radio Worldwide heard on 6955 kHz USB",
         "summary": "Listeners reported Christmas music from 00:03 UTC on 21 December (11:03 am Monday in Sydney). One heard the station identify itself at 00:10 before playing the Pretenders’ 2000 Miles. These are North American reception logs, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · firsthand 21 December reception logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174817.0.html"
+      },
+      {
+        "id": "unidentified-noise-6000-20261220",
+        "date": "2026-12-20",
+        "headline": "UNUSUAL SIGNAL • Unidentified noise reported around 6000 kHz",
+        "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 00:39 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
+        "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
+      },
+      {
+        "id": "national-unity-radio-7235-20261219",
+        "date": "2026-12-19",
+        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
+        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       }
     ]
   },
