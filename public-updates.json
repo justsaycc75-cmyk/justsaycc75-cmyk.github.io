@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-22T21:04:02Z",
+    "checkedAt": "2026-12-23T06:57:29Z",
     "entries": [
+      {
+        "id": "wqtr-6955-usb-20261222",
+        "date": "2026-12-22",
+        "headline": "PIRATE LOG • WQTR heard on 6955 kHz USB with folk and Christmas tracks",
+        "summary": "A Hamilton, Ontario listener logged Stan Rogers at 21:17 UTC on 22 December (8:17 am Wednesday in Sydney) and WQTR identification at 21:22. A Cape Cod listener independently heard the identification. Later logs include Christmas songs by Dropkick Murphys and the Pogues. These are past North American reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ontario and Cape Cod listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174892.0.html"
+      },
+      {
+        "id": "ion-radio-christmas-announcement-20261222",
+        "date": "2026-12-22",
+        "headline": "PIRATE SCHEDULE • ION Radio announces a Christmas programme",
+        "summary": "In a 22 December post, ION Radio announced a programme for 20:00 UTC on 23 December (7 am Thursday 24 December in Sydney). The proposed frequency is 6955 kHz if available, with 6950, 6960 or 6925 kHz as alternatives. No mode is specified. This is a provisional announcement, not confirmed transmission or Australian reception.",
+        "sourceLabel": "HF Underground · ION Radio's announcement",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174886.msg529560.html"
+      },
       {
         "id": "imaginary-stations-holiday-schedules-20261222",
         "date": "2026-12-22",
@@ -44,14 +60,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174852.0.html"
       },
       {
-        "id": "wqtr-6955-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • WQTR logged on 6955 and 6925 kHz upper sideband",
-        "summary": "A Maryland listener reported a weak signal first logged at 20:11 UTC on 21 December (7:11 am Tuesday in Sydney) on 6955 kHz. A later report on 6925 kHz heard the spoken Quality Time Radio identification at 21:22 UTC (8:22 am Sydney). These are past listening reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174851.0.html"
-      },
-      {
         "id": "role-model-radio-6955-usb-20261221",
         "date": "2026-12-21",
         "headline": "PIRATE LOG • Role Model Radio heard on 6955 kHz USB",
@@ -74,14 +82,6 @@
         "summary": "An Ohio listener logged the broadcast from 01:08 UTC on 21 December (12:08 pm Monday in Sydney), with Nirvana and Christmas tracks including Kevin Bloody Wilson. Another listener heard the station identify itself at 01:19 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · firsthand North American listening reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174822.0.html"
-      },
-      {
-        "id": "wtf-radio-6955-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • WTF Radio Worldwide heard on 6955 kHz USB",
-        "summary": "Listeners reported Christmas music from 00:03 UTC on 21 December (11:03 am Monday in Sydney). One heard the station identify itself at 00:10 before playing the Pretenders’ 2000 Miles. These are North American reception logs, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand 21 December reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174817.0.html"
       },
       {
         "id": "unidentified-noise-6000-20261220",
