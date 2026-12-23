@@ -1,23 +1,31 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-23T06:57:29Z",
+    "checkedAt": "2026-12-23T21:06:28Z",
     "entries": [
       {
-        "id": "wqtr-6955-usb-20261222",
-        "date": "2026-12-22",
-        "headline": "PIRATE LOG • WQTR heard on 6955 kHz USB with folk and Christmas tracks",
-        "summary": "A Hamilton, Ontario listener logged Stan Rogers at 21:17 UTC on 22 December (8:17 am Wednesday in Sydney) and WQTR identification at 21:22. A Cape Cod listener independently heard the identification. Later logs include Christmas songs by Dropkick Murphys and the Pogues. These are past North American reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ontario and Cape Cod listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174892.0.html"
+        "id": "wqtr-6955-usb-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • WQTR returns on 6955 kHz USB",
+        "summary": "A Maryland listener logged music at 18:42 UTC on 23 December (5:42 am Thursday in Sydney), then WQTR identification at 18:58. A Hamilton, Ontario listener also heard the station identify itself, with folk music and later Christmas songs. This is a separate broadcast from the previous day, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Maryland and Ontario listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174925.0.html"
       },
       {
-        "id": "ion-radio-christmas-announcement-20261222",
+        "id": "pirate-radio-boston-6940-usb-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • Pirate Radio Boston airs Christmas music on 6940 kHz USB",
+        "summary": "Listeners in Maryland, Ontario and Florida heard Christmas music from 13:00 UTC on 23 December (midnight Thursday in Sydney). Maryland and Ontario logs record station identification at 13:04, following Silent Night by The Temptations. The Ontario listener reported sign-off at 14:11 UTC. These are past overseas reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand North American listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174908.0.html"
+      },
+      {
+        "id": "ava-shortwave-6950-usb-20261222",
         "date": "2026-12-22",
-        "headline": "PIRATE SCHEDULE • ION Radio announces a Christmas programme",
-        "summary": "In a 22 December post, ION Radio announced a programme for 20:00 UTC on 23 December (7 am Thursday 24 December in Sydney). The proposed frequency is 6955 kHz if available, with 6950, 6960 or 6925 kHz as alternatives. No mode is specified. This is a provisional announcement, not confirmed transmission or Australian reception.",
-        "sourceLabel": "HF Underground · ION Radio's announcement",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174886.msg529560.html"
+        "headline": "PIRATE LOG • AVA Shortwave plays synth-pop on 6950 kHz USB",
+        "summary": "A Hamilton, Ontario listener logged Thompson Twins at 23:47 UTC on 22 December (10:47 am Wednesday in Sydney). A Cape Cod listener heard AVA identification at 23:53 and again at 23:59. The station later confirmed its 6950 kHz USB broadcast in the thread. This is a separate programme from the previous day, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ontario and Cape Cod reports; station reply",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174895.0.html"
       },
       {
         "id": "imaginary-stations-holiday-schedules-20261222",
@@ -42,14 +50,6 @@
         "summary": "Listeners logged Christmas music from 00:12 UTC on 22 December (11:12 am Tuesday in Sydney). A listener heard the Stooges Radio identification in Morse code at 00:20 UTC over Nat King Cole; an Ohio listener and a New Jersey remote receiver also picked up the broadcast. These are past reception reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · firsthand reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174857.0.html"
-      },
-      {
-        "id": "ava-shortwave-6950-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • AVA Shortwave heard on 6950 kHz upper sideband",
-        "summary": "A listener in Hamilton, Ontario logged AVA Shortwave from 23:33 UTC on 21 December (10:33 am Tuesday in Sydney), with the station identifying itself before tracks by Orchestral Manoeuvres in the Dark and Kraftwerk. A listener using a New Jersey receiver heard the same songs. This is a separate broadcast from the earlier 6960 kHz log, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ontario and New Jersey receiver reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174855.0.html"
       },
       {
         "id": "radio-free-euphonia-6955-am-20261221",
