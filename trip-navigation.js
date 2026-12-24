@@ -190,6 +190,15 @@
       const daysUntil = trip => (Date.parse(trip.start) - Date.parse(day)) / 86400000;
       const featured = current[0] || future.find(trip => daysUntil(trip) <= 7);
       const onTrip = current.includes(featured);
+      const latestCruise = byId('latest-current-cruise');
+      if (latestCruise) {
+        latestCruise.hidden = !onTrip;
+        if (onTrip) {
+          const ship = featured.meta.split(' · ')[1];
+          latestCruise.querySelector('[data-current-cruise-copy]').textContent = featured === christmas ? 'We’re aboard Royal Princess on our Christmas voyage to New Zealand.' : 'We’re aboard '+ship+' on our '+featured.title+' voyage.';
+          latestCruise.querySelector('[data-current-cruise-journal]').href = featured.file;
+        }
+      }
       const cruiseShortcut = byId('home-featured-cruise-link');
       if (cruiseShortcut) {
         cruiseShortcut.hidden = !featured;
@@ -197,7 +206,7 @@
         cruiseShortcut.textContent = onTrip ? 'Current Cruise →' : 'Featured Cruise →';
       }
       christmasFeature.hidden = featured !== christmas;
-      byId('christmas-cruise-status').textContent = onTrip && featured === christmas ? 'Current Trip · Royal Princess' : 'Sails Friday 18 December';
+      byId('christmas-cruise-status').textContent = onTrip && featured === christmas ? 'We’re Cruising · Royal Princess' : 'Sails Friday 18 December';
       const worldPreview = document.querySelector('.world-cruise-teaser');
       const world = trips.find(t => t.id === 'trip-grand-world-odyssey');
       if (worldPreview && world) worldPreview.style.display = phase(world,day) === 'upcoming' && featured !== world ? '' : 'none';
@@ -207,7 +216,7 @@
       if (entry) {
         const localDate = new Intl.DateTimeFormat('en-AU',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long'}).format(new Date(entry.start+'T12:00:00Z'));
         const badge = feature.querySelector('[data-featured-trip-status]');
-        if (badge) badge.textContent = onTrip ? 'Current Trip' : 'Sails '+localDate;
+        if (badge) badge.textContent = onTrip ? 'We’re Cruising' : 'Sails '+localDate;
         byId('current-cruise-title').textContent = entry.title;
         feature.querySelector('[data-current-trip-detail]').textContent = entry.date+' · '+entry.meta;
         const link = feature.querySelector('[data-current-trip-link]');
