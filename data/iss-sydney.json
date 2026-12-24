@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T22:52:46.548139+00:00",
-  "tle_epoch": "2026-12-23T12:15:03.526245+00:00",
+  "generated_at": "2026-12-24T05:58:11.365022+00:00",
+  "tle_epoch": "2026-12-23T16:53:35.390991+00:00",
   "tle_stale": false,
   "passes": [
     {
       "visible": true,
-      "visible_start": "2026-12-24T11:13:52.819449+00:00",
-      "visible_end": "2026-12-24T11:16:42.819452+00:00",
+      "visible_start": "2026-12-24T11:13:52.684387+00:00",
+      "visible_end": "2026-12-24T11:16:42.684390+00:00",
       "culmination": {
         "elevation_deg": 38.4
       },
@@ -14,8 +14,8 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-25T10:25:23.735168+00:00",
-      "visible_end": "2026-12-25T10:30:13.735164+00:00",
+      "visible_start": "2026-12-25T10:25:23.366150+00:00",
+      "visible_end": "2026-12-25T10:30:13.366146+00:00",
       "culmination": {
         "elevation_deg": 83.1
       },
@@ -23,8 +23,8 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-26T09:37:06.379972+00:00",
-      "visible_end": "2026-12-26T09:43:46.379975+00:00",
+      "visible_start": "2026-12-26T09:37:05.769112+00:00",
+      "visible_end": "2026-12-26T09:43:45.769115+00:00",
       "culmination": {
         "elevation_deg": 49.9
       },
@@ -32,8 +32,8 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-27T10:25:53.017890+00:00",
-      "visible_end": "2026-12-27T10:30:28.017887+00:00",
+      "visible_start": "2026-12-27T10:25:51.897558+00:00",
+      "visible_end": "2026-12-27T10:30:26.897555+00:00",
       "culmination": {
         "elevation_deg": 22.9
       },
@@ -41,10 +41,10 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-28T09:37:26.215913+00:00",
-      "visible_end": "2026-12-28T09:43:36.215918+00:00",
+      "visible_start": "2026-12-28T09:37:24.627187+00:00",
+      "visible_end": "2026-12-28T09:43:34.627192+00:00",
       "culmination": {
-        "elevation_deg": 44.2
+        "elevation_deg": 44.3
       },
       "start_azimuth_deg": 240.9
     }
