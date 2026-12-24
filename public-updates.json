@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-24T19:03:30.913Z",
+    "checkedAt": "2026-12-24T21:01:17Z",
     "entries": [
       {
         "id": "pirate-radio-boston-6925-usb-20261224",
@@ -44,6 +44,14 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174946.0.html"
       },
       {
+        "id": "texas-radio-christmas-schedule-20261223",
+        "date": "2026-12-23",
+        "headline": "FREE RADIO SCHEDULE • Texas Radio Shortwave lists Christmas Day relays",
+        "summary": "Shortwave Central’s 23 December announcement lists Texas Radio Shortwave on 25 December: 09:00–10:00 UTC on 6160 kHz, 16:00–17:00 on 9670 kHz and 20:00–21:00 on 3975 kHz. In Sydney these start at 8 pm Christmas Day, then 3 am and 7 am on Boxing Day. No mode is specified. These are announced relays, not confirmed transmissions or Australian reception.",
+        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-2026.html"
+      },
+      {
         "id": "spacebar-radio-6920-usb-20261223",
         "date": "2026-12-23",
         "headline": "PIRATE LOG • Spacebar Radio logged on 6920 kHz USB",
@@ -68,36 +76,28 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174941.0.html"
       },
       {
-        "id": "ion-radio-6950-am-christmas-20261223",
-        "date": "2026-12-23",
-        "headline": "PIRATE LOG • ION Radio Christmas broadcast confirmed on 6950 kHz AM",
-        "summary": "Listeners in Maryland, Connecticut and Ontario heard ION Radio identify itself at 20:00 UTC on 23 December (7 am Thursday in Sydney), followed by Christmas music. This dated reception thread establishes 6950 kHz AM for the broadcast, replacing the earlier provisional frequency announcement. These are overseas reports, not confirmed Australian reception or a future schedule.",
-        "sourceLabel": "HF Underground · Maryland, Connecticut and Ontario listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174929.0.html"
-      },
-      {
-        "id": "wqtr-6955-usb-20261223",
-        "date": "2026-12-23",
-        "headline": "PIRATE LOG • WQTR returns on 6955 kHz USB",
-        "summary": "A Maryland listener logged music at 18:42 UTC on 23 December (5:42 am Thursday in Sydney), then WQTR identification at 18:58. A Hamilton, Ontario listener also heard the station identify itself, with folk music and later Christmas songs. This is a separate broadcast from the previous day, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Maryland and Ontario listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174925.0.html"
-      },
-      {
-        "id": "pirate-radio-boston-6940-usb-20261223",
-        "date": "2026-12-23",
-        "headline": "PIRATE LOG • Pirate Radio Boston airs Christmas music on 6940 kHz USB",
-        "summary": "Listeners in Maryland, Ontario and Florida heard Christmas music from 13:00 UTC on 23 December (midnight Thursday in Sydney). Maryland and Ontario logs record station identification at 13:04, following Silent Night by The Temptations. The Ontario listener reported sign-off at 14:11 UTC. These are past overseas reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand North American listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174908.0.html"
-      },
-      {
-        "id": "ava-shortwave-6950-usb-20261222",
+        "id": "priyom-e11-33-december-activity-20261222",
         "date": "2026-12-22",
-        "headline": "PIRATE LOG • AVA Shortwave plays synth-pop on 6950 kHz USB",
-        "summary": "A Hamilton, Ontario listener logged Thompson Twins at 23:47 UTC on 22 December (10:47 am Wednesday in Sydney). A Cape Cod listener heard AVA identification at 23:53 and again at 23:59. The station later confirmed its 6950 kHz USB broadcast in the thread. This is a separate programme from the previous day, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ontario and Cape Cod reports; station reply",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174895.0.html"
+        "headline": "NUMBERS STATIONS • Priyom updates E11 December activity record",
+        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, also called Oblique, as an English-language female-voice station using USB. The page’s update date precedes the second listed date, so this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
+        "sourceLabel": "Priyom · dated E11 activity page",
+        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
+      },
+      {
+        "id": "national-unity-radio-7235-20261219",
+        "date": "2026-12-19",
+        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
+        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
+      },
+      {
+        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
+        "date": "2026-12-11",
+        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
+        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
+        "sourceLabel": "Royal Australian Air Force · official Air Force News",
+        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
