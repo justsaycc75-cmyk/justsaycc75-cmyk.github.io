@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-24T10:01:00Z",
+    "checkedAt": "2026-12-24T19:03:30.913Z",
     "entries": [
+      {
+        "id": "pirate-radio-boston-6925-usb-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Pirate Radio Boston returns on 6925 kHz USB",
+        "summary": "An Ontario listener heard Pirate Radio Boston at 14:26 UTC on 24 December (1:26 am Friday in Sydney), including Christmas music and a replay identified as its 2014 Christmas special. Other North American reception reports corroborated the broadcast, with sign-off around 15:15 UTC. These are overseas logs, not Australian reception.",
+        "sourceLabel": "HF Underground · North American listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174983.0.html"
+      },
+      {
+        "id": "thunder-chicken-6950-usb-lsb-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Thunder Chicken Radio changes sidebands on 6950 kHz",
+        "summary": "Listeners in Ontario and Florida reported Christmas music on 24 December from about 13:20 UTC (12:20 am Christmas Day in Sydney). The Florida log recorded a change from USB to LSB at 13:33 UTC, then back to USB at 13:43, followed by station identification and a slow-scan TV image. These are past overseas reports, not Australian reception.",
+        "sourceLabel": "HF Underground · Ontario and Florida reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174979.0.html"
+      },
+      {
+        "id": "radio-free-euphonia-6955-am-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
+        "summary": "A Jacksonville listener reported classical music at 12:48 UTC on 24 December (11:48 pm Thursday in Sydney) and station identification at 13:04 UTC. Reports from Massachusetts and a North Carolina remote receiver corroborated the signal; the transmission ended around 13:10 UTC. These are overseas reception logs, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Florida, Massachusetts and remote-receiver logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174973.0.html"
+      },
       {
         "id": "unidentified-jazz-3375-usb-20261224",
         "date": "2026-12-24",
@@ -74,30 +98,6 @@
         "summary": "A Hamilton, Ontario listener logged Thompson Twins at 23:47 UTC on 22 December (10:47 am Wednesday in Sydney). A Cape Cod listener heard AVA identification at 23:53 and again at 23:59. The station later confirmed its 6950 kHz USB broadcast in the thread. This is a separate programme from the previous day, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · Ontario and Cape Cod reports; station reply",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174895.0.html"
-      },
-      {
-        "id": "imaginary-stations-holiday-schedules-20261222",
-        "date": "2026-12-22",
-        "headline": "FREE RADIO • Imaginary Stations announces holiday broadcasts",
-        "summary": "A 22 December announcement schedules WHFM via WRMI on 9395 kHz at 03:00 UTC on 23 December (2 pm Wednesday in Sydney). It also lists a Christmas special in DRM on 6195 kHz from 09:00–14:00 UTC on 27 December (8 pm Sunday to 1 am Monday in Sydney). These are announced schedules, not confirmed transmissions or Australian reception.",
-        "sourceLabel": "The SWLing Post · Imaginary Stations announcement",
-        "sourceUrl": "https://swling.com/blog/2026/12/its-that-time-of-year-again/"
-      },
-      {
-        "id": "weird-6930-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • WEIRD mixes ambient audio and waterfall images on 6930 kHz USB",
-        "summary": "A Jacksonville, Florida listener reported ambient audio from 02:29 UTC on 21 December (1:29 pm Monday in Sydney), followed by a whispered WEIRD identification at 02:48. The recording log also notes waterfall images and a 03:31 sign-off. This is a past US reception report, not a schedule or confirmation of Australian reception.",
-        "sourceLabel": "HF Underground · Florida listener's recording log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174845.0.html"
-      },
-      {
-        "id": "unidentified-noise-6000-20261220",
-        "date": "2026-12-20",
-        "headline": "UNUSUAL SIGNAL • Unidentified noise reported around 6000 kHz",
-        "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 00:39 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
-        "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
       }
     ]
   },
