@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-24T21:01:17Z",
+    "checkedAt": "2026-12-24T22:01:29.039Z",
     "entries": [
+      {
+        "id": "voice-of-laryngitis-6950-am-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Voice of Laryngitis Christmas programme on 6950 kHz AM",
+        "summary": "North American listeners logged Voice of Laryngitis on 24 December from 21:12 UTC (8:12 am Christmas Day in Sydney). Reports from North Carolina, Kentucky and Ontario confirmed festive music, comic sketches and station identification; several logged the sign-off at 21:41 UTC. These are past overseas reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174996.0.html"
+      },
+      {
+        "id": "wqtr-6925-usb-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Quality Time Radio returns on 6925 kHz USB",
+        "summary": "Listeners reported WQTR from about 20:06 UTC on 24 December (7:06 am Christmas Day in Sydney). Reports from Maryland, Ontario and Pennsylvania described poetry, a winter-solstice discussion, Christmas music and repeated station identification. Several listeners logged sign-off around 21:11 UTC. These are past overseas reception reports, not Australian reception.",
+        "sourceLabel": "HF Underground · North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174994.0.html"
+      },
       {
         "id": "pirate-radio-boston-6925-usb-20261224",
         "date": "2026-12-24",
@@ -82,27 +98,11 @@
         "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, also called Oblique, as an English-language female-voice station using USB. The page’s update date precedes the second listed date, so this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
         "sourceLabel": "Priyom · dated E11 activity page",
         "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
-        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
-        "sourceLabel": "Royal Australian Air Force · official Air Force News",
-        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-24T10:01:00Z",
+    "checkedAt": "2026-12-24T22:01:29.039Z",
     "entries": [
       {
         "id": "atsb-oakey-f406-interim-20261223",
