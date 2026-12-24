@@ -1,8 +1,40 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-23T21:06:28Z",
+    "checkedAt": "2026-12-24T07:04:34Z",
     "entries": [
+      {
+        "id": "liquid-radio-6955-am-20261224",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
+        "summary": "A Hamilton, Ontario listener reported Liquid Radio identification and electronic dance music on 24 December. A separate listener heard the signal via a receiver near Masset, British Columbia at 03:25 UTC (2:25 pm Thursday in Sydney). The thread gives conflicting start times, so no precise start is claimed. These are past Canadian reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ontario log and British Columbia receiver report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174946.0.html"
+      },
+      {
+        "id": "spacebar-radio-6920-usb-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • Spacebar Radio logged on 6920 kHz USB",
+        "summary": "A listener in Hope, British Columbia logged Spacebar Radio at 23:44 UTC on 23 December (10:44 am Thursday in Sydney), with Nirvana and an operator announcement. He reported an apparent move to 6925 kHz and receipt of an electronic QSL; the station replied in the thread. These are past overseas reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · British Columbia listening report and station reply",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174943.0.html"
+      },
+      {
+        "id": "copycat-radio-6965-usb-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • Copycat Radio mixes rock, Christmas songs and SSTV on 6965 kHz USB",
+        "summary": "An Ohio listener using a northern Utah remote receiver logged music at 22:32 UTC on 23 December (9:32 am Thursday in Sydney), an SSTV image at 22:35 and station identification at 22:38. Other reports describe Christmas songs alternating with classic rock. These are past North American receiver reports, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · northern Utah receiver log and listener reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174941.0.html"
+      },
+      {
+        "id": "ion-radio-6950-am-christmas-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • ION Radio Christmas broadcast confirmed on 6950 kHz AM",
+        "summary": "Listeners in Maryland, Connecticut and Ontario heard ION Radio identify itself at 20:00 UTC on 23 December (7 am Thursday in Sydney), followed by Christmas music. This dated reception thread establishes 6950 kHz AM for the broadcast, replacing the earlier provisional frequency announcement. These are overseas reports, not confirmed Australian reception or a future schedule.",
+        "sourceLabel": "HF Underground · Maryland, Connecticut and Ontario listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174929.0.html"
+      },
       {
         "id": "wqtr-6955-usb-20261223",
         "date": "2026-12-23",
@@ -36,52 +68,12 @@
         "sourceUrl": "https://swling.com/blog/2026/12/its-that-time-of-year-again/"
       },
       {
-        "id": "liquid-radio-6925-am-20261222",
-        "date": "2026-12-22",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
-        "summary": "A listener in Hamilton, Ontario logged Liquid Radio from 01:20 UTC on 22 December (12:20 pm Tuesday in Sydney) and heard the station identify itself two minutes later. An Ohio listener reported music through noise. This is a separate broadcast from the previous day’s log, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ontario and Ohio reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174859.0.html"
-      },
-      {
-        "id": "stooges-radio-6965-usb-20261222",
-        "date": "2026-12-22",
-        "headline": "PIRATE LOG • Stooges Radio heard on 6965 kHz upper sideband",
-        "summary": "Listeners logged Christmas music from 00:12 UTC on 22 December (11:12 am Tuesday in Sydney). A listener heard the Stooges Radio identification in Morse code at 00:20 UTC over Nat King Cole; an Ohio listener and a New Jersey remote receiver also picked up the broadcast. These are past reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174857.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6955-am-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
-        "summary": "A Maryland listener logged music from 21:11 UTC on 21 December (8:11 am Tuesday in Sydney). A listener in Hamilton, Ontario heard the station name at 21:19 UTC. The Maryland log records a final identification and sign-off at 22:11 UTC. These are past reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Maryland and Ontario reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174852.0.html"
-      },
-      {
-        "id": "role-model-radio-6955-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • Role Model Radio heard on 6955 kHz USB",
-        "summary": "Listeners in Ontario and Ohio logged a programme of Role Model songs from 12:52 UTC (11:52 pm Sydney time) on 21 December. They heard the station identify itself around 12:57 UTC before Look At That Woman. These were North American reports, not Sydney reception.",
-        "sourceLabel": "HF Underground listener reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174838.0.html"
-      },
-      {
         "id": "weird-6930-usb-20261221",
         "date": "2026-12-21",
         "headline": "PIRATE LOG • WEIRD mixes ambient audio and waterfall images on 6930 kHz USB",
         "summary": "A Jacksonville, Florida listener reported ambient audio from 02:29 UTC on 21 December (1:29 pm Monday in Sydney), followed by a whispered WEIRD identification at 02:48. The recording log also notes waterfall images and a 03:31 sign-off. This is a past US reception report, not a schedule or confirmation of Australian reception.",
         "sourceLabel": "HF Underground · Florida listener's recording log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174845.0.html"
-      },
-      {
-        "id": "bandaid-radio-6940-usb-20261221",
-        "date": "2026-12-21",
-        "headline": "PIRATE LOG • Band Aid Radio’s Christmas mix heard on 6940 kHz USB",
-        "summary": "An Ohio listener logged the broadcast from 01:08 UTC on 21 December (12:08 pm Monday in Sydney), with Nirvana and Christmas tracks including Kevin Bloody Wilson. Another listener heard the station identify itself at 01:19 UTC. These are North American reception reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand North American listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174822.0.html"
       },
       {
         "id": "unidentified-noise-6000-20261220",
@@ -98,6 +90,14 @@
         "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
+      },
+      {
+        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
+        "date": "2026-12-11",
+        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
+        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
+        "sourceLabel": "Royal Australian Air Force · official Air Force News",
+        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
