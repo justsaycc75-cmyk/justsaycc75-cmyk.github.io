@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-24T07:04:34Z",
+    "checkedAt": "2026-12-24T10:01:00Z",
     "entries": [
+      {
+        "id": "unidentified-jazz-3375-usb-20261224",
+        "date": "2026-12-24",
+        "headline": "UNUSUAL SIGNAL • Jazz heard on 3375 kHz USB",
+        "summary": "A listener in New York reported jazz on 3375 kHz USB at 03:34 UTC on 24 December (2:34 pm Thursday in Sydney). Ontario and other North American listeners also heard the broadcast; two reported it ending around 04:40 UTC. The station identity remains unconfirmed, and these are overseas reception reports.",
+        "sourceLabel": "HF Underground · firsthand North American logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174949.0.html"
+      },
       {
         "id": "liquid-radio-6955-am-20261224",
         "date": "2026-12-24",
@@ -18,6 +26,14 @@
         "summary": "A listener in Hope, British Columbia logged Spacebar Radio at 23:44 UTC on 23 December (10:44 am Thursday in Sydney), with Nirvana and an operator announcement. He reported an apparent move to 6925 kHz and receipt of an electronic QSL; the station replied in the thread. These are past overseas reports, not a schedule or confirmed Australian reception.",
         "sourceLabel": "HF Underground · British Columbia listening report and station reply",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174943.0.html"
+      },
+      {
+        "id": "ava-shortwave-6950-usb-20261223",
+        "date": "2026-12-23",
+        "headline": "PIRATE LOG • AVA Shortwave heard again on 6950 kHz USB",
+        "summary": "An Ontario listener reported Pet Shop Boys music at 23:43 UTC on 23 December (10:43 am Thursday in Sydney), followed by the station identification and sign-off at 23:47. This is a separate dated Canadian reception report, not confirmation of Australian reception.",
+        "sourceLabel": "HF Underground · Ontario listening report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174942.0.html"
       },
       {
         "id": "copycat-radio-6965-usb-20261223",
@@ -82,28 +98,37 @@
         "summary": "Glenn Hauser reported an unusual noise signal spanning roughly 5998–6002 kHz at 00:39 UTC on 20 December (11:39 am Sunday in Sydney). He did not confirm its identity or mode. This is a past overseas observation, not a transmission schedule or evidence of Australian reception.",
         "sourceLabel": "Hard-Core-DX · Glenn Hauser's 19–20 December log",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68393.html"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
-        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
-        "sourceLabel": "Royal Australian Air Force · official Air Force News",
-        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-22T01:02:02.998Z",
+    "checkedAt": "2026-12-24T10:01:00Z",
     "entries": [
+      {
+        "id": "atsb-oakey-f406-interim-20261223",
+        "date": "2026-12-23",
+        "headline": "OAKEY • ATSB releases interim report into fatal proficiency-check accident",
+        "summary": "The 23 December interim report describes evidence from the July 2025 Reims F406 accident west of Brisbane. Recorded data show sustained airspeed loss on approach during a multi-engine proficiency check. Investigators are examining examiner practices and regulatory oversight. The report contains evidence, not conclusions about cause.",
+        "sourceLabel": "ATSB · interim report announcement",
+        "sourceUrl": "https://www.atsb.gov.au/news/2026/atsb-releases-interim-report-oakey-accident-investigation",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Reims-Cessna_F406_Le_Bourget_029.jpg/960px-Reims-Cessna_F406_Le_Bourget_029.jpg",
+          "alt": "Yellow and blue Reims-Cessna F406 Caravan II at the Paris Air Show",
+          "caption": "A different Reims-Cessna F406 Caravan II at the Paris Air Show in June 2009. Archive illustration, not the Oakey aircraft; resized and displayed cropped.",
+          "credit": "Georges Seguin (Okki) / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reims-Cessna_F406_Le_Bourget_029.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      },
+      {
+        "id": "atsb-kambalda-closed-runway-20261223",
+        "date": "2026-12-23",
+        "headline": "KAMBALDA • Dash 8 landed during intended aerodrome closure",
+        "summary": "An ATSB occurrence brief released on 23 December describes a safe landing on 18 November in Western Australia after a wet-runway closure extension was not published. No injuries or damage were reported. The aerodrome and operator strengthened procedures for confirming runway serviceability. This is a reported occurrence brief, not an investigation finding.",
+        "sourceLabel": "ATSB · occurrence brief AB-2026-061",
+        "sourceUrl": "https://www.atsb.gov.au/occurrence-briefs/ab-2026-061"
+      },
       {
         "id": "atsb-kalumburu-caravan-engine-shutdown-20261222",
         "date": "2026-12-22",
@@ -228,31 +253,6 @@
         "summary": "Airservices replaced its runway obstacle supplement on 17 December. The revision removes previously listed obstacles from the Runway 05 approach and Runway 23 take-off surfaces. Other listed obstacles remain in the notice. This updates published information for pilots; it is not a runway closure.",
         "sourceLabel": "Airservices Australia: supplement H176/26",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h176.pdf"
-      },
-      {
-        "id": "airservices-network-overview-nov2026",
-        "date": "2026-12-17",
-        "headline": "AUSTRALIAN AIRSPACE • Flight activity fell for a seventh month",
-        "summary": "Airservices says Australian flight activity fell again in November as airlines operated less capacity. It expects seats in peak Christmas weeks to exceed last year’s levels. The report also says temporary extra arrival spacing in low cloud or poor visibility ended on 17 November.",
-        "sourceLabel": "Airservices Australia · November network report ↗",
-        "sourceUrl": "https://www.airservicesaustralia.com/airservices-australia-releases-november-2026-australian-aviation-network-overview/"
-      },
-      {
-        "id": "atsb-r44-east-arnhem-forced-landing-20261216",
-        "date": "2026-12-16",
-        "headline": "EAST ARNHEM LAND • ATSB brief describes helicopter forced landing",
-        "summary": "In a brief released on 16 December, the ATSB described a Robinson R44 that lost rotor speed after take-off during fire-control work on 5 November. It landed in a clearing and rolled over. The pilot and two passengers were unhurt. The brief summarises reported facts and is not a formal investigation finding.",
-        "sourceLabel": "Australian Transport Safety Bureau · occurrence brief",
-        "sourceUrl": "https://www.atsb.gov.au/occurrence-briefs/ab-2026-059",
-        "photo": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/R44_Robinson_helicopter_at_Bankstown_Airport.jpg",
-          "alt": "A Robinson R44 helicopter in flight over Bankstown Airport",
-          "caption": "Robinson R44 approaching Bankstown Airport in 2021. Archive photo, not the helicopter involved.",
-          "credit": "Daniel Zador / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:R44_Robinson_helicopter_at_Bankstown_Airport.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
       }
     ]
   }
