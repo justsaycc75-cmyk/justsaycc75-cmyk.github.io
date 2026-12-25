@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-25T03:59:09.481Z",
+    "checkedAt": "2026-12-25T07:03:11.275Z",
     "entries": [
+      {
+        "id": "outhouse-radio-6930-usb-20261225-0239",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Outhouse Radio on 6930 kHz USB",
+        "summary": "Listeners in Ontario, Massachusetts and Ohio logged Outhouse Radio from 02:39 UTC on Christmas Day (1:39 pm Sydney). Reports describe festive music and slow-scan TV pictures; reception ended around 03:33 UTC. These were overseas reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175020.0.html"
+      },
+      {
+        "id": "liquid-radio-6925-am-20261225-0120",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Liquid Radio heard on 6925 kHz AM",
+        "summary": "Listeners reported Liquid Radio from about 01:20 UTC on 25 December (12:20 pm Sydney), with electronic music and station identification. A separate thread initially listed USB, but an Ontario listener clarified AM. These are North American reports, not Australian reception.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175016.0.html"
+      },
+      {
+        "id": "route-66-radio-6955-usb-20261225-0020",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Route 66 Radio on 6955 kHz USB",
+        "summary": "A Washington State listener reported Route 66 Radio from 00:20 UTC on Christmas Day (11:20 am Sydney), with station identification and a country-themed Christmas programme. Reception was also logged via a British Columbia remote receiver. Australian reception has not been confirmed.",
+        "sourceLabel": "HF Underground · receiver reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175013.0.html"
+      },
       {
         "id": "ava-shortwave-6950-usb-20261224-2215",
         "date": "2026-12-24",
@@ -74,30 +98,6 @@
         "summary": "A revised broadcaster announcement reproduced on 24 December lists a single 7540 kHz transmission from Noratus, Armenia, at 300 kW, 20:00 UTC on 25 December to 01:30 UTC on 26 December (7 am–12:30 pm Boxing Day in Sydney). The programme includes guest shows from The Mighty KBC, Radio60 and Wavescan. This replaces the earlier multi-frequency plan; actual transmission and Australian reception are not confirmed.",
         "sourceLabel": "Hansjörg Biener’s DX Digest · broadcaster announcement reproduced",
         "sourceUrl": "https://www.asamnet.de/~bienerhj/biener-rundfunk.htm"
-      },
-      {
-        "id": "unidentified-jazz-3375-usb-20261224",
-        "date": "2026-12-24",
-        "headline": "UNUSUAL SIGNAL • Jazz heard on 3375 kHz USB",
-        "summary": "A listener in New York reported jazz on 3375 kHz USB at 03:34 UTC on 24 December (2:34 pm Thursday in Sydney). Ontario and other North American listeners also heard the broadcast; two reported it ending around 04:40 UTC. The station identity remains unconfirmed, and these are overseas reception reports.",
-        "sourceLabel": "HF Underground · firsthand North American logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174949.0.html"
-      },
-      {
-        "id": "liquid-radio-6955-am-20261224",
-        "date": "2026-12-24",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
-        "summary": "A Hamilton, Ontario listener reported Liquid Radio identification and electronic dance music on 24 December. A separate listener heard the signal via a receiver near Masset, British Columbia at 03:25 UTC (2:25 pm Thursday in Sydney). The thread gives conflicting start times, so no precise start is claimed. These are past Canadian reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ontario log and British Columbia receiver report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174946.0.html"
-      },
-      {
-        "id": "texas-radio-christmas-schedule-20261223",
-        "date": "2026-12-23",
-        "headline": "FREE RADIO SCHEDULE • Texas Radio Shortwave lists Christmas Day relays",
-        "summary": "Shortwave Central’s 23 December announcement lists Texas Radio Shortwave on 25 December: 09:00–10:00 UTC on 6160 kHz, 16:00–17:00 on 9670 kHz and 20:00–21:00 on 3975 kHz. In Sydney these start at 8 pm Christmas Day, then 3 am and 7 am on Boxing Day. No mode is specified. These are announced relays, not confirmed transmissions or Australian reception.",
-        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-2026.html"
       }
     ]
   },
