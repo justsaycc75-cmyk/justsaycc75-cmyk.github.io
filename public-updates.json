@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-25T12:56:49.093Z",
+    "checkedAt": "2026-12-25T15:58:04.384Z",
     "entries": [
+      {
+        "id": "pirate-radio-boston-6955-usb-20261225-1404",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Pirate Radio Boston on 6955 kHz USB",
+        "summary": "Maryland, Ontario and Pennsylvania listeners logged a new Christmas programme from 14:04 UTC on 25 December (1:04 am Boxing Day in Sydney), with seasonal music and repeated station identification. The Ontario log recorded the end at 14:46 UTC. This was a separate broadcast from the previous day’s 6925 kHz shows; no Australian reception confirmed.",
+        "sourceLabel": "HF Underground · North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175065.0.html"
+      },
+      {
+        "id": "radio-free-euphonia-6955-am-20261225-1328",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Radio Free Euphonia on 6955 kHz AM",
+        "summary": "A Christmas music programme was reported from 13:28 UTC on 25 December (12:28 am Boxing Day in Sydney). Listeners in Pennsylvania and Ontario confirmed station identification; the Ontario listener logged sign-off at 14:02 UTC. These are overseas reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175063.0.html"
+      },
+      {
+        "id": "liquid-radio-6925-am-20261225-1249",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Liquid Radio returns on 6925 kHz AM",
+        "summary": "A second Liquid Radio broadcast was reported from 12:49 UTC on 25 December (11:49 pm Christmas Day in Sydney). Smooth jazz was heard via a Michigan remote receiver and directly in Ontario; a US listener confirmed the station identification at 13:20 UTC. No Australian reception has been confirmed.",
+        "sourceLabel": "HF Underground · direct and remote reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175060.0.html"
+      },
       {
         "id": "radio-blackstone-6280-am-20261225-0958",
         "date": "2026-12-25",
@@ -74,30 +98,6 @@
         "summary": "Listeners reported WQTR from about 20:06 UTC on 24 December (7:06 am Christmas Day in Sydney). Reports from Maryland, Ontario and Pennsylvania described poetry, a winter-solstice discussion, Christmas music and repeated station identification. Several listeners logged sign-off around 21:11 UTC. These are past overseas reception reports, not Australian reception.",
         "sourceLabel": "HF Underground · North American reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174994.0.html"
-      },
-      {
-        "id": "unidentified-christmas-piano-6950-am-20261224",
-        "date": "2026-12-24",
-        "headline": "UNUSUAL SIGNAL • Christmas piano music on 6950 kHz AM",
-        "summary": "At 16:50 UTC on 24 December (3:50 am Christmas Day in Sydney), listeners in Connecticut and Maryland reported instrumental Christmas music on 6950 kHz AM. A third report via a Vermont remote receiver corroborated the piano music. No station identification was confirmed; these were overseas reception reports, not Australian reception.",
-        "sourceLabel": "HF Underground · three firsthand receiver reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174990.0.html"
-      },
-      {
-        "id": "pirate-radio-boston-6925-usb-20261224",
-        "date": "2026-12-24",
-        "headline": "PIRATE LOG • Pirate Radio Boston returns on 6925 kHz USB",
-        "summary": "An Ontario listener heard Pirate Radio Boston at 14:26 UTC on 24 December (1:26 am Friday in Sydney), including Christmas music and a replay identified as its 2014 Christmas special. Other North American reception reports corroborated the broadcast, with sign-off around 15:15 UTC. These are overseas logs, not Australian reception.",
-        "sourceLabel": "HF Underground · North American listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174983.0.html"
-      },
-      {
-        "id": "thunder-chicken-6950-usb-lsb-20261224",
-        "date": "2026-12-24",
-        "headline": "PIRATE LOG • Thunder Chicken Radio changes sidebands on 6950 kHz",
-        "summary": "Listeners in Ontario and Florida reported Christmas music on 24 December from about 13:20 UTC (12:20 am Christmas Day in Sydney). The Florida log recorded a change from USB to LSB at 13:33 UTC, then back to USB at 13:43, followed by station identification and a slow-scan TV image. These are past overseas reports, not Australian reception.",
-        "sourceLabel": "HF Underground · Ontario and Florida reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174979.0.html"
       }
     ]
   },
