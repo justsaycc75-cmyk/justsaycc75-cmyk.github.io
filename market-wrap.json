@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T19:02:32.927Z",
-  "headline": "Christmas Eve rally lifts ASX above 9,000 as Wall Street gains",
+  "updatedAt": "2026-12-25T07:04:06.416Z",
+  "headline": "Christmas Day pause after the ASX and Wall Street rally",
   "paragraphs": [
-    "Australian shares closed higher for a sixth consecutive session on Thursday 24 December. The S&P/ASX 200 rose 58.4 points (0.65%) to 9,026.90, helped by mining, banking and property stocks. Trading ended early at 2:10 pm Sydney time; the exchange is closed for Christmas and the Boxing Day holiday and reopens Tuesday 29 December.",
-    "New York’s shortened Christmas Eve session also finished higher. The S&P 500 added about 0.7% to 7,431, the Dow rose 0.9% to 50,539 and the Nasdaq Composite gained 0.6% to 25,187. The Nasdaq-100 finished near 28,004, up 0.5%. Reuters attributed the advance to gains in large technology companies and the six-month extension of the US-China trade truce. US equity markets are closed on Christmas Day.",
-    "The Australian dollar strengthened: the Reserve Bank’s Thursday reference was 65.19 US cents, against 64.87 cents on Wednesday. A softer US dollar also lent support to bullion. Reuters quoted spot gold at US$3,633.64 an ounce, up 0.3%, at 3:05 am Sydney on Friday. Gold nevertheless remained down for the week, as persistent US inflation kept the prospect of higher interest rates in view.",
-    "Oil was weaker again after Wednesday’s sharp fall. At 3:24 am Sydney on Friday, Reuters quoted Brent futures at US$90.53 a barrel (down 0.1%) and West Texas Intermediate at US$80.88 (down 0.5%). Easing fears of an immediate escalation involving Iran and an unexpected rise in US crude stocks helped ease supply concerns. The gold and oil figures are time-stamped intraday readings, not final settlements."
+    "Australian and US share markets are closed for Christmas Day. Their last sessions, on Thursday 24 December, were positive: the ASX 200 advanced 0.65% to 9,026.90, its sixth consecutive gain. Australia also observes the Boxing Day holiday on Monday, so the next ASX cash session is Tuesday 29 December.",
+    "Wall Street’s shortened Thursday session ended with the S&P 500 around 7,431 (+0.7%), the Dow around 50,539 (+0.9%) and the Nasdaq Composite around 25,187 (+0.6%). The Nasdaq-100 finished near 28,004 (+0.5%). The extended US–China trade truce supported sentiment, but fresh chip-export restrictions remain a concern. In Friday’s holiday-thinned Asian trading, AP reported the Nikkei down 0.6% and Shanghai down 0.4% at its afternoon update.",
+    "The RBA’s last published AUD/USD reference on 24 December was 65.19 US cents, up from 64.87 cents on Wednesday; there is no new Christmas Day reference rate. Gold futures closed higher on Christmas Eve: the front-month COMEX contract settled at US$3,631.10 per troy ounce, up 0.8% on the day but down 0.77% for the week, according to the Wall Street Journal. That is a futures settlement, not a live spot quote.",
+    "Reuters’ final Christmas Eve oil settlements were Brent futures at US$90.80 a barrel (+0.17%) and WTI at US$80.93 (−0.44%). A reduction in immediate supply-risk fears and rising US crude stockpiles kept oil from recovering much of Wednesday’s decline. Both contracts are closed on Christmas Day; these are the last settlements, not new live prices."
   ],
   "sources": [
     {
@@ -33,11 +33,15 @@
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: Christmas Eve gold",
-      "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/"
+      "label": "AP: Christmas Day Asian trading",
+      "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1"
     },
     {
-      "label": "Reuters: Christmas Eve oil",
+      "label": "WSJ: COMEX gold futures settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b"
+    },
+    {
+      "label": "Reuters: Christmas Eve oil settlements",
       "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
     }
   ]
