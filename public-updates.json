@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-25T07:03:11.275Z",
+    "checkedAt": "2026-12-25T12:56:49.093Z",
     "entries": [
+      {
+        "id": "radio-blackstone-6280-am-20261225-0958",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Radio Blackstone heard on 6280 kHz AM",
+        "summary": "Listeners in France and the UK logged music from 09:58 UTC on Christmas Day (8:58 pm Sydney). Two reports confirmed the Radio Blackstone identification around 10:34–10:36 UTC, and one recorded sign-off at 10:43 UTC. A Polish listener also reported a strong signal. These are European reception reports, not Australian reception.",
+        "sourceLabel": "HF Underground · European reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175036.0.html"
+      },
+      {
+        "id": "radio-delta-5980-am-20261225-0901",
+        "date": "2026-12-25",
+        "headline": "SHORTWAVE LOG • Radio Delta heard on 5980 kHz AM",
+        "summary": "A listener in western France logged Radio Delta with festive music and station identification at 09:01 UTC on 25 December (8:01 pm Sydney). UK listeners reported fading signals and music; a German listener logged Dutch songs at 12:15 UTC. These are European reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · France, UK and Germany reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175028.0.html"
+      },
       {
         "id": "outhouse-radio-6930-usb-20261225-0239",
         "date": "2026-12-25",
@@ -82,27 +98,11 @@
         "summary": "Listeners in Ontario and Florida reported Christmas music on 24 December from about 13:20 UTC (12:20 am Christmas Day in Sydney). The Florida log recorded a change from USB to LSB at 13:33 UTC, then back to USB at 13:43, followed by station identification and a slow-scan TV image. These are past overseas reports, not Australian reception.",
         "sourceLabel": "HF Underground · Ontario and Florida reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174979.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6955-am-20261224",
-        "date": "2026-12-24",
-        "headline": "PIRATE LOG • Radio Free Euphonia heard on 6955 kHz AM",
-        "summary": "A Jacksonville listener reported classical music at 12:48 UTC on 24 December (11:48 pm Thursday in Sydney) and station identification at 13:04 UTC. Reports from Massachusetts and a North Carolina remote receiver corroborated the signal; the transmission ended around 13:10 UTC. These are overseas reception logs, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Florida, Massachusetts and remote-receiver logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174973.0.html"
-      },
-      {
-        "id": "mystery-for-joy-christmas-7540-schedule-20261224",
-        "date": "2026-12-24",
-        "headline": "FREE RADIO SCHEDULE • Mystery for Joy marathon moves to 7540 kHz",
-        "summary": "A revised broadcaster announcement reproduced on 24 December lists a single 7540 kHz transmission from Noratus, Armenia, at 300 kW, 20:00 UTC on 25 December to 01:30 UTC on 26 December (7 am–12:30 pm Boxing Day in Sydney). The programme includes guest shows from The Mighty KBC, Radio60 and Wavescan. This replaces the earlier multi-frequency plan; actual transmission and Australian reception are not confirmed.",
-        "sourceLabel": "Hansjörg Biener’s DX Digest · broadcaster announcement reproduced",
-        "sourceUrl": "https://www.asamnet.de/~bienerhj/biener-rundfunk.htm"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-24T22:01:29.039Z",
+    "checkedAt": "2026-12-25T12:56:49.093Z",
     "entries": [
       {
         "id": "atsb-oakey-f406-interim-20261223",
