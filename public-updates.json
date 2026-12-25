@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-25T01:04:35.613Z",
+    "checkedAt": "2026-12-25T03:59:09.481Z",
     "entries": [
+      {
+        "id": "ava-shortwave-6950-usb-20261224-2215",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • AVA Shortwave heard on 6950 kHz USB",
+        "summary": "Listeners in Massachusetts, Maryland and Ontario logged AVA Shortwave from 22:15 UTC on 24 December (9:15 am Christmas Day in Sydney). Reports describe spoken and waterfall station identification and pop music; the Ontario listener logged sign-off at 22:35 UTC. This was a separate overseas reception report, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175004.0.html"
+      },
+      {
+        "id": "pirate-radio-boston-6925-usb-20261224-2208",
+        "date": "2026-12-24",
+        "headline": "PIRATE LOG • Pirate Radio Boston repeats Christmas special on 6925 kHz USB",
+        "summary": "A second Christmas Eve broadcast was logged from 22:08 UTC on 24 December (9:08 am Christmas Day in Sydney). Ontario and Pennsylvania listeners confirmed a repeat of the station’s 2014 holiday programme, and two reports recorded sign-off at 22:48 UTC. These are overseas reception reports, not Australian reception.",
+        "sourceLabel": "HF Underground · Ontario, Pennsylvania and remote receiver reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175003.0.html"
+      },
       {
         "id": "voice-of-laryngitis-6950-am-20261224",
         "date": "2026-12-24",
@@ -82,22 +98,6 @@
         "summary": "Shortwave Central’s 23 December announcement lists Texas Radio Shortwave on 25 December: 09:00–10:00 UTC on 6160 kHz, 16:00–17:00 on 9670 kHz and 20:00–21:00 on 3975 kHz. In Sydney these start at 8 pm Christmas Day, then 3 am and 7 am on Boxing Day. No mode is specified. These are announced relays, not confirmed transmissions or Australian reception.",
         "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-2026.html"
-      },
-      {
-        "id": "spacebar-radio-6920-usb-20261223",
-        "date": "2026-12-23",
-        "headline": "PIRATE LOG • Spacebar Radio logged on 6920 kHz USB",
-        "summary": "A listener in Hope, British Columbia logged Spacebar Radio at 23:44 UTC on 23 December (10:44 am Thursday in Sydney), with Nirvana and an operator announcement. He reported an apparent move to 6925 kHz and receipt of an electronic QSL; the station replied in the thread. These are past overseas reports, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · British Columbia listening report and station reply",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174943.0.html"
-      },
-      {
-        "id": "ava-shortwave-6950-usb-20261223",
-        "date": "2026-12-23",
-        "headline": "PIRATE LOG • AVA Shortwave heard again on 6950 kHz USB",
-        "summary": "An Ontario listener reported Pet Shop Boys music at 23:43 UTC on 23 December (10:43 am Thursday in Sydney), followed by the station identification and sign-off at 23:47. This is a separate dated Canadian reception report, not confirmation of Australian reception.",
-        "sourceLabel": "HF Underground · Ontario listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,174942.0.html"
       }
     ]
   },
