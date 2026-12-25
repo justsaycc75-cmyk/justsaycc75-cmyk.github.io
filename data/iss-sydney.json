@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-24T22:49:25.503923+00:00",
-  "tle_epoch": "2026-12-24T11:27:42.696014+00:00",
+  "generated_at": "2026-12-25T05:54:41.835547+00:00",
+  "tle_epoch": "2026-12-24T17:39:05.014923+00:00",
   "tle_stale": false,
   "passes": [
     {
       "visible": true,
-      "visible_start": "2026-12-25T10:25:23.453536+00:00",
-      "visible_end": "2026-12-25T10:30:13.453532+00:00",
+      "visible_start": "2026-12-25T10:25:23.284597+00:00",
+      "visible_end": "2026-12-25T10:30:13.284593+00:00",
       "culmination": {
-        "elevation_deg": 83.1
+        "elevation_deg": 83.2
       },
       "start_azimuth_deg": 228.1
     },
     {
       "visible": true,
-      "visible_start": "2026-12-26T09:37:05.806288+00:00",
-      "visible_end": "2026-12-26T09:43:45.806291+00:00",
+      "visible_start": "2026-12-26T09:37:05.300437+00:00",
+      "visible_end": "2026-12-26T09:43:45.300439+00:00",
       "culmination": {
         "elevation_deg": 49.9
       },
@@ -23,8 +23,8 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-27T10:25:51.954448+00:00",
-      "visible_end": "2026-12-27T10:30:26.954445+00:00",
+      "visible_start": "2026-12-27T10:25:50.876039+00:00",
+      "visible_end": "2026-12-27T10:30:25.876036+00:00",
       "culmination": {
         "elevation_deg": 22.9
       },
@@ -32,12 +32,12 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-28T09:37:24.653782+00:00",
-      "visible_end": "2026-12-28T09:43:34.653786+00:00",
+      "visible_start": "2026-12-28T09:37:27.916608+00:00",
+      "visible_end": "2026-12-28T09:43:32.916640+00:00",
       "culmination": {
         "elevation_deg": 44.3
       },
-      "start_azimuth_deg": 240.9
+      "start_azimuth_deg": 241.4
     }
   ],
   "source": "CelesTrak / Skyfield",
