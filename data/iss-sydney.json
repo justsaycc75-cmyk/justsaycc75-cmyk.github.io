@@ -1,21 +1,12 @@
 {
-  "generated_at": "2026-12-26T05:46:37.866135+00:00",
+  "generated_at": "2026-12-26T12:55:43.045702+00:00",
   "tle_epoch": "2026-12-25T16:51:43.133179+00:00",
   "tle_stale": false,
   "passes": [
     {
       "visible": true,
-      "visible_start": "2026-12-26T09:37:05.211883+00:00",
-      "visible_end": "2026-12-26T09:43:45.211886+00:00",
-      "culmination": {
-        "elevation_deg": 49.9
-      },
-      "start_azimuth_deg": 216.6
-    },
-    {
-      "visible": true,
-      "visible_start": "2026-12-27T10:25:50.765116+00:00",
-      "visible_end": "2026-12-27T10:30:25.765113+00:00",
+      "visible_start": "2026-12-27T10:25:50.751477+00:00",
+      "visible_end": "2026-12-27T10:30:25.751474+00:00",
       "culmination": {
         "elevation_deg": 22.9
       },
@@ -23,8 +14,8 @@
     },
     {
       "visible": true,
-      "visible_start": "2026-12-28T09:37:27.831556+00:00",
-      "visible_end": "2026-12-28T09:43:32.831587+00:00",
+      "visible_start": "2026-12-28T09:37:27.822584+00:00",
+      "visible_end": "2026-12-28T09:43:32.822615+00:00",
       "culmination": {
         "elevation_deg": 44.3
       },
