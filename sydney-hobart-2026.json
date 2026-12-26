@@ -1,92 +1,92 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-26T23:40:00+11:00",
+  "snapshotAt": "2026-12-27T03:30:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL takes the line honours lead, 4.4 nautical miles ahead of Palm Beach XI, with InfoTrack third. KD5 leads provisional overall IRC; Tribeca LOYAL also leads Division 0.",
+  "summary": "Tribeca LOYAL extends its line honours lead to 10.3 nautical miles over InfoTrack, with Palm Beach XI third. Islero leads provisional overall IRC; URM Group leads Division 0 and is second overall.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "539.2 nm"
+      "486.4 nm"
     ],
     [
       "2",
-      "Palm Beach XI",
-      "543.6 nm"
+      "InfoTrack",
+      "496.7 nm"
     ],
     [
       "3",
-      "InfoTrack",
-      "545.7 nm"
+      "Palm Beach XI",
+      "500.4 nm"
     ],
     [
       "4",
       "Wild Thing 100",
-      "550.1 nm"
+      "504.0 nm"
     ],
     [
       "5",
-      "Alive",
-      "557.4 nm"
+      "URM Group",
+      "512.0 nm"
     ],
     [
       "6",
-      "URM Group",
-      "558.2 nm"
+      "Alive",
+      "513.8 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "KD5",
+      "Islero",
       "Div 1"
     ],
     [
       "2",
-      "GWM Pennant Hills",
-      "Div 4"
+      "URM Group",
+      "Div 0"
     ],
     [
       "3",
-      "Burning Palms",
+      "BACK 2 BLACK",
       "Div 2"
     ],
     [
       "4",
-      "Tenacity",
-      "Div 4"
+      "Moneypenny",
+      "Div 0"
     ],
     [
       "5",
-      "Western Morning",
-      "Div 5"
+      "No Limit",
+      "Div 0"
     ]
   ],
   "division0": [
     [
       "1",
-      "Tribeca LOYAL",
-      "2.038"
-    ],
-    [
-      "2",
-      "Alive",
-      "1.581"
-    ],
-    [
-      "3",
-      "Moneypenny",
-      "1.554"
-    ],
-    [
-      "4",
       "URM Group",
       "1.589"
     ],
     [
-      "5",
+      "2",
+      "Moneypenny",
+      "1.554"
+    ],
+    [
+      "3",
       "No Limit",
       "1.517"
+    ],
+    [
+      "4",
+      "Alive",
+      "1.581"
+    ],
+    [
+      "5",
+      "Ichi Ban",
+      "1.602"
     ]
   ]
 }
