@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-26T04:01:41.603Z",
+    "checkedAt": "2026-12-26T10:00:51Z",
     "entries": [
+      {
+        "id": "afterburner-48-6280-am-20261226-0919",
+        "date": "2026-12-26",
+        "headline": "PIRATE LOG • Radio Afterburner 48 identified near 6280 kHz AM",
+        "summary": "A listener in France heard the signal begin at 09:19 UTC (8:19 pm Sydney). A Finnish listener identified Afterburner 48 at 09:26, and a German listener confirmed electronic dance music. No Australian reception has been established.",
+        "sourceLabel": "HF Underground · corroborated European reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175111.0.html"
+      },
+      {
+        "id": "radio-delta-5980-am-20261226-0856",
+        "date": "2026-12-26",
+        "headline": "SHORTWAVE LOG • Radio Delta identified on 5980 kHz AM",
+        "summary": "A French listener logged Christmas music at 08:56 UTC (7:56 pm Sydney) and a station identification two minutes later. A UK listener independently reported rock music and a Radio Delta jingle at 09:12 UTC. This is reported European reception, not an Australian listening confirmation.",
+        "sourceLabel": "HF Underground · corroborated European reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175106.0.html"
+      },
+      {
+        "id": "radio-early-bird-5810-am-20261226-0850",
+        "date": "2026-12-26",
+        "headline": "SHORTWAVE LOG • Radio Early Bird heard on 5810 kHz AM",
+        "summary": "A listener in France heard Christmas music at 08:50 UTC (7:50 pm Sydney). An Austrian listener reported the station identification at 09:01, and a UK listener corroborated the festive music. No Australian reception is confirmed.",
+        "sourceLabel": "HF Underground · corroborated European reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175104.0.html"
+      },
       {
         "id": "unidentified-6931-65-am-20261226-0254",
         "date": "2026-12-26",
@@ -74,30 +98,6 @@
         "summary": "A Polish listener reported the signal at 20:29 UTC on Christmas Day (7:29 am Boxing Day in Sydney). The programme organiser identified the transmission as the Christmas marathon via Noratus, Armenia, and a UK listener reported the Mighty KBC and Radio 60 segments. The earlier frequency change is corroborated; no Australian reception confirmed.",
         "sourceLabel": "HF Underground · reception reports and programme organiser",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175087.0.html"
-      },
-      {
-        "id": "priyom-e11-33-december-activity-20261222",
-        "date": "2026-12-22",
-        "headline": "NUMBERS STATIONS • Priyom updates E11 December activity record",
-        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, also called Oblique, as an English-language female-voice station using USB. The page’s update date precedes the second listed date, so this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
-        "sourceLabel": "Priyom · dated E11 activity page",
-        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
-        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
-        "sourceLabel": "Royal Australian Air Force · official Air Force News",
-        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
