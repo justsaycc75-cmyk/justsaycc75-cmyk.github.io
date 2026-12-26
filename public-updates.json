@@ -1,8 +1,64 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-25T22:03:28.953Z",
+    "checkedAt": "2026-12-26T04:01:41.603Z",
     "entries": [
+      {
+        "id": "unidentified-6931-65-am-20261226-0254",
+        "date": "2026-12-26",
+        "headline": "UNUSUAL SIGNAL • Unidentified Christmas blues on 6931.65 kHz AM",
+        "summary": "A Michigan listener using a Vermont web receiver logged bluesy Christmas music from 02:54 UTC on 26 December (1:54 pm Boxing Day in Sydney). Kansas and Ontario listeners independently reported the programme and its 03:12 UTC sign-off. No station identification or Australian reception has been established.",
+        "sourceLabel": "HF Underground · corroborated direct and remote reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175103.0.html"
+      },
+      {
+        "id": "unidentified-6951-usb-20261226-0212",
+        "date": "2026-12-26",
+        "headline": "UNUSUAL SIGNAL • Celtic and pirate-themed music on 6951 kHz USB",
+        "summary": "Music was logged at 02:12 UTC on 26 December (1:12 pm Sydney) through a Vermont receiver. Ohio and Ontario listeners also reported music; the Ontario listener logged two slow-scan television images before sign-off at 03:08 UTC. Station identity remains unknown; Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175101.0.html"
+      },
+      {
+        "id": "liquid-radio-6925-am-20261226-0205",
+        "date": "2026-12-26",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
+        "summary": "Ohio listeners reported electronic music from 02:05 UTC on 26 December (1:05 pm Sydney), with station identification logged at 02:16 UTC and later Roxy Music. A Michigan listener using a Vermont receiver reported weak reception. This was a new dated broadcast, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · direct and remote reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175099.0.html"
+      },
+      {
+        "id": "ballsmacker-radio-6960-am-4032-usb-20261226-0157",
+        "date": "2026-12-26",
+        "headline": "PIRATE LOG • Ballsmacker Radio Christmas show on 6960 AM and 4032 USB",
+        "summary": "A Connecticut listener using the NA5B web receiver logged the carrier at 01:57 UTC on 26 December (12:57 pm Sydney) and the opening announcement at 02:00. Ohio listeners corroborated the holiday music on 6960 kHz AM and reception on 4032 kHz USB; the first log recorded the programme ending at 03:23 UTC. No Australian reception confirmed.",
+        "sourceLabel": "HF Underground · firsthand direct and remote reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175098.0.html"
+      },
+      {
+        "id": "neighbours-having-coffee-6930-usb-20261225-2256",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Neighbours Having Coffee heard on 6930 kHz USB",
+        "summary": "Ontario and Massachusetts listeners identified the station at 22:58 UTC on 25 December after music began at 22:56 UTC (9:56 am Boxing Day in Sydney). The programme featured an eclectic mix of music, with a Massachusetts listener recording sign-off at 23:21 UTC. No Australian reception confirmed.",
+        "sourceLabel": "HF Underground · North American listening reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175093.0.html"
+      },
+      {
+        "id": "ava-shortwave-6970-usb-20261225-2236",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • AVA Shortwave on 6970 kHz USB",
+        "summary": "An Ohio listener logged The Cure at 22:36 UTC on 25 December (9:36 am Boxing Day in Sydney) and a visual station identification in the receiver spectrum. Other listeners heard spoken AVA identifications and music, with sign-off logged at 22:48 UTC. No Australian reception confirmed.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175092.0.html"
+      },
+      {
+        "id": "captain-morgan-6925-am-20261225-2233",
+        "date": "2026-12-25",
+        "headline": "PIRATE LOG • Captain Morgan Shortwave near 6925 kHz AM",
+        "summary": "North American listeners reported seasonal music from 22:33 UTC on 25 December (9:33 am Boxing Day in Sydney). Some measured the signal closer to 6924.3–6924.4 kHz, and a Massachusetts listener confirmed a station identification at 22:41 UTC. No Australian reception confirmed.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175091.0.html"
+      },
       {
         "id": "valley-girl-radio-6955-usb-20261225-2130",
         "date": "2026-12-25",
@@ -18,62 +74,6 @@
         "summary": "A Polish listener reported the signal at 20:29 UTC on Christmas Day (7:29 am Boxing Day in Sydney). The programme organiser identified the transmission as the Christmas marathon via Noratus, Armenia, and a UK listener reported the Mighty KBC and Radio 60 segments. The earlier frequency change is corroborated; no Australian reception confirmed.",
         "sourceLabel": "HF Underground · reception reports and programme organiser",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175087.0.html"
-      },
-      {
-        "id": "am-softrock-6235-am-20261225-1609",
-        "date": "2026-12-25",
-        "headline": "SHORTWAVE LOG • AM Softrock identified near 6235 kHz AM",
-        "summary": "A western French listener reported Christmas music at 16:09 UTC on 25 December (3:09 am Boxing Day in Sydney). A Finnish listener identified the station’s jingles, with a second report noting another jingle at 16:55 UTC; a UK listener heard the programme at 17:37 UTC. These were overseas listening reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · European listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175073.0.html"
-      },
-      {
-        "id": "kiss-am-6300-am-20261225-1604",
-        "date": "2026-12-25",
-        "headline": "SHORTWAVE LOG • Kiss AM identified on 6300 kHz AM",
-        "summary": "A listener in western France reported faint music at 16:04 UTC on 25 December (3:04 am Boxing Day in Sydney). A Finnish listener identified the station’s jingles, and a UK listener reported faint music at 17:38 UTC. No Australian reception has been confirmed.",
-        "sourceLabel": "HF Underground · European listening reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175072.0.html"
-      },
-      {
-        "id": "unidentified-am-frequency-changes-20261225-1535",
-        "date": "2026-12-25",
-        "headline": "UNUSUAL SIGNAL • Unidentified AM music moves around the 6 MHz band",
-        "summary": "A listener on Finland’s west coast reported country music at 15:35 UTC on 25 December (2:35 am Boxing Day in Sydney), followed by sign-off at 15:41. The thread lists moves between 6290, 6285, 6290 and 6325 kHz AM. The suggested station identity is tentative, so it remains unidentified here. This is a past Finnish log, not Australian reception.",
-        "sourceLabel": "HF Underground · Finnish listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175071.0.html"
-      },
-      {
-        "id": "radio-monique-6280-am-20261225-1508",
-        "date": "2026-12-25",
-        "headline": "PIRATE LOG • Radio Monique identified on 6280 kHz AM",
-        "summary": "A listener on Finland’s west coast logged Radio Monique identification and an email announcement at 15:08 UTC on Christmas Day (2:08 am Boxing Day in Sydney). This is a single dated overseas reception report, not a schedule or confirmation of reception in Australia.",
-        "sourceLabel": "HF Underground · Finnish listening report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175070.0.html"
-      },
-      {
-        "id": "pirate-radio-boston-6955-usb-20261225-1404",
-        "date": "2026-12-25",
-        "headline": "PIRATE LOG • Pirate Radio Boston on 6955 kHz USB",
-        "summary": "Maryland, Ontario and Pennsylvania listeners logged a new Christmas programme from 14:04 UTC on 25 December (1:04 am Boxing Day in Sydney), with seasonal music and repeated station identification. The Ontario log recorded the end at 14:46 UTC. This was a separate broadcast from the previous day’s 6925 kHz shows; no Australian reception confirmed.",
-        "sourceLabel": "HF Underground · North American reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175065.0.html"
-      },
-      {
-        "id": "radio-free-euphonia-6955-am-20261225-1328",
-        "date": "2026-12-25",
-        "headline": "PIRATE LOG • Radio Free Euphonia on 6955 kHz AM",
-        "summary": "A Christmas music programme was reported from 13:28 UTC on 25 December (12:28 am Boxing Day in Sydney). Listeners in Pennsylvania and Ontario confirmed station identification; the Ontario listener logged sign-off at 14:02 UTC. These are overseas reception reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175063.0.html"
-      },
-      {
-        "id": "radio-pamela-6935-am-20261225-1325",
-        "date": "2026-12-25",
-        "headline": "PIRATE LOG • Radio Pamela heard in Germany and via an Irish receiver",
-        "summary": "A northwest German listener logged music at 13:25 UTC on 25 December (12:25 am Boxing Day in Sydney) and station identification three minutes later on 6935 kHz AM. The operator replied that the station was running 20 watts. A Tasmanian listener also reported it through a Carlow, Ireland web receiver; that does not establish reception over the air in Australia.",
-        "sourceLabel": "HF Underground · German log, operator reply and Irish receiver report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175062.0.html"
       },
       {
         "id": "priyom-e11-33-december-activity-20261222",
