@@ -1,0 +1,92 @@
+{
+  "raceYear": 2026,
+  "snapshotAt": "2026-12-26T16:40:00+11:00",
+  "status": "racing",
+  "summary": "Tribeca LOYAL leads Palm Beach XI by 0.5 nautical miles. The four leading supermaxis are separated by 2.7 nautical miles. Magic leads the early IRC handicap projections; Moneypenny leads Division 0.",
+  "line": [
+    [
+      "1",
+      "Tribeca LOYAL",
+      "604.2 nm"
+    ],
+    [
+      "2",
+      "Palm Beach XI",
+      "604.7 nm"
+    ],
+    [
+      "3",
+      "InfoTrack",
+      "605.5 nm"
+    ],
+    [
+      "4",
+      "Wild Thing 100",
+      "606.9 nm"
+    ],
+    [
+      "5",
+      "Ichi Ban",
+      "607.9 nm"
+    ],
+    [
+      "6",
+      "URM Group",
+      "608.0 nm"
+    ]
+  ],
+  "irc": [
+    [
+      "1",
+      "Magic (two-handed)",
+      "Div 4"
+    ],
+    [
+      "2",
+      "Inukshuk (two-handed)",
+      "Div 5"
+    ],
+    [
+      "3",
+      "Supernova",
+      "Div 4"
+    ],
+    [
+      "4",
+      "Akonga",
+      "Div 3"
+    ],
+    [
+      "5",
+      "Jupiter (two-handed)",
+      "Div 5"
+    ]
+  ],
+  "division0": [
+    [
+      "1",
+      "Moneypenny",
+      "1.554"
+    ],
+    [
+      "2",
+      "URM Group",
+      "1.589"
+    ],
+    [
+      "3",
+      "Ichi Ban",
+      "1.602"
+    ],
+    [
+      "4",
+      "InfoTrack",
+      "1.979"
+    ],
+    [
+      "5",
+      "Alive",
+      "1.581"
+    ]
+  ]
+}

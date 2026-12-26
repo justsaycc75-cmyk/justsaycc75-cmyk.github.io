@@ -1,0 +1,26 @@
+/* Sydney–Hobart race standings: shared by homepage and Sport. */
+.yacht-race-panel{box-sizing:border-box;min-width:0;padding:clamp(15px,2.3vw,28px);margin:0 0 22px;border:1px solid #314b60;border-top:3px solid #82d9e8;border-radius:14px;background:#101d2a;color:#dceaf4;scroll-margin-top:100px;box-shadow:0 9px 22px #0002;font-variant-numeric:tabular-nums}
+#homepage-sports-desk .yacht-race-panel{margin:0}
+.yacht-race-panel .yacht-kicker{color:#82d9e8;font-size:.78rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #314b60;padding-bottom:12px;margin-bottom:14px}
+.yacht-race-panel .yacht-header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.yacht-race-panel .yacht-header h2{font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.15;color:#f5fbff;margin:0}
+.yacht-race-panel .yacht-status{display:inline-flex;border:1px solid #547d81;padding:5px 9px;border-radius:999px;color:#9ee8ea;font-size:.76rem;font-weight:800}
+.yacht-race-panel .yacht-summary{color:#e5eff6;margin:.8rem 0 .4rem;line-height:1.55}
+.yacht-race-panel .yacht-stamp,.yacht-race-panel .yacht-note{font-size:.83rem;line-height:1.5;color:#b8ccd9;margin:.5rem 0}
+.yacht-race-panel .yacht-boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+.yacht-race-panel .yacht-board{min-width:0;border:1px solid #314b60;background:#142536;border-radius:9px;padding:10px}
+.yacht-race-panel .yacht-board h3{margin:0 0 10px;color:#e9f7fb;font-size:1rem;line-height:1.3}
+.yacht-race-panel table{border-collapse:collapse;width:100%;table-layout:auto;font-size:clamp(.78rem,1.4vw,.91rem);line-height:1.3}
+.yacht-race-panel th,.yacht-race-panel td{text-align:left;padding:8px 4px;border-bottom:1px solid #314b60;vertical-align:top;overflow-wrap:anywhere}
+.yacht-race-panel th:first-child,.yacht-race-panel td:first-child{width:2.3em;text-align:center}
+.yacht-race-panel th:last-child,.yacht-race-panel td:last-child{text-align:right;white-space:nowrap}
+.yacht-race-panel tbody th{font-weight:650;color:#f0f7fc}
+.yacht-race-panel tbody tr:first-child{background:#1f3847;color:#9ee8ea}
+.yacht-race-panel tbody tr:first-child th{color:#9ee8ea}
+.yacht-race-panel tbody tr:last-child>*{border-bottom:0}
+.yacht-race-panel .yacht-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.yacht-race-panel .yacht-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 12px;box-sizing:border-box;border:1px solid #4f748c;border-radius:8px;color:#e6f5fb;background:#20394b;text-decoration:none;font-size:.9rem;font-weight:750;line-height:1.2}
+.yacht-race-panel .yacht-actions a:first-child{background:#82d9e8;color:#10202b;border-color:#82d9e8}
+.yacht-race-panel a:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(max-width:900px){.yacht-race-panel .yacht-boards{grid-template-columns:1fr}.yacht-race-panel .yacht-board{padding:11px}.yacht-race-panel table{font-size:.9rem}}
+@media(max-width:430px){.yacht-race-panel .yacht-actions a{flex:1 1 100%}}
