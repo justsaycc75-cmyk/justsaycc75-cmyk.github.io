@@ -1,77 +1,77 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-26T19:30:00+11:00",
+  "snapshotAt": "2026-12-26T23:40:00+11:00",
   "status": "racing",
-  "summary": "Palm Beach XI leads InfoTrack by 2.6 nautical miles, with Tribeca LOYAL third. Kraken Sails Toecutter leads the provisional overall IRC standings; Cockatoo leads Division 0.",
+  "summary": "Tribeca LOYAL takes the line honours lead, 4.4 nautical miles ahead of Palm Beach XI, with InfoTrack third. KD5 leads provisional overall IRC; Tribeca LOYAL also leads Division 0.",
   "line": [
     [
       "1",
-      "Palm Beach XI",
-      "592.1 nm"
+      "Tribeca LOYAL",
+      "539.2 nm"
     ],
     [
       "2",
-      "InfoTrack",
-      "594.7 nm"
+      "Palm Beach XI",
+      "543.6 nm"
     ],
     [
       "3",
-      "Tribeca LOYAL",
-      "595.7 nm"
+      "InfoTrack",
+      "545.7 nm"
     ],
     [
       "4",
-      "Alive",
-      "597.5 nm"
+      "Wild Thing 100",
+      "550.1 nm"
     ],
     [
       "5",
-      "Wild Thing 100",
-      "597.5 nm"
+      "Alive",
+      "557.4 nm"
     ],
     [
       "6",
       "URM Group",
-      "597.9 nm"
+      "558.2 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Kraken Sails Toecutter",
-      "Div 3"
+      "KD5",
+      "Div 1"
     ],
     [
       "2",
-      "Min River (two-handed)",
+      "GWM Pennant Hills",
       "Div 4"
     ],
     [
       "3",
-      "Disko Trooper (two-handed)",
-      "Div 5"
+      "Burning Palms",
+      "Div 2"
     ],
     [
       "4",
-      "She's the Culprit",
-      "Div 3"
+      "Tenacity",
+      "Div 4"
     ],
     [
       "5",
-      "Jupiter (two-handed)",
+      "Western Morning",
       "Div 5"
     ]
   ],
   "division0": [
     [
       "1",
-      "Cockatoo",
-      "1.591"
+      "Tribeca LOYAL",
+      "2.038"
     ],
     [
       "2",
-      "No Limit",
-      "1.517"
+      "Alive",
+      "1.581"
     ],
     [
       "3",
@@ -80,13 +80,13 @@
     ],
     [
       "4",
-      "Alive",
-      "1.581"
+      "URM Group",
+      "1.589"
     ],
     [
       "5",
-      "URM Group",
-      "1.589"
+      "No Limit",
+      "1.517"
     ]
   ]
 }
