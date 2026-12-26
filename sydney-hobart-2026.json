@@ -1,59 +1,59 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-26T16:40:00+11:00",
+  "snapshotAt": "2026-12-26T19:30:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads Palm Beach XI by 0.5 nautical miles. The four leading supermaxis are separated by 2.7 nautical miles. Magic leads the early IRC handicap projections; Moneypenny leads Division 0.",
+  "summary": "Palm Beach XI leads InfoTrack by 2.6 nautical miles, with Tribeca LOYAL third. Kraken Sails Toecutter leads the provisional overall IRC standings; Cockatoo leads Division 0.",
   "line": [
     [
       "1",
-      "Tribeca LOYAL",
-      "604.2 nm"
+      "Palm Beach XI",
+      "592.1 nm"
     ],
     [
       "2",
-      "Palm Beach XI",
-      "604.7 nm"
+      "InfoTrack",
+      "594.7 nm"
     ],
     [
       "3",
-      "InfoTrack",
-      "605.5 nm"
+      "Tribeca LOYAL",
+      "595.7 nm"
     ],
     [
       "4",
-      "Wild Thing 100",
-      "606.9 nm"
+      "Alive",
+      "597.5 nm"
     ],
     [
       "5",
-      "Ichi Ban",
-      "607.9 nm"
+      "Wild Thing 100",
+      "597.5 nm"
     ],
     [
       "6",
       "URM Group",
-      "608.0 nm"
+      "597.9 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Magic (two-handed)",
-      "Div 4"
+      "Kraken Sails Toecutter",
+      "Div 3"
     ],
     [
       "2",
-      "Inukshuk (two-handed)",
-      "Div 5"
-    ],
-    [
-      "3",
-      "Supernova",
+      "Min River (two-handed)",
       "Div 4"
     ],
     [
+      "3",
+      "Disko Trooper (two-handed)",
+      "Div 5"
+    ],
+    [
       "4",
-      "Akonga",
+      "She's the Culprit",
       "Div 3"
     ],
     [
@@ -65,28 +65,28 @@
   "division0": [
     [
       "1",
+      "Cockatoo",
+      "1.591"
+    ],
+    [
+      "2",
+      "No Limit",
+      "1.517"
+    ],
+    [
+      "3",
       "Moneypenny",
       "1.554"
     ],
     [
-      "2",
-      "URM Group",
-      "1.589"
-    ],
-    [
-      "3",
-      "Ichi Ban",
-      "1.602"
-    ],
-    [
       "4",
-      "InfoTrack",
-      "1.979"
+      "Alive",
+      "1.581"
     ],
     [
       "5",
-      "Alive",
-      "1.581"
+      "URM Group",
+      "1.589"
     ]
   ]
 }
