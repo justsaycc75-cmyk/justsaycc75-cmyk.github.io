@@ -1,38 +1,38 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-27T23:40:00+11:00",
+  "snapshotAt": "2026-12-28T03:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads InfoTrack by 5.7 nautical miles, with Wild Thing 100 third. Ichi Ban has moved into the provisional IRC overall and Division 0 lead, ahead of Moneypenny and URM Group. No winners are confirmed.",
+  "summary": "Tribeca LOYAL leads InfoTrack by 9.2 nautical miles, with Palm Beach XI now third. Ichi Ban leads the provisional IRC overall and Division 0 standings; Smuggler is second overall and InfoTrack second in Division 0. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "214.1 nm"
+      "162.1 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "219.8 nm"
+      "171.3 nm"
     ],
     [
       "3",
-      "Wild Thing 100",
-      "243.9 nm"
+      "Palm Beach XI",
+      "204.0 nm"
     ],
     [
       "4",
-      "Palm Beach XI",
-      "246.7 nm"
+      "Wild Thing 100",
+      "211.2 nm"
     ],
     [
       "5",
-      "URM Group",
-      "275.1 nm"
+      "Ichi Ban",
+      "241.8 nm"
     ],
     [
       "6",
-      "Ichi Ban",
-      "285.0 nm"
+      "URM Group",
+      "248.8 nm"
     ]
   ],
   "irc": [
@@ -43,22 +43,22 @@
     ],
     [
       "2",
-      "Moneypenny",
-      "Div 0"
+      "Smuggler",
+      "Div 1"
     ],
     [
       "3",
-      "URM Group",
-      "Div 0"
-    ],
-    [
-      "4",
       "KD5",
       "Div 1"
     ],
     [
+      "4",
+      "Islero",
+      "Div 1"
+    ],
+    [
       "5",
-      "Alive",
+      "InfoTrack",
       "Div 0"
     ]
   ],
@@ -70,23 +70,23 @@
     ],
     [
       "2",
+      "InfoTrack",
+      "1.979"
+    ],
+    [
+      "3",
       "Moneypenny",
       "1.554"
     ],
     [
-      "3",
-      "URM Group",
-      "1.589"
-    ],
-    [
       "4",
-      "Alive",
-      "1.581"
+      "Tribeca LOYAL",
+      "2.038"
     ],
     [
       "5",
-      "No Limit",
-      "1.517"
+      "Alive",
+      "1.581"
     ]
   ]
 }
