@@ -1,49 +1,49 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-27T11:30:00+11:00",
+  "snapshotAt": "2026-12-27T15:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL extends its line honours lead to 23.3 nautical miles over InfoTrack, with Palm Beach XI third. Tribeca LOYAL also leads the provisional IRC overall and Division 0 standings, ahead of URM Group and Ichi Ban.",
+  "summary": "Tribeca LOYAL remains ahead on line honours, but InfoTrack has closed the gap to 7.7 nautical miles. URM Group now leads provisional IRC overall and Division 0, ahead of InfoTrack and Ichi Ban. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "359.1 nm"
+      "305.5 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "382.4 nm"
+      "313.2 nm"
     ],
     [
       "3",
       "Palm Beach XI",
-      "396.8 nm"
+      "334.5 nm"
     ],
     [
       "4",
       "Wild Thing 100",
-      "402.4 nm"
+      "343.1 nm"
     ],
     [
       "5",
       "URM Group",
-      "421.2 nm"
+      "367.7 nm"
     ],
     [
       "6",
       "Ichi Ban",
-      "426.3 nm"
+      "380.7 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Tribeca LOYAL",
+      "URM Group",
       "Div 0"
     ],
     [
       "2",
-      "URM Group",
+      "InfoTrack",
       "Div 0"
     ],
     [
@@ -53,25 +53,25 @@
     ],
     [
       "4",
-      "Moneypenny",
+      "Tribeca LOYAL",
       "Div 0"
     ],
     [
       "5",
-      "InfoTrack",
+      "Moneypenny",
       "Div 0"
     ]
   ],
   "division0": [
     [
       "1",
-      "Tribeca LOYAL",
-      "2.038"
+      "URM Group",
+      "1.589"
     ],
     [
       "2",
-      "URM Group",
-      "1.589"
+      "InfoTrack",
+      "1.979"
     ],
     [
       "3",
@@ -80,13 +80,13 @@
     ],
     [
       "4",
-      "Moneypenny",
-      "1.554"
+      "Tribeca LOYAL",
+      "2.038"
     ],
     [
       "5",
-      "InfoTrack",
-      "1.979"
+      "Moneypenny",
+      "1.554"
     ]
   ]
 }
