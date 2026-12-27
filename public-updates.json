@@ -1,8 +1,40 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-27T13:00:39.287Z",
+    "checkedAt": "2026-12-27T18:59:03.631Z",
     "entries": [
+      {
+        "id": "kim-petras-radio-6935-am-20261227-1740",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Kim Petras Radio on 6935 kHz AM",
+        "summary": "Listeners in the US and Ontario reported a pop music programme from about 17:40 UTC on 27 December (4:40 am Sydney on 28 December). Station identification was heard at 17:46, with sign-off around 18:28. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175228.0.html"
+      },
+      {
+        "id": "radio-crocket-6200-am-20261227-1658",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Radio Crocket on 6200 kHz AM",
+        "summary": "An Austrian listener reported a station identification and Dutch music at 16:58 UTC on 27 December (3:58 am Sydney on 28 December). UK and Finnish reception reports corroborated the identification. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175223.0.html"
+      },
+      {
+        "id": "ruquiradio-6310-am-20261227-1615",
+        "date": "2026-12-27",
+        "headline": "SHORTWAVE LOG • RuquiRadioAM on 6310 kHz AM",
+        "summary": "The broadcaster announced its transmission from Spain on 27 December. A listener in western France reported faint music at 16:15 UTC (3:15 am Sydney on 28 December) and weak audio again at 16:30. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · broadcaster announcement and reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175219.0.html"
+      },
+      {
+        "id": "radio-pirana-6255-am-20261227-1555",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Radio Pirana International on 6255 kHz AM",
+        "summary": "A French listener reported a station identification at 15:55 UTC on 27 December (2:55 am Sydney on 28 December). Another listener heard music and identification at 15:58 via a UK receiver. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175216.0.html"
+      },
       {
         "id": "contikenzo-5920-am-20261227-1122",
         "date": "2026-12-27",
@@ -34,38 +66,6 @@
         "summary": "A listener in France logged the start at 10:26 UTC (9:26 pm Sydney) and a station identification at 10:31. UK and Finnish listeners also logged music. This does not establish reception in Australia.",
         "sourceLabel": "HF Underground · corroborated reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175198.0.html"
-      },
-      {
-        "id": "radio-pamela-6935-am-20261227-0902",
-        "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • Radio Pamela extends broadcast on 6935 kHz AM",
-        "summary": "The broadcaster announced a Sunday transmission from about 09:02 UTC (8:02 pm Sydney), later extending the planned sign-off to about 13:00 UTC. A UK listener reported the station ID at 10:54 despite fading, and reception was reported via an Irish receiver. Australian reception and actual sign-off were not confirmed.",
-        "sourceLabel": "HF Underground · broadcaster announcement and reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175184.0.html"
-      },
-      {
-        "id": "liquid-radio-6925-am-20261227-0141",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Liquid Radio on 6925 kHz AM",
-        "summary": "North American listeners reported electronic and pop music from 01:41 UTC (12:41 pm Sydney). The signal varied by location; a Kentucky listener logged the station identification at 02:15 UTC with good copy. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175168.0.html"
-      },
-      {
-        "id": "wolverine-radio-6950-usb-20261227-0059",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Wolverine Radio on 6950 kHz USB",
-        "summary": "Listeners in several US states and Ontario reported a themed programme spanning early jazz, rock and soul from 00:59 UTC (11:59 am Sydney). Station identifications were reported at 01:01 and 01:10 UTC. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175167.0.html"
-      },
-      {
-        "id": "ava-shortwave-6960-usb-20261227-0037",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • AVA Shortwave on 6960 kHz USB",
-        "summary": "A listener reported faint music and waterfall text at 00:37 UTC (11:37 am Sydney); a second listener in Ohio heard the station identification at 00:45. The broadcaster acknowledged listeners in the forum. This was a new log on a different frequency from the earlier 6950 kHz transmission. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · reception logs and broadcaster confirmation",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175166.0.html"
       },
       {
         "id": "route-66-northam-6965-usb-20261226",
@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-27T13:00:39.287Z",
+    "checkedAt": "2026-12-27T18:59:03.631Z",
     "entries": [
+      {
+        "id": "jetstar-christmas-curfew-diversion-20261226",
+        "date": "2026-12-26",
+        "headline": "SYDNEY AIRPORT • Christmas-night Jetstar flight diverted to Brisbane",
+        "summary": "Jetstar told 7NEWS that weather and a temporary halt to airport operations delayed its Christmas Day Gold Coast–Sydney flight. Unable to obtain a curfew exemption in time, it diverted to Brisbane. The airline said ground handling was unavailable at Western Sydney International that night. Passengers were rebooked for Boxing Day, with accommodation and transport where needed.",
+        "sourceLabel": "7NEWS · Jetstar’s statement, 26 December",
+        "sourceUrl": "https://7news.com.au/travel/jetstar/late-night-jetstar-flight-to-sydney-diverted-back-to-queensland-at-last-second-c-23341773",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jetstar_(VH-VFH)_Airbus_A320-232_on_approach_to_runway_25_at_Sydney_Airport.jpg/1280px-Jetstar_(VH-VFH)_Airbus_A320-232_on_approach_to_runway_25_at_Sydney_Airport.jpg",
+          "alt": "Jetstar Airbus A320 approaching Sydney Airport",
+          "caption": "A different Jetstar A320 approaching Sydney Airport on 26 September 2013. Archive illustration, not the Christmas flight; resized and displayed cropped.",
+          "credit": "Bidgee / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jetstar_(VH-VFH)_Airbus_A320-232_on_approach_to_runway_25_at_Sydney_Airport.jpg",
+          "license": "CC BY-SA 3.0 AU",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+        }
+      },
       {
         "id": "atsb-oakey-f406-interim-20261223",
         "date": "2026-12-23",
@@ -245,14 +262,6 @@
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
-      },
-      {
-        "id": "wsi-aviation-obstacles-h176-20261217",
-        "date": "2026-12-17",
-        "headline": "WESTERN SYDNEY AIRPORT • Airservices revises runway obstacle notice",
-        "summary": "Airservices replaced its runway obstacle supplement on 17 December. The revision removes previously listed obstacles from the Runway 05 approach and Runway 23 take-off surfaces. Other listed obstacles remain in the notice. This updates published information for pilots; it is not a runway closure.",
-        "sourceLabel": "Airservices Australia: supplement H176/26",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/current/sup/s26-h176.pdf"
       }
     ]
   }
