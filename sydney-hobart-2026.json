@@ -1,38 +1,38 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-27T15:40:00+11:00",
+  "snapshotAt": "2026-12-27T19:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL remains ahead on line honours, but InfoTrack has closed the gap to 7.7 nautical miles. URM Group now leads provisional IRC overall and Division 0, ahead of InfoTrack and Ichi Ban. No winners are confirmed.",
+  "summary": "Tribeca LOYAL leads InfoTrack by just 5.1 nautical miles. Wild Thing 100 has moved into third, 0.7 nm ahead of Palm Beach XI. URM Group leads provisional IRC overall and Division 0, with Moneypenny second in both. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "305.5 nm"
+      "265.1 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "313.2 nm"
+      "270.2 nm"
     ],
     [
       "3",
-      "Palm Beach XI",
-      "334.5 nm"
+      "Wild Thing 100",
+      "292.6 nm"
     ],
     [
       "4",
-      "Wild Thing 100",
-      "343.1 nm"
+      "Palm Beach XI",
+      "293.3 nm"
     ],
     [
       "5",
       "URM Group",
-      "367.7 nm"
+      "314.2 nm"
     ],
     [
       "6",
       "Ichi Ban",
-      "380.7 nm"
+      "337.4 nm"
     ]
   ],
   "irc": [
@@ -43,22 +43,22 @@
     ],
     [
       "2",
-      "InfoTrack",
+      "Moneypenny",
       "Div 0"
     ],
     [
       "3",
-      "Ichi Ban",
-      "Div 0"
+      "Shimmer",
+      "Div 3"
     ],
     [
       "4",
-      "Tribeca LOYAL",
-      "Div 0"
+      "Brittany Double (DH)",
+      "Div 5"
     ],
     [
       "5",
-      "Moneypenny",
+      "Alive",
       "Div 0"
     ]
   ],
@@ -70,23 +70,23 @@
     ],
     [
       "2",
-      "InfoTrack",
-      "1.979"
+      "Moneypenny",
+      "1.554"
     ],
     [
       "3",
+      "Alive",
+      "1.581"
+    ],
+    [
+      "4",
       "Ichi Ban",
       "1.602"
     ],
     [
-      "4",
-      "Tribeca LOYAL",
-      "2.038"
-    ],
-    [
       "5",
-      "Moneypenny",
-      "1.554"
+      "No Limit",
+      "1.517"
     ]
   ]
 }
