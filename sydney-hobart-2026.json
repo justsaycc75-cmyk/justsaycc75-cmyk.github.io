@@ -1,38 +1,38 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-28T03:40:00+11:00",
+  "snapshotAt": "2026-12-28T07:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads InfoTrack by 9.2 nautical miles, with Palm Beach XI now third. Ichi Ban leads the provisional IRC overall and Division 0 standings; Smuggler is second overall and InfoTrack second in Division 0. No winners are confirmed.",
+  "summary": "Tribeca LOYAL leads InfoTrack by 13.4 nautical miles, with Palm Beach XI third. Ichi Ban leads the provisional IRC overall and Division 0 standings; Smuggler is second overall and Tribeca LOYAL second in Division 0. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "162.1 nm"
+      "112.2 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "171.3 nm"
+      "125.6 nm"
     ],
     [
       "3",
       "Palm Beach XI",
-      "204.0 nm"
+      "162.2 nm"
     ],
     [
       "4",
       "Wild Thing 100",
-      "211.2 nm"
+      "179.5 nm"
     ],
     [
       "5",
       "Ichi Ban",
-      "241.8 nm"
+      "205.1 nm"
     ],
     [
       "6",
       "URM Group",
-      "248.8 nm"
+      "225.3 nm"
     ]
   ],
   "irc": [
@@ -48,8 +48,8 @@
     ],
     [
       "3",
-      "KD5",
-      "Div 1"
+      "Love & War",
+      "Div 5"
     ],
     [
       "4",
@@ -58,7 +58,7 @@
     ],
     [
       "5",
-      "InfoTrack",
+      "Tribeca LOYAL",
       "Div 0"
     ]
   ],
@@ -70,18 +70,18 @@
     ],
     [
       "2",
+      "Tribeca LOYAL",
+      "2.038"
+    ],
+    [
+      "3",
       "InfoTrack",
       "1.979"
     ],
     [
-      "3",
-      "Moneypenny",
-      "1.554"
-    ],
-    [
       "4",
-      "Tribeca LOYAL",
-      "2.038"
+      "No Limit",
+      "1.517"
     ],
     [
       "5",
