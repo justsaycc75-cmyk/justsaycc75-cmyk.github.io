@@ -1,44 +1,44 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-27T19:40:00+11:00",
+  "snapshotAt": "2026-12-27T23:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads InfoTrack by just 5.1 nautical miles. Wild Thing 100 has moved into third, 0.7 nm ahead of Palm Beach XI. URM Group leads provisional IRC overall and Division 0, with Moneypenny second in both. No winners are confirmed.",
+  "summary": "Tribeca LOYAL leads InfoTrack by 5.7 nautical miles, with Wild Thing 100 third. Ichi Ban has moved into the provisional IRC overall and Division 0 lead, ahead of Moneypenny and URM Group. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "265.1 nm"
+      "214.1 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "270.2 nm"
+      "219.8 nm"
     ],
     [
       "3",
       "Wild Thing 100",
-      "292.6 nm"
+      "243.9 nm"
     ],
     [
       "4",
       "Palm Beach XI",
-      "293.3 nm"
+      "246.7 nm"
     ],
     [
       "5",
       "URM Group",
-      "314.2 nm"
+      "275.1 nm"
     ],
     [
       "6",
       "Ichi Ban",
-      "337.4 nm"
+      "285.0 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "URM Group",
+      "Ichi Ban",
       "Div 0"
     ],
     [
@@ -48,13 +48,13 @@
     ],
     [
       "3",
-      "Shimmer",
-      "Div 3"
+      "URM Group",
+      "Div 0"
     ],
     [
       "4",
-      "Brittany Double (DH)",
-      "Div 5"
+      "KD5",
+      "Div 1"
     ],
     [
       "5",
@@ -65,8 +65,8 @@
   "division0": [
     [
       "1",
-      "URM Group",
-      "1.589"
+      "Ichi Ban",
+      "1.602"
     ],
     [
       "2",
@@ -75,13 +75,13 @@
     ],
     [
       "3",
-      "Alive",
-      "1.581"
+      "URM Group",
+      "1.589"
     ],
     [
       "4",
-      "Ichi Ban",
-      "1.602"
+      "Alive",
+      "1.581"
     ],
     [
       "5",
