@@ -1,8 +1,40 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-27T06:57:17.761Z",
+    "checkedAt": "2026-12-27T09:58:50.853Z",
     "entries": [
+      {
+        "id": "radio-europe-4880-am-20261227-0800",
+        "date": "2026-12-27",
+        "headline": "SHORTWAVE LOG • Radio Europe on 4880 kHz AM",
+        "summary": "A listener in northern France reported dance music at 08:00 UTC (7:00 pm Sydney). This is a single reception report; Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · firsthand reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175176.0.html"
+      },
+      {
+        "id": "radio-casanova-6020-am-20261227-0757",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Radio Casanova on 6020 kHz AM",
+        "summary": "A listener in France reported music at 07:57 UTC (6:57 pm Sydney). Two UK listeners also reported reception, including a strong signal at 09:34 UTC. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175175.0.html"
+      },
+      {
+        "id": "radio-delta-5980-am-20261227-0755",
+        "date": "2026-12-27",
+        "headline": "SHORTWAVE LOG • Radio Delta on 5980 kHz AM",
+        "summary": "Music was reported by a listener in northern France at 07:55 UTC (6:55 pm Sydney). No independent Australian reception report was found.",
+        "sourceLabel": "HF Underground · firsthand reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175174.0.html"
+      },
+      {
+        "id": "superclan-radio-5955-am-20261227-0752",
+        "date": "2026-12-27",
+        "headline": "SHORTWAVE LOG • Superclan Radio on 5955 kHz AM",
+        "summary": "A listener in northern France reported a station identification at 07:52 UTC (6:52 pm Sydney). This is a single reception report, not a current schedule.",
+        "sourceLabel": "HF Underground · firsthand reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175173.0.html"
+      },
       {
         "id": "liquid-radio-6925-am-20261227-0141",
         "date": "2026-12-27",
@@ -28,52 +60,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175166.0.html"
       },
       {
+        "id": "route-66-northam-6965-usb-20261226",
+        "date": "2026-12-26",
+        "headline": "AUSTRALIAN RECEPTION • Route 66 Radio reported in Western Australia",
+        "summary": "A listener reported receiving the North American broadcaster on 6965 kHz USB using a Northam, WA KiwiSDR on Christmas Day, 10:30–10:40 UTC (9:30–9:40 pm Sydney). The report was posted on Boxing Day; reception in NSW is unconfirmed.",
+        "sourceLabel": "ShortwavePlus · firsthand reception report",
+        "sourceUrl": "https://www.reddit.com/r/ShortwavePlus/comments/1ytv4yt/shortwave_broadcaster_route_66_radio_wnorth/"
+      },
+      {
         "id": "ava-shortwave-6950-usb-20261226-2316",
         "date": "2026-12-26",
         "headline": "PIRATE LOG • AVA Shortwave on 6950 kHz USB",
         "summary": "North American listeners heard 1980s pop from 23:16 UTC on 26 December (10:16 am Sydney on 27 December). An Ontario listener confirmed the station identification and sign-off at 23:34 UTC. Australian reception is unconfirmed.",
         "sourceLabel": "HF Underground · corroborated reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175162.0.html"
-      },
-      {
-        "id": "pop-shop-radio-6945-6955-usb-20261226-2300",
-        "date": "2026-12-26",
-        "headline": "SHORTWAVE LOG • Pop Shop Radio on 6945 and 6955 kHz USB",
-        "summary": "Listeners using Michigan and Utah receivers reported a Canadian Christmas music programme from 23:00 UTC (10:00 am Sydney on 27 December). The programme host confirmed both frequencies. This was one broadcast, not two separate stations; Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · reception logs and broadcaster confirmation",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175160.0.html"
-      },
-      {
-        "id": "fallout-am-6295-am-20261226-2155",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Fallout AM heard on 6295 kHz AM",
-        "summary": "A European forum listener reported the station back on air from 21:55 UTC (8:55 am Sydney on 27 December). Another listener reported a strong music signal after midnight UTC. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175159.0.html"
-      },
-      {
-        "id": "mighty-kbc-7425-am-20261226-2057",
-        "date": "2026-12-26",
-        "headline": "SHORTWAVE LOG • The Mighty KBC on 7425 kHz AM",
-        "summary": "Multiple listeners reported music and station identifications on the frequency during the evening UTC broadcast. An identification was logged at 20:57 UTC (7:57 am Sydney on 27 December); another at 22:35 UTC. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175156.0.html"
-      },
-      {
-        "id": "queer-berlin-6945-lsb-20261226-1539",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Queer Berlin Underground on 6945 kHz LSB",
-        "summary": "North American listeners reported rockabilly from 15:39 UTC (2:39 am Sydney on 27 December), with a recording showing an earlier sign-on. Multiple listeners confirmed the station identification around 16:22 UTC and sign-off at 16:25. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175148.0.html"
-      },
-      {
-        "id": "radio-atlantis-6285-am-20261226-1535",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Radio Atlantis heard on 6285 kHz AM",
-        "summary": "French listeners identified the station from 15:35 UTC (2:35 am Sydney on 27 December). A UK listener also reported music; repeated station identifications were logged and the signal faded around 18:00 UTC. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175147.0.html"
       },
       {
         "id": "priyom-e11-33-december-activity-20261222",
