@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-27T00:58:57.501Z",
+    "checkedAt": "2026-12-27T06:57:17.761Z",
     "entries": [
+      {
+        "id": "liquid-radio-6925-am-20261227-0141",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Liquid Radio on 6925 kHz AM",
+        "summary": "North American listeners reported electronic and pop music from 01:41 UTC (12:41 pm Sydney). The signal varied by location; a Kentucky listener logged the station identification at 02:15 UTC with good copy. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175168.0.html"
+      },
+      {
+        "id": "wolverine-radio-6950-usb-20261227-0059",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Wolverine Radio on 6950 kHz USB",
+        "summary": "Listeners in several US states and Ontario reported a themed programme spanning early jazz, rock and soul from 00:59 UTC (11:59 am Sydney). Station identifications were reported at 01:01 and 01:10 UTC. No Australian reception confirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175167.0.html"
+      },
+      {
+        "id": "ava-shortwave-6960-usb-20261227-0037",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • AVA Shortwave on 6960 kHz USB",
+        "summary": "A listener reported faint music and waterfall text at 00:37 UTC (11:37 am Sydney); a second listener in Ohio heard the station identification at 00:45. The broadcaster acknowledged listeners in the forum. This was a new log on a different frequency from the earlier 6950 kHz transmission. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · reception logs and broadcaster confirmation",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175166.0.html"
+      },
       {
         "id": "ava-shortwave-6950-usb-20261226-2316",
         "date": "2026-12-26",
@@ -50,30 +74,6 @@
         "summary": "French listeners identified the station from 15:35 UTC (2:35 am Sydney on 27 December). A UK listener also reported music; repeated station identifications were logged and the signal faded around 18:00 UTC. No Australian reception confirmed.",
         "sourceLabel": "HF Underground · corroborated reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175147.0.html"
-      },
-      {
-        "id": "radio-markies-6305-am-20261226-1458",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Radio Markies identified on 6305 kHz AM",
-        "summary": "A UK listener reported dance music from 14:58 UTC (1:58 am Sydney on 27 December). A listener in Finland heard the station identification at 15:08 UTC and sign-off seven minutes later. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175138.0.html"
-      },
-      {
-        "id": "radio-nova-6285-am-20261226-1447",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Radio Nova Netherlands on 6285 kHz AM",
-        "summary": "French and UK listeners independently heard pop music and identified Radio Nova at 14:50 UTC, after tuning in at 14:47 UTC (1:47 am Sydney on 27 December). An Italian listener also reported reception. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175133.0.html"
-      },
-      {
-        "id": "weekend-music-radio-6204-5-am-20261226-1430",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • Weekend Music Radio near 6204.5 kHz AM",
-        "summary": "A UK listener reported the station opening at 14:30 UTC (1:30 am Sydney on 27 December). A French listener measured 6204.48 kHz and heard speech and Christmas music. No Australian reception confirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175127.0.html"
       },
       {
         "id": "priyom-e11-33-december-activity-20261222",
