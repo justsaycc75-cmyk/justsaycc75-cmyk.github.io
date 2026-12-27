@@ -1,39 +1,47 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-27T09:58:50.853Z",
+    "checkedAt": "2026-12-27T13:00:39.287Z",
     "entries": [
       {
-        "id": "radio-europe-4880-am-20261227-0800",
+        "id": "contikenzo-5920-am-20261227-1122",
         "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • Radio Europe on 4880 kHz AM",
-        "summary": "A listener in northern France reported dance music at 08:00 UTC (7:00 pm Sydney). This is a single reception report; Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · firsthand reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175176.0.html"
-      },
-      {
-        "id": "radio-casanova-6020-am-20261227-0757",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Radio Casanova on 6020 kHz AM",
-        "summary": "A listener in France reported music at 07:57 UTC (6:57 pm Sydney). Two UK listeners also reported reception, including a strong signal at 09:34 UTC. Australian reception is unconfirmed.",
+        "headline": "SHORTWAVE LOG • Contikenzo on 5920 kHz AM",
+        "summary": "A UK listener heard music at 11:22 UTC (10:22 pm Sydney) and the station identification a minute later. Further reports came from the UK and western France. Australian reception is unconfirmed.",
         "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175175.0.html"
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175205.0.html"
       },
       {
-        "id": "radio-delta-5980-am-20261227-0755",
+        "id": "weekend-music-radio-6205-am-20261227-1101",
         "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • Radio Delta on 5980 kHz AM",
-        "summary": "Music was reported by a listener in northern France at 07:55 UTC (6:55 pm Sydney). No independent Australian reception report was found.",
-        "sourceLabel": "HF Underground · firsthand reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175174.0.html"
+        "headline": "PIRATE LOG • Weekend Music Radio near 6205.3 kHz AM",
+        "summary": "A UK listener logged the station starting up at 11:01 UTC (10:01 pm Sydney). A listener in France reported weak music on 6205.34 kHz at 11:14. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175203.0.html"
       },
       {
-        "id": "superclan-radio-5955-am-20261227-0752",
+        "id": "sundance-radio-7380-am-20261227-1057",
         "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • Superclan Radio on 5955 kHz AM",
-        "summary": "A listener in northern France reported a station identification at 07:52 UTC (6:52 pm Sydney). This is a single reception report, not a current schedule.",
-        "sourceLabel": "HF Underground · firsthand reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175173.0.html"
+        "headline": "SHORTWAVE LOG • Sundance Radio on 7380 kHz AM",
+        "summary": "Two UK listeners reported electronic dance music, first at 10:57 UTC (9:57 pm Sydney), with a station identification at 10:58. Reception was affected by noise and fading. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175202.0.html"
+      },
+      {
+        "id": "free-radio-victoria-6280-am-20261227-1026",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Free Radio Victoria near 6280 kHz AM",
+        "summary": "A listener in France logged the start at 10:26 UTC (9:26 pm Sydney) and a station identification at 10:31. UK and Finnish listeners also logged music. This does not establish reception in Australia.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175198.0.html"
+      },
+      {
+        "id": "radio-pamela-6935-am-20261227-0902",
+        "date": "2026-12-27",
+        "headline": "SHORTWAVE LOG • Radio Pamela extends broadcast on 6935 kHz AM",
+        "summary": "The broadcaster announced a Sunday transmission from about 09:02 UTC (8:02 pm Sydney), later extending the planned sign-off to about 13:00 UTC. A UK listener reported the station ID at 10:54 despite fading, and reception was reported via an Irish receiver. Australian reception and actual sign-off were not confirmed.",
+        "sourceLabel": "HF Underground · broadcaster announcement and reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175184.0.html"
       },
       {
         "id": "liquid-radio-6925-am-20261227-0141",
@@ -68,14 +76,6 @@
         "sourceUrl": "https://www.reddit.com/r/ShortwavePlus/comments/1ytv4yt/shortwave_broadcaster_route_66_radio_wnorth/"
       },
       {
-        "id": "ava-shortwave-6950-usb-20261226-2316",
-        "date": "2026-12-26",
-        "headline": "PIRATE LOG • AVA Shortwave on 6950 kHz USB",
-        "summary": "North American listeners heard 1980s pop from 23:16 UTC on 26 December (10:16 am Sydney on 27 December). An Ontario listener confirmed the station identification and sign-off at 23:34 UTC. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175162.0.html"
-      },
-      {
         "id": "priyom-e11-33-december-activity-20261222",
         "date": "2026-12-22",
         "headline": "NUMBERS STATIONS • Priyom updates E11 December activity record",
@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-27T00:58:57.501Z",
+    "checkedAt": "2026-12-27T13:00:39.287Z",
     "entries": [
       {
         "id": "atsb-oakey-f406-interim-20261223",
