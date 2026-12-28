@@ -1,65 +1,65 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-28T11:40:00+11:00",
+  "snapshotAt": "2026-12-28T15:30:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads InfoTrack by 8.2 nautical miles, with 76.1 nm remaining. Palm Beach XI is third. Love & War leads the provisional IRC overall standings and InfoTrack leads Division 0. No winners are confirmed.",
+  "summary": "Tribeca LOYAL leads InfoTrack by 9.4 nautical miles, with 32.1 nm remaining. The official tracker projects the leader finishing around 6:31 pm Sydney time (8:31 pm NZ), not a confirmed finish. Jupiter (DH) leads provisional IRC overall and InfoTrack leads Division 0. No winners are confirmed.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "76.1 nm"
+      "32.1 nm"
     ],
     [
       "2",
       "InfoTrack",
-      "84.3 nm"
+      "41.5 nm"
     ],
     [
       "3",
       "Palm Beach XI",
-      "124.4 nm"
+      "77.3 nm"
     ],
     [
       "4",
       "Wild Thing 100",
-      "140.4 nm"
+      "99.8 nm"
     ],
     [
       "5",
-      "Ichi Ban",
-      "185.1 nm"
+      "URM Group",
+      "167.3 nm"
     ],
     [
       "6",
-      "URM Group",
-      "194.4 nm"
+      "Ichi Ban",
+      "168.1 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Love & War",
+      "Jupiter (DH)",
       "Div 5"
     ],
     [
       "2",
-      "GWM Pennant Hills",
-      "Div 4"
+      "Love & War",
+      "Div 5"
     ],
     [
       "3",
+      "Verite (DH)",
+      "Div 5"
+    ],
+    [
+      "4",
       "InfoTrack",
       "Div 0"
     ],
     [
-      "4",
-      "Tribeca LOYAL",
-      "Div 0"
-    ],
-    [
       "5",
-      "BACK 2 BLACK",
-      "Div 2"
+      "Western Morning",
+      "Div 5"
     ]
   ],
   "division0": [
@@ -75,18 +75,18 @@
     ],
     [
       "3",
-      "Alive",
-      "1.581"
-    ],
-    [
-      "4",
       "URM Group",
       "1.589"
     ],
     [
+      "4",
+      "Wild Thing 100",
+      "1.941"
+    ],
+    [
       "5",
-      "No Limit",
-      "1.517"
+      "Alive",
+      "1.581"
     ]
   ]
 }
