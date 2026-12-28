@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T22:11:39.283579+00:00",
-  "tle_epoch": "2026-12-27T13:44:07.012909+00:00",
+  "generated_at": "2026-12-28T06:16:32.639921+00:00",
+  "tle_epoch": "2026-12-27T15:16:57.428223+00:00",
   "tle_stale": false,
   "passes": [
     {
       "visible": true,
-      "visible_start": "2026-12-28T09:37:28.215541+00:00",
-      "visible_end": "2026-12-28T09:43:33.215572+00:00",
+      "visible_start": "2026-12-28T09:37:28.175026+00:00",
+      "visible_end": "2026-12-28T09:43:33.175058+00:00",
       "culmination": {
         "elevation_deg": 44.3
       },
-      "start_azimuth_deg": 241.3
+      "start_azimuth_deg": 241.4
     }
   ],
   "source": "CelesTrak / Skyfield",
