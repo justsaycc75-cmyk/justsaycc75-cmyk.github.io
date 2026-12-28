@@ -1,44 +1,44 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-28T15:30:00+11:00",
+  "snapshotAt": "2026-12-28T19:30:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL leads InfoTrack by 9.4 nautical miles, with 32.1 nm remaining. The official tracker projects the leader finishing around 6:31 pm Sydney time (8:31 pm NZ), not a confirmed finish. Jupiter (DH) leads provisional IRC overall and InfoTrack leads Division 0. No winners are confirmed.",
+  "summary": "Tribeca LOYAL has won line honours, crossing at 6:46:28 pm Sydney time (8:46:28 pm NZ) in 2 days, 5 hours, 46 minutes and 28 seconds. At the 7:30 pm Sydney snapshot, InfoTrack had 7.8 nm remaining. Disko Trooper (DH) leads provisional IRC overall and URM Group leads Division 0; both handicap contests remain undecided.",
   "line": [
     [
       "1",
       "Tribeca LOYAL",
-      "32.1 nm"
+      "Finished · 2d 05:46:28"
     ],
     [
       "2",
       "InfoTrack",
-      "41.5 nm"
+      "7.8 nm"
     ],
     [
       "3",
       "Palm Beach XI",
-      "77.3 nm"
+      "26.1 nm"
     ],
     [
       "4",
       "Wild Thing 100",
-      "99.8 nm"
+      "45.3 nm"
     ],
     [
       "5",
       "URM Group",
-      "167.3 nm"
+      "118.4 nm"
     ],
     [
       "6",
       "Ichi Ban",
-      "168.1 nm"
+      "127.9 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Jupiter (DH)",
+      "Disko Trooper (DH)",
       "Div 5"
     ],
     [
@@ -48,40 +48,40 @@
     ],
     [
       "3",
-      "Verite (DH)",
+      "Jupiter (DH)",
       "Div 5"
     ],
     [
       "4",
-      "InfoTrack",
-      "Div 0"
+      "Ariel",
+      "Div 4"
     ],
     [
       "5",
-      "Western Morning",
+      "Verite (DH)",
       "Div 5"
     ]
   ],
   "division0": [
     [
       "1",
-      "InfoTrack",
-      "1.979"
-    ],
-    [
-      "2",
-      "Tribeca LOYAL",
-      "2.038"
-    ],
-    [
-      "3",
       "URM Group",
       "1.589"
     ],
     [
+      "2",
+      "InfoTrack",
+      "1.979"
+    ],
+    [
+      "3",
+      "Tribeca LOYAL",
+      "2.038"
+    ],
+    [
       "4",
-      "Wild Thing 100",
-      "1.941"
+      "Moneypenny",
+      "1.554"
     ],
     [
       "5",
