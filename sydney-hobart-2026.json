@@ -1,8 +1,8 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-28T23:40:00+11:00",
+  "snapshotAt": "2026-12-29T03:30:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December. InfoTrack finished second at 8:13:09 pm Sydney and Palm Beach XI third at 9:49:02 pm. At the 11:40 pm Sydney snapshot, Wild Thing 100 had 2.5 nm remaining. Disko Trooper (DH) leads provisional IRC overall and URM Group leads Division 0; both handicap contests remain undecided.",
+  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December, followed by InfoTrack and Palm Beach XI. Wild Thing 100 finished fourth at 12:48:45 am Sydney on 29 December. At the 3:30 am Sydney snapshot, Ichi Ban and URM Group were 12.5 and 12.6 nm from the finish respectively. Western Morning leads provisional IRC overall and Moneypenny leads Division 0; both handicap contests remain undecided.",
   "line": [
     [
       "1",
@@ -22,61 +22,61 @@
     [
       "4",
       "Wild Thing 100",
-      "2.5 nm"
+      "Finished · 2d 11:48:45"
     ],
     [
       "5",
-      "URM Group",
-      "56.7 nm"
+      "Ichi Ban",
+      "12.5 nm"
     ],
     [
       "6",
-      "Ichi Ban",
-      "65.4 nm"
+      "URM Group",
+      "12.6 nm"
     ]
   ],
   "irc": [
     [
       "1",
-      "Disko Trooper (DH)",
-      "Div 5"
-    ],
-    [
-      "2",
       "Western Morning",
       "Div 5"
     ],
     [
+      "2",
+      "Disko Trooper (DH)",
+      "Div 5"
+    ],
+    [
       "3",
-      "Verite (DH)",
+      "Jupiter (DH)",
       "Div 5"
     ],
     [
       "4",
-      "URM Group",
-      "Div 0"
+      "Beautemps",
+      "Div 4"
     ],
     [
       "5",
-      "Supernova",
-      "Div 4"
+      "BCI Origami",
+      "Div 5"
     ]
   ],
   "division0": [
     [
       "1",
+      "Moneypenny",
+      "1.554"
+    ],
+    [
+      "2",
       "URM Group",
       "1.589"
     ],
     [
-      "2",
+      "3",
       "Ichi Ban",
       "1.602"
-    ],
-    [
-      "3",
-      "Moneypenny",
-      "1.554"
     ],
     [
       "4",
