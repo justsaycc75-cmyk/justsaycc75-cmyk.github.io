@@ -1,32 +1,28 @@
 {
-  "updatedAt": "2026-12-28T07:07:17.577Z",
-  "headline": "Holiday pause on the ASX as chip worries return to global markets",
+  "updatedAt": "2026-12-28T18:59:16.923Z",
+  "headline": "Wall Street slips as technology shares and oil retreat before the ASX reopens",
   "paragraphs": [
-    "The ASX remained closed on Monday 28 December for the observed Boxing Day holiday, leaving its Christmas Eve close of 9,026.90 (+0.65%) unchanged. Local shares resume trading on Tuesday. US cash markets have not yet opened for Monday either: their shortened 24 December session ended with the S&P 500 up 0.7%, the Dow up 0.9% and the Nasdaq Composite up 0.6%.",
-    "The first signals from Monday’s international trading were weaker. AP reported S&P 500 futures down 0.3% and Dow futures down 0.2%, while Reuters reported Nasdaq futures down 0.6%. These are futures moves, not cash index closes. Worries about tighter US restrictions on advanced chip exports to China weighed on technology shares in Asia. Markets are also looking ahead to the Federal Reserve’s meeting minutes later this week.",
-    "Reuters reported the Australian dollar trading around 64.99 US cents, down 0.3% in Monday’s Asian session, with the US dollar supported by expectations of additional rate increases. Gold was also under pressure: at 4:54 pm Sydney, spot bullion was US$3,604.49 per troy ounce (−1.0%), while February US gold futures were US$3,617.10 (−0.8%). Those are separate benchmarks. Higher expected rates and a firm US currency have made holding gold less attractive.",
-    "Energy prices moved in different directions. At 4:10 pm Sydney, Reuters reported Brent futures at US$90.67 per barrel (−0.14%) and US WTI futures at US$81.04 (+0.15%). Prospects of US–Iran negotiations and rising US inventories tempered oil prices, while fresh regional supply concerns limited the downside. Thin holiday trading means the afternoon figures may move materially before Wall Street opens."
+    "Australian investors return to the market on Tuesday 29 December after the Boxing Day holiday. The ASX 200 last closed on Christmas Eve at 9,026.90, up 0.65%, its sixth successive gain. Australian cash shares have not yet traded today; overseas moves since that close will provide fresh context for the reopening.",
+    "In Monday’s New York session, AP reported the S&P 500 down 0.4%, the Dow down 0.1% and the Nasdaq Composite down 0.8% around 5 am Sydney time. These are intraday moves, not closing levels. Chip shares were under pressure ahead of tighter US export controls on advanced technology sold to China, while travel shares weakened following the US strikes in Cuba. The US Federal Reserve’s December meeting minutes later this week remain a focus.",
+    "The Australian dollar was quoted at 65.02 US cents (−0.22%) by FXStreet at 5:06 am Sydney. Investors favoured the US currency amid geopolitical uncertainty and expectations of further US rate increases. Reuters reported spot gold at US$3,592.88 per troy ounce (−1.3%) at 1:02 am Sydney; gold futures were US$3,605.70 (−1.1%). Higher borrowing costs and a stronger dollar are weighing on bullion despite geopolitical risks.",
+    "Oil reversed an earlier uptick as attention returned to prospects of US–Iran talks. At 3:30 am Sydney, Reuters quoted Brent futures at US$89.73 a barrel (−1.2%) and West Texas Intermediate futures at US$79.56 (−1.7%). Supply risks remain, but expectations of a diplomatic breakthrough helped ease prices. The US cash session is still underway at this morning’s update."
   ],
   "sources": [
     {
       "label": "ASX: Christmas and New Year trading hours",
-      "url": "https://asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html"
+      "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html"
     },
     {
-      "label": "AAP via CommBank: ASX Christmas Eve close",
+      "label": "AAP via CommBank: Christmas Eve ASX close",
       "url": "https://www.commbank.com.au/articles/newsroom/2026/12/asx-christmas-eve-gain.html"
     },
     {
-      "label": "AP: Monday Asia and US futures; prior Wall Street close",
+      "label": "AP: US afternoon equity trading",
       "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
     },
     {
-      "label": "Reuters: global stocks and Nasdaq futures",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
-    },
-    {
-      "label": "Reuters: AUD/USD and dollar index",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/"
+      "label": "FXStreet: AUD/USD and dollar",
+      "url": "https://www.fxstreet.com/news/australian-dollar-slips-amid-geopolitical-tensions-hawkish-fed-outlook-202612281806"
     },
     {
       "label": "Reuters: spot and futures gold",
