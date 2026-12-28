@@ -1,8 +1,8 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-28T19:30:00+11:00",
+  "snapshotAt": "2026-12-28T23:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL has won line honours, crossing at 6:46:28 pm Sydney time (8:46:28 pm NZ) in 2 days, 5 hours, 46 minutes and 28 seconds. At the 7:30 pm Sydney snapshot, InfoTrack had 7.8 nm remaining. Disko Trooper (DH) leads provisional IRC overall and URM Group leads Division 0; both handicap contests remain undecided.",
+  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December. InfoTrack finished second at 8:13:09 pm Sydney and Palm Beach XI third at 9:49:02 pm. At the 11:40 pm Sydney snapshot, Wild Thing 100 had 2.5 nm remaining. Disko Trooper (DH) leads provisional IRC overall and URM Group leads Division 0; both handicap contests remain undecided.",
   "line": [
     [
       "1",
@@ -12,27 +12,27 @@
     [
       "2",
       "InfoTrack",
-      "7.8 nm"
+      "Finished · 2d 07:13:09"
     ],
     [
       "3",
       "Palm Beach XI",
-      "26.1 nm"
+      "Finished · 2d 08:49:02"
     ],
     [
       "4",
       "Wild Thing 100",
-      "45.3 nm"
+      "2.5 nm"
     ],
     [
       "5",
       "URM Group",
-      "118.4 nm"
+      "56.7 nm"
     ],
     [
       "6",
       "Ichi Ban",
-      "127.9 nm"
+      "65.4 nm"
     ]
   ],
   "irc": [
@@ -43,23 +43,23 @@
     ],
     [
       "2",
-      "Love & War",
+      "Western Morning",
       "Div 5"
     ],
     [
       "3",
-      "Jupiter (DH)",
+      "Verite (DH)",
       "Div 5"
     ],
     [
       "4",
-      "Ariel",
-      "Div 4"
+      "URM Group",
+      "Div 0"
     ],
     [
       "5",
-      "Verite (DH)",
-      "Div 5"
+      "Supernova",
+      "Div 4"
     ]
   ],
   "division0": [
@@ -70,23 +70,23 @@
     ],
     [
       "2",
-      "InfoTrack",
-      "1.979"
+      "Ichi Ban",
+      "1.602"
     ],
     [
       "3",
-      "Tribeca LOYAL",
-      "2.038"
-    ],
-    [
-      "4",
       "Moneypenny",
       "1.554"
     ],
     [
-      "5",
+      "4",
       "Alive",
       "1.581"
+    ],
+    [
+      "5",
+      "No Limit",
+      "1.517"
     ]
   ]
 }
