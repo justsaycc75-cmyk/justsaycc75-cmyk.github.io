@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-27T18:59:03.631Z",
+    "checkedAt": "2026-12-28T01:01:34.386Z",
     "entries": [
+      {
+        "id": "jetstar-seoul-sydney-wing-fault-20261228",
+        "date": "2026-12-28",
+        "headline": "SYDNEY AIRPORT • Seoul-bound Jetstar flight returns after fault indication",
+        "summary": "Jetstar flight JQ47 returned to Sydney on 27 December after the crew received a wing-system fault indication shortly after departure. News.com.au reported the airline’s account on 28 December, including that fuel was jettisoned to reduce landing weight and engineers needed to assess the aircraft. The underlying cause has not been established.",
+        "sourceLabel": "News.com.au · Jetstar statement, 28 December",
+        "sourceUrl": "https://www.news.com.au/travel/travel-updates/incidents/flight-to-seoul-forced-to-dump-fuel-and-return-home-after-wing-fault/news-story/96802056f51a698e769bab36206de24e",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jetstar_Boeing_787_(VH-VKE)_taking_off_from_SYD.jpg/1280px-Jetstar_Boeing_787_(VH-VKE)_taking_off_from_SYD.jpg",
+          "alt": "Jetstar Boeing 787 Dreamliner departing Sydney Airport",
+          "caption": "A different Jetstar Boeing 787 taking off from Sydney Airport on 24 May 2025. Archive illustration, not the incident flight; resized and displayed cropped.",
+          "credit": "Benlisquare / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jetstar_Boeing_787_(VH-VKE)_taking_off_from_SYD.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "jetstar-christmas-curfew-diversion-20261226",
         "date": "2026-12-26",
@@ -245,23 +262,6 @@
         "summary": "Airservices Australia published a notice on 18 December covering operating restrictions during the runway extension at Townsville Airport. The notice takes effect on 23 December and does not list an end date.",
         "sourceLabel": "Airservices Australia · H177/26 in the 2026 supplement register",
         "sourceUrl": "https://www.airservicesaustralia.com/aip/aip.asp?pg=50"
-      },
-      {
-        "id": "atsb-townsville-a320-preliminary-20261217",
-        "date": "2026-12-17",
-        "headline": "TOWNSVILLE AIRPORT • ATSB releases preliminary report on runway near miss",
-        "summary": "In a preliminary report released on 17 December, the Australian Transport Safety Bureau says a Jetstar Airbus A320 was landing at Townsville on 7 October when a van stopped near the runway edge. Recorded data put the aircraft’s wheels about 6–9 metres above ground as it crossed the runway threshold. The aircraft landed safely and no one was injured. The investigation is continuing; this is not a finding of cause.",
-        "sourceLabel": "Australian Transport Safety Bureau · preliminary report",
-        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2026-100",
-        "photo": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/20230821_Airbus_A320-232_of_Jetstar_%28VH-VGQ%29_at_SYD.jpg",
-          "alt": "Jetstar Airbus A320 VH-VGQ at Sydney Airport",
-          "caption": "Archive photo: the same Jetstar Airbus A320 at Sydney Airport in August 2023, not the Townsville occurrence.",
-          "credit": "Windmemories / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230821_Airbus_A320-232_of_Jetstar_(VH-VGQ)_at_SYD.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
       }
     ]
   }
