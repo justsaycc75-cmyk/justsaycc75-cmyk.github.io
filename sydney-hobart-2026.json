@@ -1,8 +1,8 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-29T03:30:00+11:00",
+  "snapshotAt": "2026-12-29T07:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December, followed by InfoTrack and Palm Beach XI. Wild Thing 100 finished fourth at 12:48:45 am Sydney on 29 December. At the 3:30 am Sydney snapshot, Ichi Ban and URM Group were 12.5 and 12.6 nm from the finish respectively. Western Morning leads provisional IRC overall and Moneypenny leads Division 0; both handicap contests remain undecided.",
+  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December. The first six yachts have now finished; Ichi Ban edged URM Group by 27 seconds for fifth. BCI Origami leads provisional IRC overall and Moneypenny leads provisional Division 0 at the 7:40 am Sydney snapshot on 29 December. Both handicap contests remain undecided.",
   "line": [
     [
       "1",
@@ -27,38 +27,38 @@
     [
       "5",
       "Ichi Ban",
-      "12.5 nm"
+      "Finished · 2d 16:43:37"
     ],
     [
       "6",
       "URM Group",
-      "12.6 nm"
+      "Finished · 2d 16:44:04"
     ]
   ],
   "irc": [
     [
       "1",
-      "Western Morning",
+      "BCI Origami",
       "Div 5"
     ],
     [
       "2",
-      "Disko Trooper (DH)",
-      "Div 5"
-    ],
-    [
-      "3",
       "Jupiter (DH)",
       "Div 5"
     ],
     [
+      "3",
+      "Western Morning",
+      "Div 5"
+    ],
+    [
       "4",
-      "Beautemps",
-      "Div 4"
+      "Smuggler",
+      "Div 1"
     ],
     [
       "5",
-      "BCI Origami",
+      "Disko Trooper (DH)",
       "Div 5"
     ]
   ],
@@ -75,18 +75,18 @@
     ],
     [
       "3",
+      "No Limit",
+      "1.517"
+    ],
+    [
+      "4",
       "Ichi Ban",
       "1.602"
     ],
     [
-      "4",
+      "5",
       "Alive",
       "1.581"
-    ],
-    [
-      "5",
-      "No Limit",
-      "1.517"
     ]
   ]
 }
