@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-28T16:06:08.134Z",
+    "checkedAt": "2026-12-28T20:59:05Z",
     "entries": [
+      {
+        "id": "unid-6289-wobbling-20261228-1450",
+        "date": "2026-12-28",
+        "headline": "UNUSUAL SIGNAL • Unidentified drifting music signal near 6289 kHz",
+        "summary": "A listener in western France reported a wobbling signal near 6289 kHz carrying music from 14:50 UTC on 28 December (1:50 am Sydney on 29 December), with sign-off at 15:13 UTC. The report does not identify the station or specify its mode. This was an overseas reception log, not a live or scheduled transmission; Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · dated firsthand reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175272.0.html"
+      },
       {
         "id": "wtf-radio-world-wide-6955-am-20261228-1438",
         "date": "2026-12-28",
@@ -10,6 +18,22 @@
         "summary": "A Pennsylvania listener heard the station identify itself at 14:38 UTC on 28 December (1:38 am Sydney on 29 December). A Cape Cod listener independently heard another identification at 14:49 and reported the transmission ended at 14:54. Australian reception is unconfirmed.",
         "sourceLabel": "HF Underground · corroborated firsthand reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175271.0.html"
+      },
+      {
+        "id": "atlantic-radio-6275-am-20261228-1358",
+        "date": "2026-12-28",
+        "headline": "PIRATE LOG • Atlantic Radio identified on 6275 kHz AM",
+        "summary": "A UK listener logged music at 13:58 UTC on 28 December (12:58 am Sydney on 29 December). Listeners in France and Ireland heard the Atlantic Radio identification at 14:45, with further music and identifications reported via a UK receiver. Australian reception is unconfirmed; this is a dated log, not a future schedule.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175267.0.html"
+      },
+      {
+        "id": "radio-zand-6321-usb-20261228-1255",
+        "date": "2026-12-28",
+        "headline": "PIRATE LOG • Radio Zand confirms 6321 kHz USB broadcast",
+        "summary": "A listener in south-west England reported rock music and occasional audio breaks at 12:55 UTC on 28 December (11:55 pm Sydney). Radio Zand’s forum account confirmed the station attribution at 13:03 UTC. The report establishes overseas reception only, with no Australian reception confirmed.",
+        "sourceLabel": "HF Underground · listener report and broadcaster confirmation",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175266.0.html"
       },
       {
         "id": "merseyland-alternative-radio-6262-5-am-20261228-1022",
@@ -34,30 +58,6 @@
         "summary": "Music was logged in western France at 07:56 UTC on 28 December (6:56 pm Sydney), with a station identification at 08:00. A Florida listener reported a carrier but could not hear intelligible audio. Australian reception is unconfirmed.",
         "sourceLabel": "HF Underground · dated firsthand reception report",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175253.0.html"
-      },
-      {
-        "id": "radio-europa-4890-am-20261228-0746",
-        "date": "2026-12-28",
-        "headline": "RECEPTION LOG • Radio Europa heard near 4890 kHz AM",
-        "summary": "A listener in western France reported music around 07:46 UTC on 28 December (6:46 pm Sydney) and an Europa identification at 07:53. A UK listener independently heard the station name at 09:23 UTC. This does not confirm a permanent frequency change or Australian reception.",
-        "sourceLabel": "HF Underground · dated firsthand reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175252.0.html"
-      },
-      {
-        "id": "6935-am-6938-interference-20261228",
-        "date": "2026-12-28",
-        "headline": "UNUSUAL SIGNAL • Nearby carrier disrupts a 6935 kHz AM music log",
-        "summary": "An HF Underground listener reported dance music at 01:30 UTC on 28 December (12:30 pm Sydney), then interference from a strong carrier near 6938 kHz on web receivers. The interference reportedly stopped at 03:05 UTC. The thread labels the music station Liquid Radio, but documents no heard station identification. An Ontario listener also logged dance music at 01:45; Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · dated listening and interference reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175246.0.html"
-      },
-      {
-        "id": "bandaid-radio-6945-usb-20261228-0102",
-        "date": "2026-12-28",
-        "headline": "PIRATE LOG • Bandaid Radio on 6945 kHz USB",
-        "summary": "Rock and pop music was reported from 01:02 UTC on 28 December (12:02 pm Sydney). A New Mexico listener heard the station name at 01:16; reports from Ohio and a California receiver corroborated reception. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175245.0.html"
       },
       {
         "id": "colombian-coast-guard-hf-guide-20261227",
