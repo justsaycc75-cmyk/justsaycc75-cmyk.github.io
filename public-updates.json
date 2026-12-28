@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-28T09:59:05.641Z",
+    "checkedAt": "2026-12-28T16:06:08.134Z",
     "entries": [
+      {
+        "id": "wtf-radio-world-wide-6955-am-20261228-1438",
+        "date": "2026-12-28",
+        "headline": "PIRATE LOG • WTF Radio World Wide on 6955 kHz AM",
+        "summary": "A Pennsylvania listener heard the station identify itself at 14:38 UTC on 28 December (1:38 am Sydney on 29 December). A Cape Cod listener independently heard another identification at 14:49 and reported the transmission ended at 14:54. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175271.0.html"
+      },
+      {
+        "id": "merseyland-alternative-radio-6262-5-am-20261228-1022",
+        "date": "2026-12-28",
+        "headline": "RECEPTION LOG • Merseyland Alternative Radio near 6262.5 kHz AM",
+        "summary": "A western France listener logged music at 10:22 UTC on 28 December (9:22 pm Sydney) and heard an M.A.R. identification a minute later. A UK listener also heard music on the frequency at 11:16 UTC. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175259.0.html"
+      },
       {
         "id": "am-softrock-5955-am-20261228-0802",
         "date": "2026-12-28",
@@ -28,14 +44,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175252.0.html"
       },
       {
-        "id": "radio-delta-int-5980-am-20261228-0729",
-        "date": "2026-12-28",
-        "headline": "RECEPTION LOG • Radio Delta International on 5980 kHz AM",
-        "summary": "A listener in western France reported a strong music signal from 07:29 UTC on 28 December (6:29 pm Sydney), followed by a station identification at 07:36. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · dated firsthand reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175251.0.html"
-      },
-      {
         "id": "6935-am-6938-interference-20261228",
         "date": "2026-12-28",
         "headline": "UNUSUAL SIGNAL • Nearby carrier disrupts a 6935 kHz AM music log",
@@ -58,14 +66,6 @@
         "summary": "In a guide published on 27 December, Don Moore describes Spanish weather reports and vessel check-ins on 8250 kHz USB from Buenaventura and 8210.5 kHz USB from San Andrés. His supporting recordings date from 2022–2026, including Pennsylvania reception in October 2026. He warns that broadcast times vary. This is a monitoring guide, not a new exercise announcement, live transmission or Australian reception report.",
         "sourceLabel": "SWLing Post · Don Moore’s dated monitoring guide",
         "sourceUrl": "https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/"
-      },
-      {
-        "id": "copycat-radio-6955-usb-20261227-2345",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • CopyCat Radio on 6955 kHz USB",
-        "summary": "A listener in Washington State reported classic rock from 23:45 UTC on 27 December (10:45 am Sydney on 28 December), including a Morse ID and slow-scan television image at 23:59. An Idaho report confirmed another identification after midnight UTC. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175243.0.html"
       },
       {
         "id": "route-66-northam-6965-usb-20261226",
