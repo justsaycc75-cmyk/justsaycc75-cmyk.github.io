@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-27T20:57:15Z",
+    "checkedAt": "2026-12-28T03:58:13.415Z",
     "entries": [
+      {
+        "id": "bandaid-radio-6945-usb-20261228-0102",
+        "date": "2026-12-28",
+        "headline": "PIRATE LOG • Bandaid Radio on 6945 kHz USB",
+        "summary": "Rock and pop music was reported from 01:02 UTC on 28 December (12:02 pm Sydney). A New Mexico listener heard the station name at 01:16; reports from Ohio and a California receiver corroborated reception. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175245.0.html"
+      },
+      {
+        "id": "copycat-radio-6955-usb-20261227-2345",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • CopyCat Radio on 6955 kHz USB",
+        "summary": "A listener in Washington State reported classic rock from 23:45 UTC on 27 December (10:45 am Sydney on 28 December), including a Morse ID and slow-scan television image at 23:59. An Idaho report confirmed another identification after midnight UTC. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175243.0.html"
+      },
+      {
+        "id": "radio-free-euphonia-6955-am-20261227-2151",
+        "date": "2026-12-27",
+        "headline": "PIRATE LOG • Radio Free Euphonia on 6955 kHz AM",
+        "summary": "An Ontario listener heard music and a station identification at 21:51 UTC on 27 December (8:51 am Sydney on 28 December). Reports from Maryland, Massachusetts and New York corroborated reception. Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · corroborated reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175237.0.html"
+      },
       {
         "id": "blue-ridge-radio-6935-usb-20261227-2045",
         "date": "2026-12-27",
@@ -44,30 +68,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175223.0.html"
       },
       {
-        "id": "ruquiradio-6310-am-20261227-1615",
-        "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • RuquiRadioAM on 6310 kHz AM",
-        "summary": "The broadcaster announced its transmission from Spain on 27 December. A listener in western France reported faint music at 16:15 UTC (3:15 am Sydney on 28 December) and weak audio again at 16:30. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · broadcaster announcement and reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175219.0.html"
-      },
-      {
-        "id": "radio-pirana-6255-am-20261227-1555",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Radio Pirana International on 6255 kHz AM",
-        "summary": "A French listener reported a station identification at 15:55 UTC on 27 December (2:55 am Sydney on 28 December). Another listener heard music and identification at 15:58 via a UK receiver. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175216.0.html"
-      },
-      {
-        "id": "contikenzo-5920-am-20261227-1122",
-        "date": "2026-12-27",
-        "headline": "SHORTWAVE LOG • Contikenzo on 5920 kHz AM",
-        "summary": "A UK listener heard music at 11:22 UTC (10:22 pm Sydney) and the station identification a minute later. Further reports came from the UK and western France. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175205.0.html"
-      },
-      {
         "id": "route-66-northam-6965-usb-20261226",
         "date": "2026-12-26",
         "headline": "AUSTRALIAN RECEPTION • Route 66 Radio reported in Western Australia",
@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-28T01:01:34.386Z",
+    "checkedAt": "2026-12-28T03:58:13.415Z",
     "entries": [
+      {
+        "id": "vietjet-australia-first-737-domestic-launch-20261228",
+        "date": "2026-12-28",
+        "headline": "BRISBANE AIRPORT • VietJet Australia prepares for domestic launch",
+        "summary": "The airline’s first Australian Boeing 737 MAX 8 reached Brisbane on Christmas Eve. The Guardian reported on 28 December that another aircraft is expected in January, with regulatory clearance still outstanding.",
+        "sourceLabel": "The Guardian · airline interview, 28 December",
+        "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HS-VZC_@_KKC,_2026-09-02.jpg/1280px-HS-VZC_@_KKC,_2026-09-02.jpg",
+          "alt": "Thai Vietjet Air Boeing 737 MAX 8 on the ground",
+          "caption": "A Thai Vietjet Air Boeing 737 MAX 8 at Khon Kaen Airport, Thailand, 2 September 2026. Illustrates the aircraft type and brand; not the Australian aircraft. Resized and displayed cropped.",
+          "credit": "Alec Wilson / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HS-VZC_@_KKC,_2026-09-02.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "jetstar-seoul-sydney-wing-fault-20261228",
         "date": "2026-12-28",
@@ -254,14 +271,6 @@
         "summary": "In its 6 pm Sydney update on 18 December, Qantas said National Jet Systems pilots planned industrial action from 20 to 27 December. Airbus A220 flights remain scheduled, but some may face delays, changes or cancellations. Qantas says other aircraft types are not affected and lists flexible options for eligible bookings.",
         "sourceLabel": "Qantas · travel advice and eligible flight numbers",
         "sourceUrl": "https://www.qantas.com/en-au/travel-information/updates"
-      },
-      {
-        "id": "airservices-townsville-runway-extension-h177-20261218",
-        "date": "2026-12-18",
-        "headline": "TOWNSVILLE AIRPORT • Airservices posts runway works notice",
-        "summary": "Airservices Australia published a notice on 18 December covering operating restrictions during the runway extension at Townsville Airport. The notice takes effect on 23 December and does not list an end date.",
-        "sourceLabel": "Airservices Australia · H177/26 in the 2026 supplement register",
-        "sourceUrl": "https://www.airservicesaustralia.com/aip/aip.asp?pg=50"
       }
     ]
   }
