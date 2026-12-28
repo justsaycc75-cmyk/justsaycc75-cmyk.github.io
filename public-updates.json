@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-28T03:58:13.415Z",
+    "checkedAt": "2026-12-28T07:01:51Z",
     "entries": [
+      {
+        "id": "6935-am-6938-interference-20261228",
+        "date": "2026-12-28",
+        "headline": "UNUSUAL SIGNAL • Nearby carrier disrupts a 6935 kHz AM music log",
+        "summary": "An HF Underground listener reported dance music at 01:30 UTC on 28 December (12:30 pm Sydney), then interference from a strong carrier near 6938 kHz on web receivers. The interference reportedly stopped at 03:05 UTC. The thread labels the music station Liquid Radio, but documents no heard station identification. An Ontario listener also logged dance music at 01:45; Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · dated listening and interference reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175246.0.html"
+      },
       {
         "id": "bandaid-radio-6945-usb-20261228-0102",
         "date": "2026-12-28",
@@ -10,6 +18,14 @@
         "summary": "Rock and pop music was reported from 01:02 UTC on 28 December (12:02 pm Sydney). A New Mexico listener heard the station name at 01:16; reports from Ohio and a California receiver corroborated reception. Australian reception is unconfirmed.",
         "sourceLabel": "HF Underground · corroborated reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175245.0.html"
+      },
+      {
+        "id": "colombian-coast-guard-hf-guide-20261227",
+        "date": "2026-12-27",
+        "headline": "MILITARY HF • Colombian Coast Guard listening guide covers two USB channels",
+        "summary": "In a guide published on 27 December, Don Moore describes Spanish weather reports and vessel check-ins on 8250 kHz USB from Buenaventura and 8210.5 kHz USB from San Andrés. His supporting recordings date from 2022–2026, including Pennsylvania reception in October 2026. He warns that broadcast times vary. This is a monitoring guide, not a new exercise announcement, live transmission or Australian reception report.",
+        "sourceLabel": "SWLing Post · Don Moore’s dated monitoring guide",
+        "sourceUrl": "https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/"
       },
       {
         "id": "copycat-radio-6955-usb-20261227-2345",
@@ -50,22 +66,6 @@
         "summary": "North American listeners reported music, comedy and repeated WPIG identifications after 19:17 UTC on 27 December (6:17 am Sydney on 28 December). An Ontario listener recorded the host thanking WDOG for the relay at 20:25. Australian reception is unconfirmed; this report does not establish a future broadcast schedule.",
         "sourceLabel": "HF Underground · corroborated reception reports",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175233.0.html"
-      },
-      {
-        "id": "kim-petras-radio-6935-am-20261227-1740",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Kim Petras Radio on 6935 kHz AM",
-        "summary": "Listeners in the US and Ontario reported a pop music programme from about 17:40 UTC on 27 December (4:40 am Sydney on 28 December). Station identification was heard at 17:46, with sign-off around 18:28. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175228.0.html"
-      },
-      {
-        "id": "radio-crocket-6200-am-20261227-1658",
-        "date": "2026-12-27",
-        "headline": "PIRATE LOG • Radio Crocket on 6200 kHz AM",
-        "summary": "An Austrian listener reported a station identification and Dutch music at 16:58 UTC on 27 December (3:58 am Sydney on 28 December). UK and Finnish reception reports corroborated the identification. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175223.0.html"
       },
       {
         "id": "route-66-northam-6965-usb-20261226",
