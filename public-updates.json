@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-28T03:58:13.415Z",
+    "checkedAt": "2026-12-28T07:08:46.478Z",
     "entries": [
+      {
+        "id": "airnorth-engineers-industrial-action-20261228",
+        "date": "2026-12-28",
+        "headline": "DARWIN AIRPORT • Airnorth cancellations follow engineers’ industrial action",
+        "summary": "Airnorth confirmed in a 27 December travel notice that some engineers were taking protected industrial action. The Courier-Mail reported that Monday’s Darwin flights to Gove and Milingimbi were cancelled. Airnorth says affected customers may change bookings without a fee or receive a full refund; the end date of the disruption is not confirmed.",
+        "sourceLabel": "Courier-Mail · 28 December report; airline notice confirmed",
+        "sourceUrl": "https://www.couriermail.com.au/news/airnorth-apologise-for-flight-cancellations-after-engineers-go-on-strike/news-story/51a3e1d39a93481b1241331b68aef545",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Airnorth_Embraer_E170LR_%28VH-SWO%29_at_DRW%2C_2026-09-21.jpg/1280px-Airnorth_Embraer_E170LR_%28VH-SWO%29_at_DRW%2C_2026-09-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "alt": "An Airnorth Embraer E170 parked at Darwin International Airport",
+          "caption": "Airnorth Embraer E170 at Darwin, 21 September 2026 (archive photo; not a cancelled flight).",
+          "credit": "DaHuzyBru / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airnorth_Embraer_E170LR_(VH-SWO)_at_DRW,_2026-09-21.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "vietjet-australia-first-737-domestic-launch-20261228",
         "date": "2026-12-28",
@@ -263,14 +280,6 @@
         "summary": "The ATSB says a Bell 212 helicopter and a Sling 2 training aircraft passed about nine metres apart horizontally and 80 feet vertically at Moorabbin in November 2025. Both crews continued their approaches. The 18 December interim report sets out the evidence so far, not findings about cause.",
         "sourceLabel": "ATSB · Moorabbin interim report",
         "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2025-070"
-      },
-      {
-        "id": "qantaslink-a220-industrial-action-20261218",
-        "date": "2026-12-18",
-        "headline": "QANTASLINK • Airline updates advice on planned A220 pilot action",
-        "summary": "In its 6 pm Sydney update on 18 December, Qantas said National Jet Systems pilots planned industrial action from 20 to 27 December. Airbus A220 flights remain scheduled, but some may face delays, changes or cancellations. Qantas says other aircraft types are not affected and lists flexible options for eligible bookings.",
-        "sourceLabel": "Qantas · travel advice and eligible flight numbers",
-        "sourceUrl": "https://www.qantas.com/en-au/travel-information/updates"
       }
     ]
   }
