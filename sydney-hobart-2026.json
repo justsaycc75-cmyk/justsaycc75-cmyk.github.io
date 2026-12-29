@@ -1,8 +1,8 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-29T11:30:00+11:00",
+  "snapshotAt": "2026-12-29T15:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December. The first six yachts have finished, with Ichi Ban edging URM Group by 27 seconds for fifth. BCI Origami leads provisional IRC overall and Moneypenny leads provisional Division 0 at the 11:30 am Sydney snapshot on 29 December. Both handicap contests remain provisional.",
+  "summary": "Tribeca LOYAL won line honours at 6:46:28 pm Sydney time (8:46:28 pm NZ) on 28 December. The top six line finishers are unchanged. BCI Origami continues to lead projected IRC overall, with Min River and Verite moving into fourth and fifth. Moneypenny remains first in Division 0 at the 3:40 pm Sydney snapshot on 29 December. Both handicap contests remain provisional.",
   "line": [
     [
       "1",
@@ -53,13 +53,13 @@
     ],
     [
       "4",
-      "Beautemps",
+      "Min River (DH)",
       "Div 4"
     ],
     [
       "5",
-      "BACK 2 BLACK",
-      "Div 2"
+      "Verite (DH)",
+      "Div 5"
     ]
   ],
   "division0": [
