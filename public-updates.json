@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-29T04:01:25.702Z",
+    "checkedAt": "2026-12-29T06:57:47Z",
     "entries": [
       {
         "id": "skookum-radio-6930-usb-20261229-0303",
@@ -60,20 +60,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175266.0.html"
       },
       {
-        "id": "merseyland-alternative-radio-6262-5-am-20261228-1022",
-        "date": "2026-12-28",
-        "headline": "RECEPTION LOG • Merseyland Alternative Radio near 6262.5 kHz AM",
-        "summary": "A western France listener logged music at 10:22 UTC on 28 December (9:22 pm Sydney) and heard an M.A.R. identification a minute later. A UK listener also heard music on the frequency at 11:16 UTC. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175259.0.html"
-      },
-      {
         "id": "colombian-coast-guard-hf-guide-20261227",
         "date": "2026-12-27",
         "headline": "MILITARY HF • Colombian Coast Guard listening guide covers two USB channels",
         "summary": "In a guide published on 27 December, Don Moore describes Spanish weather reports and vessel check-ins on 8250 kHz USB from Buenaventura and 8210.5 kHz USB from San Andrés. His supporting recordings date from 2022–2026, including Pennsylvania reception in October 2026. He warns that broadcast times vary. This is a monitoring guide, not a new exercise announcement, live transmission or Australian reception report.",
         "sourceLabel": "SWLing Post · Don Moore’s dated monitoring guide",
         "sourceUrl": "https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/"
+      },
+      {
+        "id": "arirang-9090-transmitter-unresolved-20261227",
+        "date": "2026-12-27",
+        "headline": "UNUSUAL BROADCAST • Arirang report leaves 9090 kHz transmitter unresolved",
+        "summary": "A 27 December Shortwave Central report describes mainly English-language Arirang programming on 9090 kHz. It says the transmitter country, site, power, target audience and official launch date remain undisclosed, and does not classify the relay as clandestine. The page does not specify mode. This is a dated report, not confirmation of a live transmission or Australian reception.",
+        "sourceLabel": "Shortwave Central · dated report on unresolved relay",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/arirang-radio-broadcast-on-9090-khz.html"
       },
       {
         "id": "route-66-northam-6965-usb-20261226",
