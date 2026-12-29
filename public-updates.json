@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-29T01:04:22.178Z",
+    "checkedAt": "2026-12-29T04:01:25.702Z",
     "entries": [
+      {
+        "id": "skookum-radio-6930-usb-20261229-0303",
+        "date": "2026-12-29",
+        "headline": "PIRATE LOG • Skookum Radio reported on 6930 kHz USB",
+        "summary": "An Ontario listener heard music at 03:03 UTC on 29 December (2:03 pm Sydney). A second listener using a northern Utah receiver reported a female station identification and slow-scan television image at 03:40 UTC, followed by sign-off. No Australian reception was confirmed; this is a separate log from the unidentified signal earlier that night.",
+        "sourceLabel": "HF Underground · firsthand reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175291.0.html"
+      },
       {
         "id": "unid-6930-usb-20261228-2325",
         "date": "2026-12-28",
@@ -90,20 +98,29 @@
         "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Saturday in Sydney), measured on 7235.002 kHz and attributed to Taiwan. The report does not specify mode for this entry. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
         "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
         "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
-      },
-      {
-        "id": "raaf-kirkwood-hf-skills-retirement-20261211",
-        "date": "2026-12-11",
-        "headline": "MILITARY HF • RAAF veteran reflects on radio skills before retirement",
-        "summary": "In an 11 December profile, Air Force News says Wing Commander Bill Kirkwood, its last air electronics officer, will retire in January 2027. The former radio communications instructor describes the importance of understanding ionospheric conditions when using HF across oceans. This is an Australian service-history report; it announces no frequencies, modes or listening schedule.",
-        "sourceLabel": "Royal Australian Air Force · official Air Force News",
-        "sourceUrl": "https://news.defence.gov.au/airforce/community/2026-12-11/end-era"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-28T21:59:06.480Z",
+    "checkedAt": "2026-12-29T04:01:25.702Z",
     "entries": [
+      {
+        "id": "qantas-sydney-las-vegas-inaugural-20261229",
+        "date": "2026-12-29",
+        "headline": "SYDNEY AIRPORT • First scheduled nonstop Las Vegas flight due tonight",
+        "summary": "Qantas plans to start its Sydney–Las Vegas route on 29 December, with QF55 scheduled to leave at 9 pm AEDT. The Boeing 787 Dreamliner service is planned three times weekly until 12 March 2027, taking roughly 13 hours 55 minutes outbound. The launch is timed for the US convention season and NRL season opener; departure has not yet been confirmed.",
+        "sourceLabel": "Ticker · 29 December report; Qantas and Las Vegas airport launch announcement confirmed",
+        "sourceUrl": "https://tickernews.co/qantas-vegas-flight-takes-off-without-a-u-s-stop/",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg/1280px-Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg",
+          "alt": "Qantas Boeing 787-9 Dreamliner landing at Sydney Airport",
+          "caption": "Qantas Dreamliner at Sydney, 16 April 2024; archive illustration, not a photo of the inaugural flight. Resized and displayed cropped. File: Qantas (VH-ZNL) Boeing 787-9 Dreamliner landing at Sydney Airport.jpg.",
+          "credit": "Robert Myers / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qantas_(VH-ZNL)_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg",
+          "license": "CC BY-SA 3.0 AU",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+        }
+      },
       {
         "id": "airnorth-engineers-industrial-action-20261228",
         "date": "2026-12-28",
@@ -272,14 +289,6 @@
           "license": "CC BY-SA 3.0 AU",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
         }
-      },
-      {
-        "id": "atsb-moorabbin-bell-sling-interim-20261218",
-        "date": "2026-12-18",
-        "headline": "MOORABBIN AIRPORT • ATSB issues interim report on near collision",
-        "summary": "The ATSB says a Bell 212 helicopter and a Sling 2 training aircraft passed about nine metres apart horizontally and 80 feet vertically at Moorabbin in November 2025. Both crews continued their approaches. The 18 December interim report sets out the evidence so far, not findings about cause.",
-        "sourceLabel": "ATSB · Moorabbin interim report",
-        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2025-070"
       }
     ]
   }
