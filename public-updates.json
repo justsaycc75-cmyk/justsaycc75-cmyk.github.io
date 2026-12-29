@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-29T10:02:42.720Z",
+    "checkedAt": "2026-12-29T13:00:42.507Z",
     "entries": [
+      {
+        "id": "texas-radio-shortwave-new-year-20261229",
+        "date": "2026-12-29",
+        "headline": "SCHEDULE • Texas Radio Shortwave announces New Year’s Eve broadcast",
+        "summary": "A schedule published on 29 December lists a two-hour special on 3975 kHz from 20:00 to 22:00 UTC on 31 December (7–9 am Sydney on 1 January). It is planned via Shortwave Radio Gold in Germany and aimed at Europe. This is an announced programme, not confirmed reception in Australia.",
+        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-texas.html"
+      },
       {
         "id": "europa24-6150-20261229-0815",
         "date": "2026-12-29",
@@ -52,14 +60,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175272.0.html"
       },
       {
-        "id": "wtf-radio-world-wide-6955-am-20261228-1438",
-        "date": "2026-12-28",
-        "headline": "PIRATE LOG • WTF Radio World Wide on 6955 kHz AM",
-        "summary": "A Pennsylvania listener heard the station identify itself at 14:38 UTC on 28 December (1:38 am Sydney on 29 December). A Cape Cod listener independently heard another identification at 14:49 and reported the transmission ended at 14:54. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175271.0.html"
-      },
-      {
         "id": "colombian-coast-guard-hf-guide-20261227",
         "date": "2026-12-27",
         "headline": "MILITARY HF • Colombian Coast Guard listening guide covers two USB channels",
@@ -102,15 +102,15 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-29T04:01:25.702Z",
+    "checkedAt": "2026-12-29T13:00:42.507Z",
     "entries": [
       {
         "id": "qantas-sydney-las-vegas-inaugural-20261229",
         "date": "2026-12-29",
-        "headline": "SYDNEY AIRPORT • First scheduled nonstop Las Vegas flight due tonight",
-        "summary": "Qantas plans to start its Sydney–Las Vegas route on 29 December, with QF55 scheduled to leave at 9 pm AEDT. The Boeing 787 Dreamliner service is planned three times weekly until 12 March 2027, taking roughly 13 hours 55 minutes outbound. The launch is timed for the US convention season and NRL season opener; departure has not yet been confirmed.",
-        "sourceLabel": "Ticker · 29 December report; Qantas and Las Vegas airport launch announcement confirmed",
-        "sourceUrl": "https://tickernews.co/qantas-vegas-flight-takes-off-without-a-u-s-stop/",
+        "headline": "SYDNEY AIRPORT • Qantas inaugural nonstop Las Vegas flight departs",
+        "summary": "Sydney Airport confirmed QF55 departed for Las Vegas at 8:59 pm AEDT on 29 December, one minute before its scheduled departure. The inaugural Boeing 787 Dreamliner flight launches a seasonal service three times weekly until 12 March 2027, with a scheduled outbound journey of 13 hours 55 minutes. The airline also announced an NRL partnership and four team-themed charters.",
+        "sourceLabel": "AeroTime · 29 December report; Sydney Airport confirmed departure at 20:59",
+        "sourceUrl": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership",
         "photo": {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg/1280px-Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg",
           "alt": "Qantas Boeing 787-9 Dreamliner landing at Sydney Airport",
