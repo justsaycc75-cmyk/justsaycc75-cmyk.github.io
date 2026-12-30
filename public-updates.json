@@ -1,8 +1,32 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-30T16:03:02.803Z",
+    "checkedAt": "2026-12-30T21:03:50Z",
     "entries": [
+      {
+        "id": "odyssee-6115-usb-20261230-1744",
+        "date": "2026-12-30",
+        "headline": "EUROPEAN PIRATE LOG • Odyssée identified on 6115 kHz USB",
+        "summary": "A western France listener reported very weak reception at 17:44 UTC on 30 December (4:44 am Sydney on 31 December), then logged station identifications at 17:50 and 17:57. The report also used distant SDR receivers; local reception remained near the noise. This is a historical listening log, not a schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · Ray Lalleu’s dated reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175356.0.html"
+      },
+      {
+        "id": "etherfreak-6295-am-20261230-1613",
+        "date": "2026-12-30",
+        "headline": "EUROPEAN PIRATE LOG • Radio Etherfreak heard near 6295 kHz AM",
+        "summary": "A listener in western France logged a weak signal on 6295.06 kHz at 16:13 UTC on 30 December (3:13 am Sydney on 31 December). A station-identification jingle followed at 16:24 UTC, with sign-off at 16:28. Local noise affected reception. This is a dated overseas report; Australian reception is unconfirmed.",
+        "sourceLabel": "HF Underground · firsthand French reception report",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175354.0.html"
+      },
+      {
+        "id": "kim-petras-radio-6925-usb-20261230-1300",
+        "date": "2026-12-30",
+        "headline": "PIRATE LOG • Kim Petras Radio identified on 6925 kHz USB",
+        "summary": "An Ontario listener logged music at 13:00 UTC on 30 December (midnight Sydney on 31 December) and an identification at 13:07, with further IDs later. Other listeners and US-based remote receivers corroborated the broadcast; several reported sign-off around 13:48–13:49 UTC. These are historical North American reception reports, not evidence of Australian reception.",
+        "sourceLabel": "HF Underground · corroborated listener and remote-receiver logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175340.0.html"
+      },
       {
         "id": "2026-12-30-liquid-radio-6955-am",
         "date": "2026-12-30",
@@ -20,14 +44,6 @@
         "sourceUrl": "https://www.dvidshub.net/news/582208/105th-airmen-participate-hf-radio-competition"
       },
       {
-        "id": "radio-crocket-6200-am-20261229-1708",
-        "date": "2026-12-29",
-        "headline": "EUROPEAN PIRATE LOG • Radio Kroket tentatively named near 6200 kHz AM",
-        "summary": "A western France listener logged music on 6200.03 kHz at 17:08 UTC on 29 December (4:08 am Sydney on 30 December), with Dutch and English identifications and sign-off at 17:56 UTC. The thread was later retitled Radio Kroket after discussion of the Dutch spelling; the original listener still expresses uncertainty. Central England reception was also reported. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · firsthand French and English reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175319.0.html"
-      },
-      {
         "id": "radio-free-euphonia-6965-6935-am-20261229-1414",
         "date": "2026-12-29",
         "headline": "PIRATE LOG • Radio Free Euphonia changes frequency mid-broadcast",
@@ -36,28 +52,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175312.0.html"
       },
       {
-        "id": "delta48-markies-6235-am-20261229-1331",
-        "date": "2026-12-29",
-        "headline": "EUROPEAN PIRATE LOG • Delta 48 and Markies heard on 6235 kHz AM",
-        "summary": "A UK listener logged Radio Delta 48 at 13:31 UTC on 29 December (12:31 am Sydney on 30 December), then reported a change to Markies around 14:00 UTC. A Dublin listener heard a Markies identification at 14:39 UTC. These are historical European reception reports; no Australian reception was confirmed.",
-        "sourceLabel": "HF Underground · firsthand UK and Irish reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175311.0.html"
-      },
-      {
         "id": "texas-radio-shortwave-new-year-20261229",
         "date": "2026-12-29",
         "headline": "SCHEDULE • Texas Radio Shortwave announces New Year’s Eve broadcast",
         "summary": "A schedule published on 29 December lists a two-hour special on 3975 kHz from 20:00 to 22:00 UTC on 31 December (7–9 am Sydney on 1 January). It is planned via Shortwave Radio Gold in Germany and aimed at Europe. This is an announced programme, not confirmed reception in Australia.",
         "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
         "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-texas.html"
-      },
-      {
-        "id": "skookum-radio-6930-usb-20261229-0303",
-        "date": "2026-12-29",
-        "headline": "PIRATE LOG • Skookum Radio reported on 6930 kHz USB",
-        "summary": "An Ontario listener heard music at 03:03 UTC on 29 December (2:03 pm Sydney). A second listener using a northern Utah receiver reported a female station identification and slow-scan television image at 03:40 UTC, followed by sign-off. No Australian reception was confirmed; this is a separate log from the unidentified signal earlier that night.",
-        "sourceLabel": "HF Underground · firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175291.0.html"
       },
       {
         "id": "colombian-coast-guard-hf-guide-20261227",
