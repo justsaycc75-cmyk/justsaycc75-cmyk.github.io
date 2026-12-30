@@ -125,6 +125,19 @@
       {battingTeamId:23,numberOfWicketsFallen:10,runsScored:273}
     ]
   };
+  // Cricket Australia confirms the Melbourne draw and reports that play was called off at 5 pm AEDT:
+  // https://www.cricket.com.au/news/4629240/match-report-australia-v-new-zealand-day-five-mcg-boxing-day-test-series-stats-highlights-latest-news
+  const melbourneResult={
+    id:40200,name:'3rd Test',startDateTime:'2026-12-25T23:30:00Z',completedAt:'2026-12-30T06:00:00Z',
+    isCompleted:true,resultText:'Match drawn',venue:{name:'MCG'},
+    homeTeam:{id:23,name:'Australia Men',shortName:'AUS'},awayTeam:{id:25,name:'New Zealand Men',shortName:'NZ'},
+    innings:[
+      {battingTeamId:23,numberOfWicketsFallen:10,runsScored:228},
+      {battingTeamId:25,numberOfWicketsFallen:10,runsScored:374},
+      {battingTeamId:23,numberOfWicketsFallen:10,runsScored:346},
+      {battingTeamId:25,numberOfWicketsFallen:1,runsScored:27}
+    ]
+  };
   const cricketUrl=f=>'https://www.cricket.com.au/matches/CA:'+encodeURIComponent(f.id);
   function cricketScore(f,t){
     const innings=(f.innings||[]).filter(i=>Number(i.battingTeamId)===Number(t.id));
@@ -136,7 +149,14 @@
       const now=Date.now(),year=new Date(now).getUTCFullYear();
       const list='fixtures/yearfilter?teamId=23&isWomenMatch=false&year='+year+'&limit=25&isInningInclude=true&jsconfig=eccn%3Atrue&format=json';
       const scorecard=id=>cricketJson('views/scorecard?fixtureId='+encodeURIComponent(id)+'&jsconfig=eccn%3Atrue&format=json');
-      const currentRequest=cricketJson(list+'&isCompleted=false');
+      const currentRequest=cricketJson(list+'&isCompleted=false').then(async data=>{
+        // In December the next confirmed fixture may fall in the next calendar year.
+        if(Array.isArray(data.fixtures)&&!data.fixtures.length&&new Date(now).getUTCMonth()===11){
+          const next=await cricketJson(list.replace('year='+year+'&','year='+(year+1)+'&')+'&isCompleted=false').catch(()=>null);
+          if(Array.isArray(next?.fixtures))return next;
+        }
+        return data;
+      });
       const finishedRequest=completedCache&&now-completedCache.at<60000?Promise.resolve(completedCache.data):cricketJson(list+'&isCompleted=true').then(data=>{if(Array.isArray(data.fixtures))completedCache={at:now,data};return data;}).catch(()=>completedCache?.data);
       const [data,results]=await Promise.all([currentRequest,finishedRequest]);
       if(!Array.isArray(data.fixtures))throw Error('Invalid cricket fixtures');
@@ -152,13 +172,17 @@
       const adelaideOfficial=adelaide?.isCompleted&&rules?.finishTime(
         [adelaide.actualEndDateTime,adelaide.completedAt,adelaide.completedDateTime,adelaide.resultDateTime],cricketStart(adelaide),now);
       if(now>=Date.parse(adelaideResult.completedAt)&&!Number.isFinite(adelaideOfficial))fixtures.set(adelaideKey,adelaideResult);
+      const melbourneKey=String(melbourneResult.id),melbourne=fixtures.get(melbourneKey);
+      const melbourneOfficial=melbourne?.isCompleted&&rules?.finishTime(
+        [melbourne.actualEndDateTime,melbourne.completedAt,melbourne.completedDateTime,melbourne.resultDateTime],cricketStart(melbourne),now);
+      if(now>=Date.parse(melbourneResult.completedAt)&&!Number.isFinite(melbourneOfficial))fixtures.set(melbourneKey,melbourneResult);
       const all=[...fixtures.values()];
       all.filter(inPlay).forEach(f=>cricketSeenLive.add(String(f.id)));
       const current=all.filter(f=>cricketEligible(f,now)&&!f.isCompleted).sort((a,b)=>Number(inPlay(b))-Number(inPlay(a))||cricketStart(a)-cricketStart(b));
       const finals=all.filter(f=>validCricket(f)&&recentCricket(f,now)).sort((a,b)=>finalAt(b,now)-finalAt(a,now));
       const fixture=current.find(inPlay)||finals[0]||current[0];
       if(!fixture){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
-      const detail=fixture===perthResult||fixture===adelaideResult?null:await scorecard(fixture.id).catch(()=>null);
+      const detail=fixture===perthResult||fixture===adelaideResult||fixture===melbourneResult?null:await scorecard(fixture.id).catch(()=>null);
       const f=detail?.fixture&&String(detail.fixture.id)===String(fixture.id)?detail.fixture:fixture;
       if(!f.homeTeam||!f.awayTeam)throw Error('Invalid cricket scorecard');
       if(!cricketEligible(f,now)){cricketTarget.hidden=true;cricketTarget.innerHTML='';cricketLast=null;return;}
@@ -168,7 +192,7 @@
       const state=live?'in':active?'paused':final?'post':'pre';
       const team=t=>({team:{displayName:t.name,abbreviation:t.shortName},score:cricketScore(f,t)});
       const info=active||final?(f.resultText||f.gameStatus||(final?'Final result':'Match in progress')):localDate(f.startDateTime)+' Sydney';
-      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):final?'FINAL':'UPCOMING')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active&&!final)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active&&!final)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">'+(f===adelaideResult?'ICC-confirmed result · first reported final 7:12 pm Sydney · ':'Cricket Australia · ')+'checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
+      cricketTarget.innerHTML='<article data-game-id="'+esc(f.id)+'" data-sport-state="'+state+'" data-sport-start="'+Date.parse(f.startDateTime)+'"><div class="live-game-badge '+(live?'is-live':'')+'">CRICKET · '+esc(f.name)+' · '+(live?'● LIVE':active?esc(f.gameStatus||'PAUSED'):final?'FINAL':'UPCOMING')+'</div><div class="live-game-teams">'+teamCard(team(f.awayTeam),'cricket',!active&&!final)+'<span class="live-game-versus" aria-hidden="true">v</span>'+teamCard(team(f.homeTeam),'cricket',!active&&!final)+'</div><div class="live-game-clock">'+esc(info)+'</div><p class="live-game-venue">'+esc(f.venue?.name||'')+'</p>'+link(cricketUrl(f),'Official scorecard & commentary')+'<p class="live-game-empty">'+(f===adelaideResult?'ICC-confirmed result · first reported final 7:12 pm Sydney · ':f===melbourneResult?'Cricket Australia · play called off 5 pm Sydney · ':'Cricket Australia · ')+'checked '+esc(new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}).format(now))+' Sydney · refreshes every 30 seconds</p></article>';
     }catch(error){
       if(cricketLast&&cricketEligible(cricketLast,Date.now())){cricketTarget.hidden=false;markStale(cricketTarget,'CRICKET');if(!cricketTarget.querySelector('.live-game-stale'))cricketTarget.insertAdjacentHTML('beforeend','<p class="live-game-stale">Cricket update delayed. Displayed scores are the last successful check, not confirmed current.</p>');}
       else {cricketTarget.hidden=false;cricketTarget.innerHTML='<div class="live-game-badge">AUSTRALIA CRICKET · UPDATE UNAVAILABLE</div><p class="live-game-empty">Current match status could not be checked.</p>'+link(CRICKET_SCHEDULE,'Official cricket fixtures & scores');}
