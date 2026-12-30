@@ -1,40 +1,44 @@
 {
-  "updatedAt": "2026-12-29T19:03:07.303Z",
-  "headline": "Wall Street slips as rising yields reverse gold’s rebound",
+  "updatedAt": "2026-12-30T07:02:29.915Z",
+  "headline": "ASX’s seven-day rally ends as US technology shares slide",
   "paragraphs": [
-    "Australian shares finished Tuesday 29 December strongly, extending their winning streak to seven sessions. The ASX 200 closed at 9,078.00, up 51.10 points (0.57%). Ten of its 11 sectors rose, with banks, technology and consumer shares helping offset weakness in major miners. The Australian cash market has not yet opened for Wednesday.",
-    "US markets are still trading on Tuesday 29 December. Reuters reported at 3:45 am Sydney time that the Dow was at 50,419.30 (−0.12%), the S&P 500 at 7,398.94 (−0.27%) and Nasdaq Composite at 25,033.00 (−0.23%). US 10-year Treasury yields climbed above 5%, making investors more wary of expensive technology shares. Chip export restrictions and geopolitical uncertainty contributed to the cautious tone. These are intraday cash-market figures, not closing levels.",
-    "The Australian dollar’s latest RBA reference rate remains 65.10 US cents on 29 December; it is not a live exchange quote. The US dollar remained near recent highs despite little movement in thin holiday trading. Higher US yields helped reverse bullion’s early gains. By 3:57 am Sydney, spot gold had fallen 1.1% to US$3,553.95 an ounce; February gold futures were down 1% to US$3,566.80.",
-    "Crude oil also gave back its earlier advance despite continued concern about Middle Eastern supplies. At 4:22 am Sydney, Brent futures were US$89.57 a barrel (−0.64%) and West Texas Intermediate futures US$79.20 (−0.86%). Both had been up more than 1% earlier. These are intraday futures prices. The December Federal Reserve minutes, due Wednesday in the US, are the next major interest-rate signal in a light holiday trading week."
+    "Australia’s ASX 200 ended Wednesday 30 December almost unchanged at 9,075.80, shedding 2.20 points (0.02%) and breaking its seven-session winning streak. Property and technology shares pulled the index lower, although gains in some resource and energy stocks softened the fall. The final Australian trading session of the year on Thursday closes early at 2:10 pm Sydney time.",
+    "Wall Street closed lower on Tuesday 29 December. The Dow finished at 50,455.94 (−0.05%), the S&P 500 at 7,393.40 (−0.34%) and the Nasdaq Composite at 24,936.33 (−0.61%). Reuters linked the selling to renewed concerns about AI companies, including Alphabet’s disclosed cybersecurity breach, and to higher borrowing costs. The US 10-year Treasury yield reached 5.105% during the session.",
+    "The Australian dollar weakened to 64.93 US cents at the RBA’s Wednesday reference rate, from 65.10 cents on Tuesday. This is a daily reference, not a live quote. The US dollar stayed close to a 22-month high as investors anticipated further US rate increases. Gold recovered from a five-week low: at 4:57 pm Sydney, Reuters reported spot bullion at US$3,564.51 per ounce (+0.7%). The recovery does not remove the pressure higher yields place on gold.",
+    "Oil moved in the opposite direction despite continuing uncertainty over Middle Eastern supply. At 3:20 pm Sydney, Reuters reported Brent futures at US$88.35 a barrel and West Texas Intermediate futures at US$78.08, both down about 1.1%. An industry estimate showed US crude stocks rising by 8.5 million barrels; official figures are still due. The oil and gold levels are intraday quotes. Attention now turns to the Federal Reserve’s December minutes, scheduled for 6 am Sydney on Thursday."
   ],
   "sources": [
     {
-      "label": "ASX: Tuesday’s official close",
+      "label": "ASX: Wednesday’s official close",
       "url": "https://www.asx.com.au/"
     },
     {
-      "label": "AAP: Australian market performance",
-      "url": "https://aapnews.aap.com.au/news/aussie-shares-lift-as-rare-miners-rally-on-export-curbs"
+      "label": "Australian market closing report",
+      "url": "https://www.news.com.au/finance/markets/australian-markets/asx-200-snaps-sevensession-win-streak-as-property-and-tech-stocks-slide/news-story/39aebdd399d267e7100f338e0acc332d"
     },
     {
-      "label": "Reuters: Tuesday US intraday equities",
+      "label": "ASX: New Year’s Eve trading hours",
+      "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html"
+    },
+    {
+      "label": "Reuters: Tuesday’s US close",
       "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
     },
     {
-      "label": "RBA: daily Australian dollar reference",
+      "label": "RBA: daily FX reference rate",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: dollar and rates",
-      "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+      "label": "Reuters: US dollar and interest rates",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/"
     },
     {
-      "label": "Reuters: spot gold and gold futures",
-      "url": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/"
+      "label": "Reuters: Wednesday spot gold",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/"
     },
     {
-      "label": "Reuters: Brent and WTI futures",
-      "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+      "label": "Reuters: Wednesday oil futures",
+      "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
     }
   ]
 }
