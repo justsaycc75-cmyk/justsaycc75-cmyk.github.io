@@ -1,8 +1,8 @@
 {
   "raceYear": 2026,
-  "snapshotAt": "2026-12-30T11:40:00+11:00",
+  "snapshotAt": "2026-12-30T15:40:00+11:00",
   "status": "racing",
-  "summary": "Tribeca LOYAL won line honours on 28 December. By 11:40 am Sydney time on 30 December, 37 yachts had finished on the line honours table. Min River (DH) finished at 8:48:20 am and leads provisional IRC overall, 24m 36s ahead of BACK 2 BLACK on corrected time. BCI Origami remains in contention in second on projected corrected time. Moneypenny leads Division 0; handicap awards remain provisional.",
+  "summary": "Tribeca LOYAL won line honours on 28 December. By 3:40 pm Sydney time on 30 December, 50 yachts had finished on the line honours table. New Caledonia’s BCI Origami finished at 12:35:51 pm and leads provisional IRC overall, 10m 32s ahead of Min River (DH) on corrected time. BACK 2 BLACK is third, Love & War fourth and Jupiter (DH) projected fifth. Moneypenny leads Division 0; the overall award is not yet confirmed.",
   "line": [
     [
       "1",
@@ -38,13 +38,13 @@
   "irc": [
     [
       "1",
-      "Min River (DH)",
-      "Div 4"
+      "BCI Origami",
+      "Div 5"
     ],
     [
       "2",
-      "BCI Origami",
-      "Div 5"
+      "Min River (DH)",
+      "Div 4"
     ],
     [
       "3",
@@ -53,12 +53,12 @@
     ],
     [
       "4",
-      "Smuggler",
-      "Div 1"
+      "Love & War",
+      "Div 5"
     ],
     [
       "5",
-      "Love & War",
+      "Jupiter (DH)",
       "Div 5"
     ]
   ],
