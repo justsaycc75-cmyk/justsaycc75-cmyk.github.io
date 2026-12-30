@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-30T09:57:16.047Z",
+    "checkedAt": "2026-12-30T12:58:28.407Z",
     "entries": [
       {
         "id": "qantas-sydney-las-vegas-inaugural-20261229",
@@ -123,11 +123,11 @@
       },
       {
         "id": "airnorth-engineers-industrial-action-20261228",
-        "date": "2026-12-28",
-        "headline": "DARWIN AIRPORT • Airnorth cancellations follow engineers’ industrial action",
-        "summary": "Airnorth confirmed in a 27 December travel notice that some engineers were taking protected industrial action. The Courier-Mail reported that Monday’s Darwin flights to Gove and Milingimbi were cancelled. Airnorth says affected customers may change bookings without a fee or receive a full refund; the end date of the disruption is not confirmed.",
-        "sourceLabel": "Courier-Mail · 28 December report; airline notice confirmed",
-        "sourceUrl": "https://www.couriermail.com.au/news/airnorth-apologise-for-flight-cancellations-after-engineers-go-on-strike/news-story/51a3e1d39a93481b1241331b68aef545",
+        "date": "2026-12-29",
+        "headline": "DARWIN AIRPORT • Airnorth adds aircraft capacity amid engineers’ dispute",
+        "summary": "Following cancellations on 28 December, Airnorth said on 29 December it had secured extra aircraft capacity and that affected passengers had been able to fly within 24 hours at that point. The airline acknowledged locking out engineers after certification work was withdrawn; the union disputes the airline’s account of notice timing. Airnorth’s travel alert offers fee-free booking changes or refunds. No end date for disruption has been confirmed.",
+        "sourceLabel": "Airnorth · 29 December media release; ABC News · 28 December union response",
+        "sourceUrl": "https://www.airnorth.com.au/media_releases/airnorth-keeps-passengers-flying/",
         "photo": {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Airnorth_Embraer_E170LR_%28VH-SWO%29_at_DRW%2C_2026-09-21.jpg/1280px-Airnorth_Embraer_E170LR_%28VH-SWO%29_at_DRW%2C_2026-09-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
           "alt": "An Airnorth Embraer E170 parked at Darwin International Airport",
