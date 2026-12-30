@@ -102,15 +102,15 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-30T01:05:01.327Z",
+    "checkedAt": "2026-12-30T09:57:16.047Z",
     "entries": [
       {
         "id": "qantas-sydney-las-vegas-inaugural-20261229",
-        "date": "2026-12-29",
-        "headline": "SYDNEY AIRPORT • Qantas inaugural nonstop Las Vegas flight departs",
-        "summary": "Sydney Airport confirmed QF55 departed for Las Vegas at 8:59 pm AEDT on 29 December, one minute before its scheduled departure. The inaugural Boeing 787 Dreamliner flight launches a seasonal service three times weekly until 12 March 2027, with a scheduled outbound journey of 13 hours 55 minutes. The airline also announced an NRL partnership and four team-themed charters.",
-        "sourceLabel": "AeroTime · 29 December report; Sydney Airport confirmed departure at 20:59",
-        "sourceUrl": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership",
+        "date": "2026-12-30",
+        "headline": "SYDNEY AIRPORT • Qantas inaugural nonstop flight arrives in Las Vegas",
+        "summary": "QF55 left Sydney on the evening of 29 December and reached Harry Reid International Airport that afternoon in local Las Vegas time, crossing the International Date Line. The destination's 30 December release confirms the arrival of the inaugural service. The Boeing 787 Dreamliner will fly three times a week until 12 March 2027; the scheduled outbound journey is 13 hours 55 minutes. Qantas also announced an NRL partnership and four team-themed charters.",
+        "sourceLabel": "Las Vegas Convention and Visitors Authority · 30 December arrival release",
+        "sourceUrl": "https://press.lvcva.com/news-releases/g-day-las-vegas--qantas-makes-history-with-first-nonstop-flights-from-australia/s/82d7d64e-8cdb-4ea9-8605-52e1cb1890c0",
         "photo": {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg/1280px-Qantas_%28VH-ZNL%29_Boeing_787-9_Dreamliner_landing_at_Sydney_Airport.jpg",
           "alt": "Qantas Boeing 787-9 Dreamliner landing at Sydney Airport",
