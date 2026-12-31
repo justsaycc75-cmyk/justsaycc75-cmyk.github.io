@@ -1,44 +1,56 @@
 {
-  "updatedAt": "2026-12-30T19:08:40.061Z",
-  "headline": "Wall Street slides into year-end as oil drops on rising US stocks",
+  "updatedAt": "2026-12-31T07:00:05.301Z",
+  "headline": "ASX closes 2026 below 9,000 as US rate fears weigh on shares and oil rebounds",
   "paragraphs": [
-    "Australia starts New Year’s Eve after the ASX 200 finished Wednesday 30 December down just 2.20 points (0.02%) at 9,075.80. Property and technology weighed on the index, but strength in energy shares cushioned the fall. Thursday’s abbreviated ASX session ends with the closing auction at about 2:10 pm Sydney time.",
-    "US shares weakened during Wednesday’s session after an early rebound. At 5:31 am Sydney on Thursday (1:31 pm New York Wednesday), AP reported the Dow down 425 points (0.8%), the S&P 500 down 0.9% and Nasdaq Composite down 1%. Losses in major technology and chip stocks coincided with concerns about AI valuations and further US rate increases. These are intraday moves, not closing results. The Fed’s December minutes were scheduled for 6 am Sydney; their contents have not yet been verified for this edition.",
-    "The RBA’s Wednesday reference rate puts the Australian dollar at US$0.6493, down from US$0.6510 on Tuesday. The US currency remains close to a 22-month high, reflecting expectations of higher US rates. Spot gold was US$3,546.93 per ounce at 1:50 am Sydney on Thursday, up 0.2% in Reuters’ intraday report after an earlier monthly low.",
-    "Oil sold off more sharply as the official US inventory release confirmed commercial crude stocks increased by roughly 5 million barrels to 428.3 million in the week ending 25 December. At 3:29 am Sydney on Thursday, Brent futures were US$87.06 a barrel (−2.58%) and WTI futures US$76.81 (−2.69%), according to Reuters. Those intraday declines suggest the unexpected stock build outweighed continuing supply risks."
+    "Australia closed the year on a weak note. The ASX 200 lost 81.3 points (0.90%) to finish at 8,994.5 on Thursday 31 December, with all four major banks dropping more than 1%. Nine of the eleven sectors fell. The index still gained 3.22% in 2026 before dividends, its weakest annual result since 2022. The ASX is closed on New Year’s Day and reopens Monday 4 January.",
+    "On Wall Street, Wednesday 30 December brought a third consecutive decline: the S&P 500 finished at 7,331.44 (−0.8%) and the Dow at 49,962.51 (−1.0%). The Nasdaq-100 ended at 27,555.18 (−0.72%), while the broader Nasdaq Composite shed 0.8%. The Fed’s newly released minutes show almost all policymakers expected further rate increases under their baseline outlooks after lifting the target to 4.00–4.25% in December. Persistent inflation and concerns about the returns from large AI investments remain headwinds for shares. The US still has Thursday’s regular session ahead.",
+    "The RBA’s Thursday reference rate was US$0.6491 per Australian dollar, slightly below Wednesday’s US$0.6493. Reuters reported the US dollar index reached a 22-month high of 107.07 on Thursday. Spot gold recovered 1.3% to US$3,571.76 an ounce at 4:17 pm Sydney, but was still heading for a roughly 17% calendar-year decline as higher yields and a stronger US dollar reduced its appeal.",
+    "Oil reversed much of Wednesday’s weakness as renewed Middle East supply concerns outweighed the US inventory build. At 3:20 pm Sydney Thursday, Reuters quoted March Brent futures at US$87.43 a barrel (+3.7%) and WTI at US$79.28 (+3.8%). These are intraday prices, not final settlements; the Brent percentage reflects the new front-month contract rather than a comparison with the expired February contract. The official US crude stock figure rose about 5 million barrels to 428.3 million last week. Higher energy prices remain a risk to the inflation outlook."
   ],
   "sources": [
     {
-      "label": "ASX: Wednesday close",
-      "url": "https://www.asx.com.au/"
+      "label": "AAP: ASX 200 year-end close",
+      "url": "https://www.riverineherald.com.au/aap-finance/aussie-bourse-to-end-the-year-higher-but-not-by-much/"
     },
     {
-      "label": "ASX: New Year’s Eve trading hours",
+      "label": "ASX: holiday trading calendar",
       "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html"
     },
     {
-      "label": "AP: Wednesday US afternoon market report",
-      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+      "label": "AP: US index closing results",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
     },
     {
-      "label": "Federal Reserve: December meeting calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+      "label": "Nasdaq-100 historical closing data",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX"
     },
     {
-      "label": "RBA: daily foreign exchange reference rates",
+      "label": "Federal Reserve: December meeting minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "label": "RBA: daily exchange rates",
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters: dollar and gold",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/"
+      "label": "Reuters: global markets and US dollar",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
     },
     {
-      "label": "EIA: weekly commercial crude inventories",
+      "label": "Reuters: spot gold",
+      "url": "https://www.reuters.com/world/india/gold-heads-biggest-annual-drop-since-2013-hawkish-fed-outlook-2026-12-31/"
+    },
+    {
+      "label": "Reuters: Brent and WTI",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+    },
+    {
+      "label": "ICE: Brent futures expiry details",
+      "url": "https://www.ice.com/products/219/brent-crude-futures/expiry"
+    },
+    {
+      "label": "EIA: US crude stocks",
       "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
-    },
-    {
-      "label": "Reuters via Euronext: Brent and WTI futures",
-      "url": "https://live.euronext.com/en/financial-news/oil-down-more-2-us-inventories-rise-prices-still-sharply-year"
     }
   ]
 }
