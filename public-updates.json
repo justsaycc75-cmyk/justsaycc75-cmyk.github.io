@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-31T21:06:28Z",
+    "checkedAt": "2026-12-31T21:57:22.700Z",
     "entries": [
+      {
+        "id": "wdog-6925-usb-20261231-2140",
+        "date": "2026-12-31",
+        "headline": "PIRATE LOG • WDOG returns on 6925 kHz USB",
+        "summary": "Following the earlier 20:39 UTC log, listeners in Ontario and several US states reported a separate WDOG broadcast from 21:40 UTC on 31 December (8:40 am Sydney on 1 January). Voice and Morse-code station identifications were logged, along with music by Gary Numan and The Buggles. Listeners reported sign-off at 21:49 UTC. These are North American reception reports, not evidence of Australian reception or a continuing transmission.",
+        "sourceLabel": "HF Underground · corroborated North American reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175427.0.html"
+      },
       {
         "id": "wdog-6925-usb-20261231-2039",
         "date": "2026-12-31",
@@ -90,14 +98,6 @@
         "summary": "In a guide published on 27 December, Don Moore describes Spanish weather reports and vessel check-ins on 8250 kHz USB from Buenaventura and 8210.5 kHz USB from San Andrés. His supporting recordings date from 2022–2026, including Pennsylvania reception in October 2026. He warns that broadcast times vary. This is a monitoring guide, not a new exercise announcement, live transmission or Australian reception report.",
         "sourceLabel": "SWLing Post · Don Moore’s dated monitoring guide",
         "sourceUrl": "https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/"
-      },
-      {
-        "id": "priyom-e11-33-december-activity-20261222",
-        "date": "2026-12-22",
-        "headline": "NUMBERS STATIONS • Priyom records E11 December traffic",
-        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
-        "sourceLabel": "Priyom · dated E11 activity page",
-        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
       }
     ]
   },
