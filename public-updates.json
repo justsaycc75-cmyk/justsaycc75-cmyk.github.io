@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-31T16:02:00Z",
+    "checkedAt": "2026-12-31T21:06:28Z",
     "entries": [
+      {
+        "id": "wdog-6925-usb-20261231-2039",
+        "date": "2026-12-31",
+        "headline": "PIRATE LOG • WDOG reported on 6925 kHz USB",
+        "summary": "An Ohio listener logged WDOG at 20:39 UTC on 31 December (7:39 am Sydney on 1 January), noting a female station identification at 20:40 and sign-off at 20:46. The report describes a strong signal in Massillon, Ohio. This is a dated overseas listening report, not evidence of Australian reception or a continuing broadcast.",
+        "sourceLabel": "HF Underground · Chuck54’s Ohio reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175424.0.html"
+      },
+      {
+        "id": "kobus-lampenkap-6290-lsb-20261231",
+        "date": "2026-12-31",
+        "headline": "EUROPEAN PIRATE LOG • Kobus Lampenkap Radio uses 6290 kHz LSB",
+        "summary": "A western France listener heard music at 17:00 UTC on 31 December (4 am Sydney on 1 January) and a Kobus Lampenkap Radio identification at 17:10. The report specifies lower sideband, with fading, and says the signal was gone by 17:47. This was European reception, not confirmed reception in Australia or a published schedule.",
+        "sourceLabel": "HF Underground · Ray Lalleu’s dated reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175422.0.html"
+      },
       {
         "id": "radio-cuckoo-6210-am-20261231-1450",
         "date": "2026-12-31",
@@ -28,14 +44,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175386.0.html"
       },
       {
-        "id": "77ljs-3375-usb-20261231-0219",
-        "date": "2026-12-31",
-        "headline": "PIRATE LOG • 77LJS programme reported on 3375 kHz USB",
-        "summary": "A Syracuse, New York listener logged music at 02:19 UTC on 31 December (1:19 pm Sydney), then a programme announcement naming host 77LJS at 02:55. Listeners in Ohio, Illinois, Ontario and New Mexico also reported the signal, with sign-off around 03:44–03:45 UTC. Identification is attributed to the listening thread; this was an overseas broadcast, not confirmed Australian reception or a current schedule.",
-        "sourceLabel": "HF Underground · corroborated North American reception logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175376.0.html"
-      },
-      {
         "id": "skookum-6935-usb-20261231-0206",
         "date": "2026-12-31",
         "headline": "PIRATE LOG • Skookum Radio identified on 6935 kHz USB",
@@ -44,28 +52,20 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175375.0.html"
       },
       {
-        "id": "bandaid-radio-6945-usb-20261231-0036",
+        "id": "texas-radio-shortwave-new-year-20261229",
         "date": "2026-12-31",
-        "headline": "PIRATE LOG • Bandaid Radio identified on 6945 kHz USB",
-        "summary": "North American listeners reported music from 00:36 UTC (11:36 am Sydney on 31 December), then a station identification at 00:48 UTC on 6945 kHz USB. The programme included Men at Work’s “Who Can It Be Now?” around 01:09 UTC, corroborated by several listeners. Signal strength varied across the USA and Canada. This is a historical overseas reception report, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · corroborated North American reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175374.0.html"
+        "headline": "SCHEDULE • Texas Radio Shortwave announces New Year’s Eve broadcast",
+        "summary": "Shortwave Central’s 31 December announcement lists a two-hour special on 3975 kHz from 20:00 to 22:00 UTC that day (7–9 am Sydney on 1 January), via Shortwave Radio Gold in Germany for Europe. These are announced programme details; this check does not confirm that the transmission took place or was received in Australia.",
+        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-texas.html"
       },
       {
-        "id": "radio-europe-4890-am-20261230",
+        "id": "voice-martyrs-shortwave-central-20261230",
         "date": "2026-12-30",
-        "headline": "EUROPEAN PIRATE LOG • Radio Europe heard near 4890 kHz AM",
-        "summary": "A western France listener reported reception at 08:37 UTC on 30 December and a faint harmonic at 9779.84 kHz later. A UK listener heard a Radio Europa identification at 15:08 UTC but nothing on 9780. A further listener report posted at 21:20 UTC described good reception at 21:17 (8:17 am Sydney on 31 December). These are historical overseas reception logs, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · dated and corroborated European reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175329.0.html"
-      },
-      {
-        "id": "odyssee-6115-usb-20261230-1744",
-        "date": "2026-12-30",
-        "headline": "EUROPEAN PIRATE LOG • Odyssée identified on 6115 kHz USB",
-        "summary": "A western France listener reported very weak reception at 17:44 UTC on 30 December (4:44 am Sydney on 31 December), then logged station identifications at 17:50 and 17:57. The report also used distant SDR receivers; local reception remained near the noise. This is a historical listening log, not a schedule or confirmed Australian reception.",
-        "sourceLabel": "HF Underground · Ray Lalleu’s dated reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175356.0.html"
+        "headline": "CLANDESTINE LOG • Voice of Martyrs reported on 7530 kHz",
+        "summary": "Shortwave Central’s 30 December listening digest includes a Canadian report of Korean programming from Voice of Martyrs via Tashkent, Uzbekistan, at 21:10 UTC. The digest covers monitoring from 21 November to 28 December and does not give this log’s individual date or mode. This is an attributed historical reception report, not a new schedule, live transmission or confirmed Australian reception.",
+        "sourceLabel": "Shortwave Central · dated listening digest",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/blog-logs-january-2027.html"
       },
       {
         "id": "105th-noble-skywave-report-20261229",
@@ -74,14 +74,6 @@
         "summary": "A 105th Airlift Wing report posted on 29 December describes its four-person team's participation on 20–22 October. Competing at 150 watts, the team placed 125th of 260 and contacted Croatia from New York. The report explains HF's role when satellite or network links fail; it gives no operating frequencies or specific modes. This is an exercise retrospective, not a live transmission or Australian reception report.",
         "sourceLabel": "105th Airlift Wing · official public report via DVIDS",
         "sourceUrl": "https://www.dvidshub.net/news/582208/105th-airmen-participate-hf-radio-competition"
-      },
-      {
-        "id": "texas-radio-shortwave-new-year-20261229",
-        "date": "2026-12-29",
-        "headline": "SCHEDULE • Texas Radio Shortwave announces New Year’s Eve broadcast",
-        "summary": "A schedule published on 29 December lists a two-hour special on 3975 kHz from 20:00 to 22:00 UTC on 31 December (7–9 am Sydney on 1 January). It is planned via Shortwave Radio Gold in Germany and aimed at Europe. This is an announced programme, not confirmed reception in Australia.",
-        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-texas.html"
       },
       {
         "id": "radio-4dx-planned-power-20261228",
@@ -98,6 +90,14 @@
         "summary": "In a guide published on 27 December, Don Moore describes Spanish weather reports and vessel check-ins on 8250 kHz USB from Buenaventura and 8210.5 kHz USB from San Andrés. His supporting recordings date from 2022–2026, including Pennsylvania reception in October 2026. He warns that broadcast times vary. This is a monitoring guide, not a new exercise announcement, live transmission or Australian reception report.",
         "sourceLabel": "SWLing Post · Don Moore’s dated monitoring guide",
         "sourceUrl": "https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/"
+      },
+      {
+        "id": "priyom-e11-33-december-activity-20261222",
+        "date": "2026-12-22",
+        "headline": "NUMBERS STATIONS • Priyom records E11 December traffic",
+        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
+        "sourceLabel": "Priyom · dated E11 activity page",
+        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
       }
     ]
   },
