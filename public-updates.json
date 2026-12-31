@@ -4,6 +4,22 @@
     "checkedAt": "2026-12-31T04:03:59Z",
     "entries": [
       {
+        "id": "77ljs-3375-usb-20261231-0219",
+        "date": "2026-12-31",
+        "headline": "PIRATE LOG • 77LJS programme reported on 3375 kHz USB",
+        "summary": "A Syracuse, New York listener logged music at 02:19 UTC on 31 December (1:19 pm Sydney), then a programme announcement naming host 77LJS at 02:55. Listeners in Ohio, Illinois, Ontario and New Mexico also reported the signal, with sign-off around 03:44–03:45 UTC. Identification is attributed to the listening thread; this was an overseas broadcast, not confirmed Australian reception or a current schedule.",
+        "sourceLabel": "HF Underground · corroborated North American reception logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175376.0.html"
+      },
+      {
+        "id": "skookum-6935-usb-20261231-0206",
+        "date": "2026-12-31",
+        "headline": "PIRATE LOG • Skookum Radio identified on 6935 kHz USB",
+        "summary": "A New Mexico listener heard weak music from 02:06 UTC on 31 December (1:06 pm Sydney). An Ontario listener later reported a Skookum Radio identification at 02:38 UTC, a Scottie 1 slow-scan television image at 02:39 and sign-off at 02:41. These are dated North American reception reports; neither a live transmission nor Australian reception is confirmed.",
+        "sourceLabel": "HF Underground · firsthand New Mexico and Ontario reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175375.0.html"
+      },
+      {
         "id": "bandaid-radio-6945-usb-20261231-0036",
         "date": "2026-12-31",
         "headline": "PIRATE LOG • Bandaid Radio identified on 6945 kHz USB",
@@ -28,44 +44,12 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175356.0.html"
       },
       {
-        "id": "etherfreak-6295-am-20261230-1613",
-        "date": "2026-12-30",
-        "headline": "EUROPEAN PIRATE LOG • Radio Etherfreak heard near 6295 kHz AM",
-        "summary": "A listener in western France logged a weak signal on 6295.06 kHz at 16:13 UTC on 30 December (3:13 am Sydney on 31 December). A station-identification jingle followed at 16:24 UTC, with sign-off at 16:28. Local noise affected reception. This is a dated overseas report; Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · firsthand French reception report",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175354.0.html"
-      },
-      {
-        "id": "kim-petras-radio-6925-usb-20261230-1300",
-        "date": "2026-12-30",
-        "headline": "PIRATE LOG • Kim Petras Radio identified on 6925 kHz USB",
-        "summary": "An Ontario listener logged music at 13:00 UTC on 30 December (midnight Sydney on 31 December) and an identification at 13:07, with further IDs later. Other listeners and US-based remote receivers corroborated the broadcast; several reported sign-off around 13:48–13:49 UTC. These are historical North American reception reports, not evidence of Australian reception.",
-        "sourceLabel": "HF Underground · corroborated listener and remote-receiver logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175340.0.html"
-      },
-      {
-        "id": "2026-12-30-liquid-radio-6955-am",
-        "date": "2026-12-30",
-        "headline": "PIRATE LOG • Liquid Radio heard on 6955 kHz AM",
-        "summary": "Listeners in Ontario and several US states reported Liquid Radio from 01:08 UTC (12:08 pm Sydney time) on 30 December, with repeated station identifications and electronic and rock music. Signal reports varied from weak to good; Australian reception was not reported.",
-        "sourceLabel": "HF Underground listener logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175328.0.html"
-      },
-      {
         "id": "105th-noble-skywave-report-20261229",
         "date": "2026-12-29",
         "headline": "MILITARY HF • New York airmen report on October’s Noble Skywave",
         "summary": "A 105th Airlift Wing report posted on 29 December describes its four-person team's participation on 20–22 October. Competing at 150 watts, the team placed 125th of 260 and contacted Croatia from New York. The report explains HF's role when satellite or network links fail; it gives no operating frequencies or specific modes. This is an exercise retrospective, not a live transmission or Australian reception report.",
         "sourceLabel": "105th Airlift Wing · official public report via DVIDS",
         "sourceUrl": "https://www.dvidshub.net/news/582208/105th-airmen-participate-hf-radio-competition"
-      },
-      {
-        "id": "radio-free-euphonia-6965-6935-am-20261229-1414",
-        "date": "2026-12-29",
-        "headline": "PIRATE LOG • Radio Free Euphonia changes frequency mid-broadcast",
-        "summary": "A Maryland listener reported music on 6965 kHz AM at 14:14 UTC on 29 December (1:14 am Sydney on 30 December). The station identified itself at 14:21 UTC and announced its move to 6935 kHz. Listeners in Pennsylvania and Ontario independently confirmed the change; the Ontario log reports sign-off at 14:56 UTC. Australian reception is unconfirmed.",
-        "sourceLabel": "HF Underground · corroborated firsthand reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175312.0.html"
       },
       {
         "id": "texas-radio-shortwave-new-year-20261229",
@@ -98,6 +82,22 @@
         "summary": "A listener reported receiving the North American broadcaster on 6965 kHz USB using a Northam, WA KiwiSDR on Christmas Day, 10:30–10:40 UTC (9:30–9:40 pm Sydney). The report was posted on Boxing Day; reception in NSW is unconfirmed.",
         "sourceLabel": "ShortwavePlus · firsthand reception report",
         "sourceUrl": "https://www.reddit.com/r/ShortwavePlus/comments/1ytv4yt/shortwave_broadcaster_route_66_radio_wnorth/"
+      },
+      {
+        "id": "priyom-e11-33-december-activity-20261222",
+        "date": "2026-12-22",
+        "headline": "NUMBERS STATIONS • Priyom records E11 December traffic",
+        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
+        "sourceLabel": "Priyom · dated E11 activity page",
+        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
+      },
+      {
+        "id": "national-unity-radio-7235-20261219",
+        "date": "2026-12-19",
+        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
+        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Sydney), measured on 7235.002 kHz and attributed to Taiwan. The entry does not specify mode. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
+        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
+        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       }
     ]
   },
