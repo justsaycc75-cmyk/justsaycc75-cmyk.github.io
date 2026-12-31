@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-31T00:58:37Z",
+    "checkedAt": "2026-12-31T04:03:59Z",
     "entries": [
+      {
+        "id": "bandaid-radio-6945-usb-20261231-0036",
+        "date": "2026-12-31",
+        "headline": "PIRATE LOG • Bandaid Radio identified on 6945 kHz USB",
+        "summary": "North American listeners reported music from 00:36 UTC (11:36 am Sydney on 31 December), then a station identification at 00:48 UTC on 6945 kHz USB. The programme included Men at Work’s “Who Can It Be Now?” around 01:09 UTC, corroborated by several listeners. Signal strength varied across the USA and Canada. This is a historical overseas reception report, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · corroborated North American reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175374.0.html"
+      },
       {
         "id": "radio-europe-4890-am-20261230",
         "date": "2026-12-30",
@@ -90,14 +98,6 @@
         "summary": "A listener reported receiving the North American broadcaster on 6965 kHz USB using a Northam, WA KiwiSDR on Christmas Day, 10:30–10:40 UTC (9:30–9:40 pm Sydney). The report was posted on Boxing Day; reception in NSW is unconfirmed.",
         "sourceLabel": "ShortwavePlus · firsthand reception report",
         "sourceUrl": "https://www.reddit.com/r/ShortwavePlus/comments/1ytv4yt/shortwave_broadcaster_route_66_radio_wnorth/"
-      },
-      {
-        "id": "priyom-e11-33-december-activity-20261222",
-        "date": "2026-12-22",
-        "headline": "NUMBERS STATIONS • Priyom updates E11 December activity record",
-        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, also called Oblique, as an English-language female-voice station using USB. The page’s update date precedes the second listed date, so this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
-        "sourceLabel": "Priyom · dated E11 activity page",
-        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
       }
     ]
   },
