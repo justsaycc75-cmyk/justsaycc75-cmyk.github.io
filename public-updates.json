@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-31T04:03:59Z",
+    "checkedAt": "2026-12-31T09:59:38Z",
     "entries": [
+      {
+        "id": "radio-early-bird-5810-am-20261231-0845",
+        "date": "2026-12-31",
+        "headline": "EUROPEAN RADIO LOG • Early Bird rings in New Year on 5810 kHz AM",
+        "summary": "A Nottingham listener heard Radio Early Bird at 08:45 UTC (7:45 pm Sydney) on 31 December, followed by a New Year station greeting at 08:52. Another English listener corroborated reception, and the programme included Men at Work’s “Down Under” at 09:45 UTC (8:45 pm Sydney). These are dated overseas reception reports, not confirmed Australian reception or a live schedule.",
+        "sourceLabel": "HF Underground · firsthand and corroborated UK reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175386.0.html"
+      },
       {
         "id": "77ljs-3375-usb-20261231-0219",
         "date": "2026-12-31",
@@ -90,14 +98,6 @@
         "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
         "sourceLabel": "Priyom · dated E11 activity page",
         "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Sydney), measured on 7235.002 kHz and attributed to Taiwan. The entry does not specify mode. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       }
     ]
   },
