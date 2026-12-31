@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2026-12-30T21:03:50Z",
+    "checkedAt": "2026-12-31T00:58:37Z",
     "entries": [
+      {
+        "id": "radio-europe-4890-am-20261230",
+        "date": "2026-12-30",
+        "headline": "EUROPEAN PIRATE LOG • Radio Europe heard near 4890 kHz AM",
+        "summary": "A western France listener reported reception at 08:37 UTC on 30 December and a faint harmonic at 9779.84 kHz later. A UK listener heard a Radio Europa identification at 15:08 UTC but nothing on 9780. A further listener report posted at 21:20 UTC described good reception at 21:17 (8:17 am Sydney on 31 December). These are historical overseas reception logs, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · dated and corroborated European reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175329.0.html"
+      },
       {
         "id": "odyssee-6115-usb-20261230-1744",
         "date": "2026-12-30",
@@ -90,19 +98,11 @@
         "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, also called Oblique, as an English-language female-voice station using USB. The page’s update date precedes the second listed date, so this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
         "sourceLabel": "Priyom · dated E11 activity page",
         "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
-      },
-      {
-        "id": "national-unity-radio-7235-20261219",
-        "date": "2026-12-19",
-        "headline": "CLANDESTINE LOG • National Unity Radio reported near 7235 kHz",
-        "summary": "Wolfgang Büschel's 19 December Far East monitoring report lists Korean-language National Unity Radio at 11:18 UTC (10:18 pm Sydney), measured on 7235.002 kHz and attributed to Taiwan. The entry does not specify mode. This is a dated overseas listening report, not a current schedule or confirmation of reception in Australia.",
-        "sourceLabel": "Hard-Core-DX · Wolfgang Büschel's 19 December report",
-        "sourceUrl": "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg68391.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-30T12:58:28.407Z",
+    "checkedAt": "2026-12-31T00:58:37Z",
     "entries": [
       {
         "id": "qantas-sydney-las-vegas-inaugural-20261229",
