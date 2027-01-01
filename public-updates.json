@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-01T03:59:31.027Z",
+    "checkedAt": "2027-01-01T06:57:22Z",
     "entries": [
+      {
+        "id": "sycko-6955-usb-20270101-0400",
+        "date": "2027-01-01",
+        "headline": "PIRATE LOG • Sycko Radio identified on 6955 kHz USB",
+        "summary": "A Massachusetts listener reported Sycko Radio at 04:00 UTC on 1 January (3 pm Sydney), with another identification at 04:32. The same report noted audio on 6950 kHz too; a New York City listener corroborated reception on 6955. These are dated North American listening reports, not confirmed Australian reception or evidence that the programme is still on air.",
+        "sourceLabel": "HF Underground · Massachusetts and New York reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175440.0.html"
+      },
+      {
+        "id": "unidentified-4185-usb-20270101-0115",
+        "date": "2027-01-01",
+        "headline": "UNUSUAL SIGNAL • Unidentified music logged on 4185 kHz USB",
+        "summary": "Listeners in Syracuse, New York, Ontario and northeast Ohio reported music around 01:15–01:17 UTC on 1 January (12:15–12:17 pm Sydney). The Ohio listener described a noisy, weak signal and possible sign-off at 01:23; the Syracuse log marked it off air at 01:25. No station identification was established. These are overseas reception logs, not an Australian reception claim or a schedule.",
+        "sourceLabel": "HF Underground · corroborated unidentified-signal logs",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175435.0.html"
+      },
       {
         "id": "wolverine-wddr-6960-usb-20270101",
         "date": "2027-01-01",
@@ -26,14 +42,6 @@
         "summary": "Following the earlier 20:39 UTC log, listeners in Ontario and several US states reported a separate WDOG broadcast from 21:40 UTC on 31 December (8:40 am Sydney on 1 January). Voice and Morse-code station identifications were logged, along with music by Gary Numan and The Buggles. Listeners reported sign-off at 21:49 UTC. These are North American reception reports, not evidence of Australian reception or a continuing transmission.",
         "sourceLabel": "HF Underground · corroborated North American reception",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175427.0.html"
-      },
-      {
-        "id": "wdog-6925-usb-20261231-2039",
-        "date": "2026-12-31",
-        "headline": "PIRATE LOG • WDOG reported on 6925 kHz USB",
-        "summary": "An Ohio listener logged WDOG at 20:39 UTC on 31 December (7:39 am Sydney on 1 January), noting a female station identification at 20:40 and sign-off at 20:46. The report describes a strong signal in Massillon, Ohio. This is a dated overseas listening report, not evidence of Australian reception or a continuing broadcast.",
-        "sourceLabel": "HF Underground · Chuck54’s Ohio reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175424.0.html"
       },
       {
         "id": "kobus-lampenkap-6290-lsb-20261231",
@@ -68,22 +76,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175386.0.html"
       },
       {
-        "id": "skookum-6935-usb-20261231-0206",
-        "date": "2026-12-31",
-        "headline": "PIRATE LOG • Skookum Radio identified on 6935 kHz USB",
-        "summary": "A New Mexico listener heard weak music from 02:06 UTC on 31 December (1:06 pm Sydney). An Ontario listener later reported a Skookum Radio identification at 02:38 UTC, a Scottie 1 slow-scan television image at 02:39 and sign-off at 02:41. These are dated North American reception reports; neither a live transmission nor Australian reception is confirmed.",
-        "sourceLabel": "HF Underground · firsthand New Mexico and Ontario reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175375.0.html"
-      },
-      {
-        "id": "texas-radio-shortwave-new-year-20261229",
-        "date": "2026-12-31",
-        "headline": "SCHEDULE • Texas Radio Shortwave announces New Year’s Eve broadcast",
-        "summary": "Shortwave Central’s 31 December announcement lists a two-hour special on 3975 kHz from 20:00 to 22:00 UTC that day (7–9 am Sydney on 1 January), via Shortwave Radio Gold in Germany for Europe. These are announced programme details; this check does not confirm that the transmission took place or was received in Australia.",
-        "sourceLabel": "Shortwave Central · Texas Radio Shortwave announcement",
-        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/texas-radio-shortwave-presents-texas.html"
-      },
-      {
         "id": "voice-martyrs-shortwave-central-20261230",
         "date": "2026-12-30",
         "headline": "CLANDESTINE LOG • Voice of Martyrs reported on 7530 kHz",
@@ -98,6 +90,14 @@
         "summary": "A 105th Airlift Wing report posted on 29 December describes its four-person team's participation on 20–22 October. Competing at 150 watts, the team placed 125th of 260 and contacted Croatia from New York. The report explains HF's role when satellite or network links fail; it gives no operating frequencies or specific modes. This is an exercise retrospective, not a live transmission or Australian reception report.",
         "sourceLabel": "105th Airlift Wing · official public report via DVIDS",
         "sourceUrl": "https://www.dvidshub.net/news/582208/105th-airmen-participate-hf-radio-competition"
+      },
+      {
+        "id": "priyom-e11-33-december-activity-20261222",
+        "date": "2026-12-22",
+        "headline": "NUMBERS STATIONS • Priyom records E11 December traffic",
+        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
+        "sourceLabel": "Priyom · dated E11 activity page",
+        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
       }
     ]
   },
