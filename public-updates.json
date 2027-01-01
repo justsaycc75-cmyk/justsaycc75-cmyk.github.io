@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2026-12-31T13:02:41Z",
+    "checkedAt": "2027-01-01T01:08:38.358Z",
     "entries": [
+      {
+        "id": "jetstar-tokyo-brisbane-new-years-eve-cancellation-20270101",
+        "date": "2027-01-01",
+        "headline": "BRISBANE AIRPORT • New Year's Eve Jetstar return flight from Tokyo cancelled",
+        "summary": "Jetstar flight JQ10, scheduled to leave Tokyo Narita at 8:55 pm local time on 31 December and arrive in Brisbane on 1 January, was cancelled according to Flightradar24's flight history. A Jetstar spokesperson told The Courier-Mail that the outbound Brisbane–Tokyo service had returned to the gate with an engineering issue, affecting the return leg. The account was published on 1 January; no investigation finding or individual passenger compensation is confirmed.",
+        "sourceLabel": "The Courier-Mail · 1 January report quoting Jetstar; cancellation corroborated by Flightradar24",
+        "sourceUrl": "https://www.couriermail.com.au/lifestyle/jetstar-passenger-given-only-100-to-find-accommodation-after-being-stranded-on-nye/news-story/c5b7dca6d1f6af3eb55a0bb088371335",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jetstar_Airways%2C_Boeing_787-8%2C_VH-VKB_-_NRT_%2821827921998%29.jpg/960px-Jetstar_Airways%2C_Boeing_787-8%2C_VH-VKB_-_NRT_%2821827921998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20151008012652",
+          "alt": "Jetstar Boeing 787-8 flying above Narita Airport",
+          "caption": "Archive: Jetstar Boeing 787-8 at Narita on 3 October 2015; not the aircraft involved in the cancellation.",
+          "credit": "Masakatsu Ukon / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jetstar_Airways,_Boeing_787-8,_VH-VKB_-_NRT_(21827921998).jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      },
       {
         "id": "qantas-sydney-las-vegas-inaugural-20261229",
         "date": "2026-12-30",
@@ -272,23 +289,6 @@
         "summary": "Korean Air's first Melbourne arrival since 2013 touched down on 18 December. The airport says the seasonal nonstop service will run three times a week using Boeing 787-9 aircraft.",
         "sourceLabel": "Melbourne Airport · route announcement",
         "sourceUrl": "https://www.melbourneairport.com.au/corporate/melbourne-airport-welcomes-korean-air-in-time-for-holiday-peak"
-      },
-      {
-        "id": "atsb-qantaslink-a220-low-fuel-townsville-20261218",
-        "date": "2026-12-18",
-        "headline": "TOWNSVILLE AIRPORT • QantasLink A220 landed with reserves intact after fuel emergency",
-        "summary": "The ATSB’s 18 December report says a QantasLink flight from Brisbane missed two approaches in poor visibility on 23 September. The crew declared a fuel emergency on the third approach and landed with about 440 kilograms above the required reserve. The ATSB discontinued its investigation after assessing that the crew responded appropriately.",
-        "sourceLabel": "ATSB · Townsville low-fuel report",
-        "sourceUrl": "https://www.atsb.gov.au/investigations/ao-2026-098",
-        "photo": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg/1280px-QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg",
-          "alt": "QantasLink Airbus A220-300 VH-X4A climbing out of Canberra",
-          "caption": "Canberra, June 2024, not the incident. Resized and displayed cropped. File: QantasLink, operated by National Jet Systems, (VH-X4A) Airbus A220-300 departing Canberra Airport.jpg",
-          "credit": "Robert Myers / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:QantasLink,_operated_by_National_Jet_Systems,_(VH-X4A)_Airbus_A220-300_departing_Canberra_Airport.jpg",
-          "license": "CC BY-SA 3.0 AU",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
-        }
       }
     ]
   }
