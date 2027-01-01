@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-01T18:57:48.429Z",
+    "checkedAt": "2027-01-01T21:59:20.535Z",
     "entries": [
+      {
+        "id": "sons-of-liberty-6955-am-20270101-1911",
+        "date": "2027-01-01",
+        "headline": "PIRATE LOG • Voice of the Sons of Liberty on 6955 kHz AM",
+        "summary": "Listeners in Ontario and several US states reported rock music and political commentary from 19:11 UTC on 1 January (6:11 am Sydney on 2 January). A Connecticut listener logged a station identification at 19:27; Connecticut and Ohio reports placed sign-off around 20:15 UTC. These are North American reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · corroborated North American reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175504.0.html"
+      },
+      {
+        "id": "weekend-music-radio-3975-am-20270101-1628",
+        "date": "2027-01-01",
+        "headline": "EUROPEAN PIRATE LOG • Weekend Music Radio heard on 3975 kHz AM",
+        "summary": "A western France listener heard the station at 16:28 UTC on 1 January (3:28 am Sydney on 2 January), reporting that the presenter discussed returning to shortwave after years away. A Nottingham listener corroborated reception at 17:05 UTC and noted a Radio Dublin International recording. No regular schedule or Australian reception has been confirmed.",
+        "sourceLabel": "HF Underground · France and UK reception reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175497.0.html"
+      },
       {
         "id": "cryptids-6870-usb-20270101-1532",
         "date": "2027-01-01",
@@ -82,22 +98,6 @@
         "summary": "A western France listener heard music at 17:00 UTC on 31 December (4 am Sydney on 1 January) and a Kobus Lampenkap Radio identification at 17:10. The report specifies lower sideband, with fading, and says the signal was gone by 17:47. This was European reception, not confirmed reception in Australia or a published schedule.",
         "sourceLabel": "HF Underground · Ray Lalleu’s dated reception log",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175422.0.html"
-      },
-      {
-        "id": "radio-cuckoo-6210-am-20261231-1450",
-        "date": "2026-12-31",
-        "headline": "EUROPEAN PIRATE LOG • Radio Cuckoo identified on 6210 kHz AM",
-        "summary": "A Nottingham listener heard music from 14:50 UTC on 31 December (1:50 am Sydney on 1 January). A western France listener identified Radio Cuckoo at 15:01, and a listener using an Estonian remote receiver reported the same identification and sign-off at 15:02. These are dated European reception reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · corroborated European reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175414.0.html"
-      },
-      {
-        "id": "radio-vanuatu-new-year-5040-20261231",
-        "date": "2026-12-31",
-        "headline": "PACIFIC RECEPTION • Radio Vanuatu broadcasts holiday greetings on 5040 kHz",
-        "summary": "A California DXer using an Auckland remote receiver reported Radio Vanuatu from 08:31 UTC on 31 December (7:31 pm Sydney, 9:31 pm NZ). The programme featured seasonal music and recorded greetings, including a message from Australia’s High Commissioner to Vanuatu. Reception was reported in New Zealand, not independently confirmed in Australia.",
-        "sourceLabel": "Now on the Radio DX Forum · Ron Howard’s firsthand Auckland reception report",
-        "sourceUrl": "https://radio.chobi.net/FORUM/thread.php?id=thread_e0fec1f534dd"
       }
     ]
   },
