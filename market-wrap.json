@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T19:04:00.033Z",
-  "headline": "Wall Street’s year-end sell-off deepens as oil jumps and bond yields climb",
+  "updatedAt": "2027-01-01T07:04:25.593Z",
+  "headline": "Shares finish 2026 lower on the day as crude oil rebounds sharply",
   "paragraphs": [
-    "Australian shares finished 2026 on the back foot: the ASX 200 closed Thursday 31 December at 8,994.5, down 0.90%, with banks among the weakest stocks. Even so, the index gained 3.22% for the calendar year before dividends. The ASX is closed on New Year’s Day and reopens Monday 4 January.",
-    "The final US equity session is still underway. At 5:18 am Sydney on Friday (1:18 pm Thursday in New York), AP reported the S&P 500 and Dow both down about 1.4%, with the Nasdaq Composite losing 1.7%. The Nasdaq-100’s previous confirmed close was 27,555.18, down 0.72% on 30 December. Technology shares are again leading the declines as higher funding costs and doubts over AI spending meet renewed inflation concerns. The US cash session ends at 8 am Sydney; Friday’s US session is closed for the holiday.",
-    "The RBA’s last published Australian dollar reference rate was US$0.6491 on 31 December, versus US$0.6493 a day earlier. Reuters reported spot gold up 1.6% at US$3,579.73 an ounce at 4:14 am Sydney, although bullion remained about 17% below its level at the start of 2026. The US dollar’s recent strength and the Federal Reserve’s expectation of further rate rises have limited gold’s recovery.",
-    "Oil was the standout mover: at 5:05 am Sydney, March Brent crude was quoted at US$89.45 a barrel, 6.08% above that contract’s previous settlement. US WTI February futures had reached US$80.86 (+5.89%) at 10:59 pm Sydney Thursday. These are timestamped trading quotes rather than final settlements. Fresh Middle East supply concerns lifted fuel prices despite Wednesday’s US inventory increase, adding to concerns about persistent inflation."
+    "New Year’s Day is a market holiday in Australia and the United States. The last ASX 200 close, on Thursday 31 December, was 8,994.5, down 0.90%, with bank shares under pressure. The index nevertheless gained 3.22% for 2026 before dividends; Australian trading resumes on Monday 4 January.",
+    "Wall Street recovered some intraday losses but ended its final 2026 session lower. The S&P 500 closed at 7,265.61 (−0.9%), the Dow at 49,520.78 (−0.9%) and the Nasdaq-100 at 27,264.36 (−1.06%). AP reports the S&P rose 6.1% across the year. Low holiday trading volumes, expensive technology valuations and higher bond yields were part of a volatile finish to the year.",
+    "The RBA’s last published AUD/USD reference rate was US$0.6491 on 31 December, versus US$0.6493 on 30 December. January Comex gold futures ended the year at US$3,584.70 per troy ounce, down 17.13% over the year on a front-month basis. The stronger US dollar and concern about further rate rises have weighed on bullion, even as geopolitical uncertainty offers support at times.",
+    "The last oil session produced a sharp reversal of Wednesday’s decline. March Brent rose 7.1% to US$90.33 per barrel and US WTI advanced 5.9% to US$80.87. The Wall Street Journal attributed the rally to renewed Middle East supply concerns despite rising US crude inventories. Reuters’ year-end survey forecasts a lower average Brent price in 2027 (US$82.33), but that is an analyst forecast, not a guaranteed outcome. All prices above refer to the last available 31 December session or reference rate, not live holiday trading."
   ],
   "sources": [
     {
@@ -17,12 +17,12 @@
       "url": "https://www.asxonline.com/content/asxonline/public/notices/2026/october/1245.26.10.html"
     },
     {
-      "label": "AP: Thursday afternoon US markets",
-      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+      "label": "AP: final US index closes",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273"
     },
     {
-      "label": "Nasdaq-100 historical closing data",
-      "url": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX"
+      "label": "Nasdaq: Nasdaq-100 history",
+      "url": "https://indexes.nasdaq.com/index/History/NDX"
     },
     {
       "label": "Federal Reserve: December meeting minutes",
@@ -33,12 +33,16 @@
       "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
     },
     {
-      "label": "Reuters via MarketScreener: spot gold",
-      "url": "https://www.marketscreener.com/news/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-ce7959d9db81f22d"
+      "label": "WSJ: gold futures year-end settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748"
     },
     {
-      "label": "Stock Titan: timestamped March Brent and February WTI",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      "label": "WSJ: Brent and WTI year-end prices",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+    },
+    {
+      "label": "Reuters: 2027 oil price survey",
+      "url": "https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/"
     },
     {
       "label": "EIA: US crude stocks",
