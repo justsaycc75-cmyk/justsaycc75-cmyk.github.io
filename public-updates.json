@@ -1,8 +1,16 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-01T15:57:38.809Z",
+    "checkedAt": "2027-01-01T18:57:48.429Z",
     "entries": [
+      {
+        "id": "cryptids-6870-usb-20270101-1532",
+        "date": "2027-01-01",
+        "headline": "UNUSUAL SIGNAL • Cryptids-themed broadcast heard on 6870 kHz USB",
+        "summary": "Listeners in New Hampshire, Ontario and Maryland reported an unusual programme from about 15:32 UTC on 1 January (2:32 am Sydney on 2 January). They heard a voice listing legendary creatures including the Loch Ness Monster and Sasquatch; one listener identified audio associated with Leonard Nimoy’s In Search Of. The forum labels it Cryptids Spy Station, but this is a hobby reception log, not proof of an intelligence transmission or Australian reception.",
+        "sourceLabel": "HF Underground · corroborated cryptids-themed signal reports",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175491.0.html"
+      },
       {
         "id": "rolling-stones-6925-usb-20270101-1400",
         "date": "2027-01-01",
@@ -90,14 +98,6 @@
         "summary": "A California DXer using an Auckland remote receiver reported Radio Vanuatu from 08:31 UTC on 31 December (7:31 pm Sydney, 9:31 pm NZ). The programme featured seasonal music and recorded greetings, including a message from Australia’s High Commissioner to Vanuatu. Reception was reported in New Zealand, not independently confirmed in Australia.",
         "sourceLabel": "Now on the Radio DX Forum · Ron Howard’s firsthand Auckland reception report",
         "sourceUrl": "https://radio.chobi.net/FORUM/thread.php?id=thread_e0fec1f534dd"
-      },
-      {
-        "id": "radio-early-bird-5810-am-20261231-0845",
-        "date": "2026-12-31",
-        "headline": "EUROPEAN RADIO LOG • Early Bird rings in New Year on 5810 kHz AM",
-        "summary": "A Nottingham listener heard Radio Early Bird at 08:45 UTC (7:45 pm Sydney) on 31 December, followed by a New Year station greeting at 08:52. Another English listener corroborated reception, and the programme included Men at Work’s “Down Under” at 09:45 UTC (8:45 pm Sydney). These are dated overseas reception reports, not confirmed Australian reception or a live schedule.",
-        "sourceLabel": "HF Underground · firsthand and corroborated UK reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175386.0.html"
       }
     ]
   },
