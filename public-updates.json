@@ -102,7 +102,7 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2027-01-02T09:59:50.457Z",
+    "checkedAt": "2027-01-02T12:56:44.651Z",
     "entries": [
       {
         "id": "emirates-australia-flight-cancellations-20270102",
@@ -120,6 +120,14 @@
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
+      },
+      {
+        "id": "smartraveller-gulf-transit-advice-20270102",
+        "date": "2027-01-02",
+        "headline": "TRAVEL ADVICE • Australia raises warnings for UAE and Qatar",
+        "summary": "On 2 January, Australia's Smartraveller raised its advice for the UAE and Qatar to 'Do not travel'. Its separate global travel update warns that flights may be disrupted even when the final destination is outside the Middle East. Travellers should review advice for every transit point, confirm their flight arrangements with their airline and check insurance coverage. Qantas separately says its own London and Paris services via Singapore and Perth are unchanged at the time of its 2 January notice; Emirates-operated codeshares via Dubai should be checked with Emirates.",
+        "sourceLabel": "Smartraveller · 2 January travel and security update; Qantas · 2 January notice",
+        "sourceUrl": "https://www.smartraveller.gov.au/news-and-updates/travel-and-security-impacts-conflict-middle-east"
       },
       {
         "id": "jetstar-tokyo-brisbane-new-years-eve-cancellation-20270101",
@@ -280,23 +288,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Macquarie_Airport.jpg",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      },
-      {
-        "id": "qatar-western-sydney-doha-sales-20261219",
-        "date": "2026-12-19",
-        "headline": "WESTERN SYDNEY AIRPORT • Qatar Airways lists 19 December for Doha ticket sales",
-        "summary": "Qatar Airways lists 19 December as the booking release date for its nonstop Western Sydney–Doha service. The first flight is scheduled to leave Doha on 15 December 2027, with three flights a week in each direction. The route is not flying yet.",
-        "sourceLabel": "Qatar Airways · Western Sydney route and sale dates",
-        "sourceUrl": "https://www.qatarairways.com/en-au/offers/western-sydney.html",
-        "photo": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Qatar_Airways_%28A7-BEV%29_Boeing_777-3DZ%28ER%29_at_Sydney_Airport.jpg/1280px-Qatar_Airways_%28A7-BEV%29_Boeing_777-3DZ%28ER%29_at_Sydney_Airport.jpg",
-          "alt": "A Qatar Airways Boeing 777-300ER on approach at Sydney Kingsford Smith Airport",
-          "caption": "Qatar Airways Boeing 777-300ER at Sydney Kingsford Smith, August 2018. Archive photo, not the Western Sydney service; resized and displayed cropped.",
-          "credit": "Bidgee / Wikimedia Commons",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_(A7-BEV)_Boeing_777-3DZ(ER)_at_Sydney_Airport.jpg",
-          "license": "CC BY-SA 3.0 AU",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
         }
       }
     ]
