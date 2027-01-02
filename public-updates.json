@@ -1,7 +1,7 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-02T04:02:56.988Z",
+    "checkedAt": "2027-01-02T06:59:21Z",
     "entries": [
       {
         "id": "ballsmacker-6960-am-4032-usb-20270102",
@@ -10,6 +10,14 @@
         "summary": "North American listeners reported the 6960 kHz AM interval signal at 01:58 UTC on 2 January (12:58 pm Sydney), followed by the station identification at 02:00. Remote receivers also confirmed 4032 kHz USB. The music programme included Bonnie Tyler and Duran Duran, with slow-scan television imagery at 03:33 UTC and both signals gone by 03:39. No Australian reception is confirmed.",
         "sourceLabel": "HF Underground · corroborated dual-frequency reception",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175524.0.html"
+      },
+      {
+        "id": "ava-shortwave-6960-usb-20270102-0112",
+        "date": "2027-01-02",
+        "headline": "PIRATE LOG • AVA Shortwave identified on 6960 kHz USB",
+        "summary": "A Hamilton, Ontario listener logged music at 01:12 UTC on 2 January (12:12 pm Sydney), then station identifications at 01:14 and 01:17, with sign-off at 01:17. The thread attributes the broadcast to AVA Shortwave on 6960 kHz USB. This is a dated Canadian reception report, not confirmed Australian reception or a continuing transmission.",
+        "sourceLabel": "HF Underground · Radiouser’s Ontario reception log",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175523.0.html"
       },
       {
         "id": "liquid-radio-6925-am-20270102-0103",
@@ -36,14 +44,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175509.0.html"
       },
       {
-        "id": "sons-of-liberty-6955-am-20270101-1911",
-        "date": "2027-01-01",
-        "headline": "PIRATE LOG • Voice of the Sons of Liberty on 6955 kHz AM",
-        "summary": "Listeners in Ontario and several US states reported rock music and political commentary from 19:11 UTC on 1 January (6:11 am Sydney on 2 January). A Connecticut listener logged a station identification at 19:27; Connecticut and Ohio reports placed sign-off around 20:15 UTC. These are North American reception reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · corroborated North American reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175504.0.html"
-      },
-      {
         "id": "weekend-music-radio-3975-am-20270101-1628",
         "date": "2027-01-01",
         "headline": "EUROPEAN PIRATE LOG • Weekend Music Radio heard on 3975 kHz AM",
@@ -60,22 +60,6 @@
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175491.0.html"
       },
       {
-        "id": "rolling-stones-6925-usb-20270101-1400",
-        "date": "2027-01-01",
-        "headline": "PIRATE LOG • Rolling Stones Radio on 6925 kHz USB",
-        "summary": "A Hamilton, Ontario listener reported an early Rolling Stones special beginning at 14:00 UTC on 1 January (1 am Sydney on 2 January), with a station identification at 14:03 and sign-off at 15:23. Connecticut and Ohio listeners corroborated the programme, which used Wolfman Jack introductions. These are dated North American reception reports, not confirmed Australian reception.",
-        "sourceLabel": "HF Underground · corroborated Rolling Stones Radio logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175476.0.html"
-      },
-      {
-        "id": "boom-box-6925-usb-20270101-1334",
-        "date": "2027-01-01",
-        "headline": "PIRATE LOG • Boom Box Radio heard on 6925 kHz USB",
-        "summary": "A Maryland listener logged the station from 13:34 UTC on 1 January (12:34 am Sydney on 2 January). Ontario and Virginia remote-receiver reports noted an identification at 13:47 alongside music by Australia’s Empire of the Sun; the Ontario report recorded sign-off at 13:59. Reception was reported in North America, not Australia.",
-        "sourceLabel": "HF Underground · corroborated Boom Box Radio reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175474.0.html"
-      },
-      {
         "id": "ebc-shortwave-proposal-20270101",
         "date": "2027-01-01",
         "headline": "BROADCAST NEWS • Brazil proposes new shortwave transmitters",
@@ -84,20 +68,36 @@
         "sourceUrl": "https://swling.com/blog/2027/01/brazils-ebc-proposes-new-shortwave-transmitters-and-distribution-of-3-4-million-radios/"
       },
       {
-        "id": "sycko-6955-usb-20270101-0400",
+        "id": "texas-radio-reprise-schedule-20270101",
         "date": "2027-01-01",
-        "headline": "PIRATE LOG • Sycko Radio identified on 6955 kHz USB",
-        "summary": "A Massachusetts listener reported Sycko Radio at 04:00 UTC on 1 January (3 pm Sydney), with another identification at 04:32. The same report noted audio on 6950 kHz too; a New York City listener corroborated reception on 6955. These are dated North American listening reports, not confirmed Australian reception or evidence that the programme is still on air.",
-        "sourceLabel": "HF Underground · Massachusetts and New York reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175440.0.html"
+        "headline": "SCHEDULE • Texas Radio Shortwave repeats its New Year programmes",
+        "summary": "Shortwave Central’s 1 January notice schedules one-hour repeats via Shortwave Gold in Germany on 2 January: 15:00 UTC on 3975 and 6160 kHz, then 19:00 UTC on 3975 kHz. In Sydney these fall at 2 am and 6 am on 3 January. A further Europe-directed repeat is listed for 13:00 UTC on 3 January on 9670 kHz via Channel 292. These are announced times, not confirmed transmissions or Australian reception; the notice does not specify modulation.",
+        "sourceLabel": "Shortwave Central · dated Texas Radio Shortwave announcement",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2027/01/texas-radio-shortwave-reprise.html"
       },
       {
-        "id": "unidentified-4185-usb-20270101-0115",
-        "date": "2027-01-01",
-        "headline": "UNUSUAL SIGNAL • Unidentified music logged on 4185 kHz USB",
-        "summary": "Listeners in Syracuse, New York, Ontario and northeast Ohio reported music around 01:15–01:17 UTC on 1 January (12:15–12:17 pm Sydney). The Ohio listener described a noisy, weak signal and possible sign-off at 01:23; the Syracuse log marked it off air at 01:25. No station identification was established. These are overseas reception logs, not an Australian reception claim or a schedule.",
-        "sourceLabel": "HF Underground · corroborated unidentified-signal logs",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175435.0.html"
+        "id": "voice-martyrs-shortwave-central-20261230",
+        "date": "2026-12-30",
+        "headline": "CLANDESTINE LOG • Voice of Martyrs reported on 7530 kHz",
+        "summary": "Shortwave Central’s 30 December listening digest includes a Canadian report of Korean programming from Voice of Martyrs via Tashkent, Uzbekistan, at 21:10 UTC. The digest covers monitoring from 21 November to 28 December and does not give this log’s individual date or mode. This is an attributed historical reception report, not a new schedule, live transmission or confirmed Australian reception.",
+        "sourceLabel": "Shortwave Central · dated listening digest",
+        "sourceUrl": "https://mt-shortwave.blogspot.com/2026/12/blog-logs-january-2027.html"
+      },
+      {
+        "id": "105th-noble-skywave-report-20261229",
+        "date": "2026-12-29",
+        "headline": "MILITARY HF • New York airmen report on October’s Noble Skywave",
+        "summary": "A 105th Airlift Wing report posted on 29 December describes its four-person team's participation on 20–22 October. Competing at 150 watts, the team placed 125th of 260 and contacted Croatia from New York. It explains HF's role when satellite or network links fail. No operating frequencies or specific modes are supplied for the team's contacts. This is an exercise retrospective, not a live transmission or Australian reception report.",
+        "sourceLabel": "105th Airlift Wing · official public report via DVIDS",
+        "sourceUrl": "https://www.dvidshub.net/news/582208/105th-airmen-participate-hf-radio-competition"
+      },
+      {
+        "id": "priyom-e11-33-december-activity-20261222",
+        "date": "2026-12-22",
+        "headline": "NUMBERS STATIONS • Priyom records E11 December traffic",
+        "summary": "Priyom’s E11 schedule 33 page, marked updated on 22 December, lists traffic under 22 and 24 December. Its station profile identifies E11, or Oblique, as an English-language female-voice station using USB. Because the update date precedes the second listed date, this entry does not claim independently confirmed reception on 24 December, a live transmission or Australian reception.",
+        "sourceLabel": "Priyom · dated E11 activity page",
+        "sourceUrl": "https://priyom.org/number-stations/english/e11/33"
       }
     ]
   },
