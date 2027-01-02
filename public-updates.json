@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-01T21:59:20.535Z",
+    "checkedAt": "2027-01-02T01:02:43Z",
     "entries": [
+      {
+        "id": "route66-6955-usb-20270101-2312",
+        "date": "2027-01-01",
+        "headline": "PIRATE LOG • Route 66 Radio returns on 6955 kHz USB",
+        "summary": "A British Columbia listener logged a new broadcast at 23:12 UTC on 1 January (10:12 am Sydney on 2 January), identifying Route 66 Radio at 23:18. Reports from Alberta and Utah remote receivers and listeners in Idaho and Ohio corroborated classic country music, including Johnny Cash and Waylon Jennings. These are overseas reception reports, not confirmed Australian reception.",
+        "sourceLabel": "HF Underground · corroborated Route 66 Radio reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175517.0.html"
+      },
+      {
+        "id": "not-sternradio-6969-am-20270101-2143",
+        "date": "2027-01-01",
+        "headline": "PIRATE LOG • “Not Sternradio” heard on 6969 kHz AM",
+        "summary": "Listeners in Maryland, Pennsylvania, Michigan and Ontario reported a broadcast from 21:43 UTC on 1 January (8:43 am Sydney on 2 January). The programme mixed alternative rock and mock call-in segments; the presenter repeatedly identified it as Not Stern Radio. No connection to another station or Australian reception is confirmed.",
+        "sourceLabel": "HF Underground · corroborated North American reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175509.0.html"
+      },
       {
         "id": "sons-of-liberty-6955-am-20270101-1911",
         "date": "2027-01-01",
@@ -82,22 +98,6 @@
         "summary": "A British Columbia listener reported reception from 22:53 UTC on 31 December (9:53 am Sydney on 1 January). Two listeners in British Columbia identified the station by a slow-scan television image around 23:16–23:17, with country music including Willie Nelson and Marty Robbins. These are dated North American reception reports, not verified Australian reception.",
         "sourceLabel": "HF Underground · corroborated Route 66 reception",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175430.0.html"
-      },
-      {
-        "id": "wdog-6925-usb-20261231-2140",
-        "date": "2026-12-31",
-        "headline": "PIRATE LOG • WDOG returns on 6925 kHz USB",
-        "summary": "Following the earlier 20:39 UTC log, listeners in Ontario and several US states reported a separate WDOG broadcast from 21:40 UTC on 31 December (8:40 am Sydney on 1 January). Voice and Morse-code station identifications were logged, along with music by Gary Numan and The Buggles. Listeners reported sign-off at 21:49 UTC. These are North American reception reports, not evidence of Australian reception or a continuing transmission.",
-        "sourceLabel": "HF Underground · corroborated North American reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175427.0.html"
-      },
-      {
-        "id": "kobus-lampenkap-6290-lsb-20261231",
-        "date": "2026-12-31",
-        "headline": "EUROPEAN PIRATE LOG • Kobus Lampenkap Radio uses 6290 kHz LSB",
-        "summary": "A western France listener heard music at 17:00 UTC on 31 December (4 am Sydney on 1 January) and a Kobus Lampenkap Radio identification at 17:10. The report specifies lower sideband, with fading, and says the signal was gone by 17:47. This was European reception, not confirmed reception in Australia or a published schedule.",
-        "sourceLabel": "HF Underground · Ray Lalleu’s dated reception log",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175422.0.html"
       }
     ]
   },
