@@ -102,8 +102,25 @@
     ]
   },
   "aviation": {
-    "checkedAt": "2027-01-02T04:02:56.988Z",
+    "checkedAt": "2027-01-02T09:59:50.457Z",
     "entries": [
+      {
+        "id": "emirates-australia-flight-cancellations-20270102",
+        "date": "2027-01-02",
+        "headline": "AUSTRALIAN AIRPORTS • Emirates cancels Dubai flights to and from three Australian cities",
+        "summary": "Emirates’ 2 January update, issued at 12:25 pm Dubai time (7:25 pm Sydney), lists cancelled service pairs EK416/417 Sydney, EK406/407 Melbourne and EK434/435 Brisbane amid regional airspace disruption. The airline says it is gradually restoring operations and advises travellers booked for 2–3 January to check their individual flight status before leaving for the airport. Affected customers can review rebooking or refund options. This is a dated airline notice; later services may change.",
+        "sourceLabel": "Emirates · official 2 January travel update",
+        "sourceUrl": "https://www.emirates.com/au/english/help/travel-updates/",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20250402_Airbus_A380-861_of_Emirates_%28A6-EOE%29_taxiing_at_SYD.jpg/1280px-20250402_Airbus_A380-861_of_Emirates_%28A6-EOE%29_taxiing_at_SYD.jpg",
+          "alt": "Emirates Airbus A380 taxiing at Sydney Airport beside Botany Bay",
+          "caption": "Archive: Emirates flight EK416 at Sydney Airport on 2 April 2025; not an aircraft involved in today's cancellation. Resized and displayed cropped.",
+          "credit": "Windmemories / Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250402_Airbus_A380-861_of_Emirates_(A6-EOE)_taxiing_at_SYD.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
       {
         "id": "jetstar-tokyo-brisbane-new-years-eve-cancellation-20270101",
         "date": "2027-01-01",
@@ -281,14 +298,6 @@
           "license": "CC BY-SA 3.0 AU",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/"
         }
-      },
-      {
-        "id": "korean-air-returns-melbourne-20261219",
-        "date": "2026-12-19",
-        "headline": "MELBOURNE AIRPORT • Korean Air returns with nonstop Seoul flights",
-        "summary": "Korean Air's first Melbourne arrival since 2013 touched down on 18 December. The airport says the seasonal nonstop service will run three times a week using Boeing 787-9 aircraft.",
-        "sourceLabel": "Melbourne Airport · route announcement",
-        "sourceUrl": "https://www.melbourneairport.com.au/corporate/melbourne-airport-welcomes-korean-air-in-time-for-holiday-peak"
       }
     ]
   }
