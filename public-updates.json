@@ -1,8 +1,24 @@
 {
   "version": 1,
   "radio": {
-    "checkedAt": "2027-01-02T01:02:43Z",
+    "checkedAt": "2027-01-02T04:02:56.988Z",
     "entries": [
+      {
+        "id": "ballsmacker-6960-am-4032-usb-20270102",
+        "date": "2027-01-02",
+        "headline": "PIRATE LOG • BallSmacker simulcast heard on 6960 kHz AM and 4032 kHz USB",
+        "summary": "North American listeners reported the 6960 kHz AM interval signal at 01:58 UTC on 2 January (12:58 pm Sydney), followed by the station identification at 02:00. Remote receivers also confirmed 4032 kHz USB. The music programme included Bonnie Tyler and Duran Duran, with slow-scan television imagery at 03:33 UTC and both signals gone by 03:39. No Australian reception is confirmed.",
+        "sourceLabel": "HF Underground · corroborated dual-frequency reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175524.0.html"
+      },
+      {
+        "id": "liquid-radio-6925-am-20270102-0103",
+        "date": "2027-01-02",
+        "headline": "PIRATE LOG • Liquid Radio identified on 6925 kHz AM",
+        "summary": "An Ohio listener logged electronic music from 01:03 UTC on 2 January (12:03 pm Sydney), with several station identifications at 01:07. An Illinois listener heard another identification at 01:13; New York and North Carolina reports corroborated the fading signal. These are North American reception logs, not a current transmission schedule or confirmed Australian reception.",
+        "sourceLabel": "HF Underground · corroborated Liquid Radio reception",
+        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175521.0.html"
+      },
       {
         "id": "route66-6955-usb-20270101-2312",
         "date": "2027-01-01",
@@ -82,27 +98,11 @@
         "summary": "Listeners in Syracuse, New York, Ontario and northeast Ohio reported music around 01:15–01:17 UTC on 1 January (12:15–12:17 pm Sydney). The Ohio listener described a noisy, weak signal and possible sign-off at 01:23; the Syracuse log marked it off air at 01:25. No station identification was established. These are overseas reception logs, not an Australian reception claim or a schedule.",
         "sourceLabel": "HF Underground · corroborated unidentified-signal logs",
         "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175435.0.html"
-      },
-      {
-        "id": "wolverine-wddr-6960-usb-20270101",
-        "date": "2027-01-01",
-        "headline": "PIRATE LOG • Wolverine Radio and WDDR ring in 2027 on 6960 kHz USB",
-        "summary": "Listeners in Illinois, New Mexico, Ontario and elsewhere reported Wolverine Radio from 00:59 UTC on 1 January (11:59 am Sydney), with repeated station IDs, a happiness-themed music selection and a slow-scan television image at 01:50. Later reports identified WDDR on the same frequency, including a station ID at 02:16 UTC. These are dated North American reception reports, not confirmed Australian reception or a live broadcast.",
-        "sourceLabel": "HF Underground · corroborated New Year reception reports",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175432.0.html"
-      },
-      {
-        "id": "route66-6955-usb-20261231",
-        "date": "2026-12-31",
-        "headline": "PIRATE LOG • Route 66 Radio heard on 6955 kHz USB",
-        "summary": "A British Columbia listener reported reception from 22:53 UTC on 31 December (9:53 am Sydney on 1 January). Two listeners in British Columbia identified the station by a slow-scan television image around 23:16–23:17, with country music including Willie Nelson and Marty Robbins. These are dated North American reception reports, not verified Australian reception.",
-        "sourceLabel": "HF Underground · corroborated Route 66 reception",
-        "sourceUrl": "https://www.hfunderground.com/board/index.php/topic,175430.0.html"
       }
     ]
   },
   "aviation": {
-    "checkedAt": "2027-01-01T15:57:38.809Z",
+    "checkedAt": "2027-01-02T04:02:56.988Z",
     "entries": [
       {
         "id": "jetstar-tokyo-brisbane-new-years-eve-cancellation-20270101",
